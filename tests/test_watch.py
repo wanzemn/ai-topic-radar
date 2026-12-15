@@ -319,6 +319,44 @@ class WatchRadarTests(unittest.TestCase):
         self.assertIn("AI 工作流价值", card_text)
         self.assertIn("实测 / 首发切入", card_text)
 
+    def test_new_model_is_always_vip_solo_first_even_with_bundle(self) -> None:
+        now = datetime.now(timezone.utc)
+        skill_events = [
+            WatchEvent(
+                uid=f"gh:breakout:demo/skill-{i}",
+                source_type="github_breakout",
+                source_name="Skill / Agent 提效神器",
+                priority="P0",
+                title=f"demo/claude-skill-{i}",
+                url=f"https://github.com/demo/claude-skill-{i}",
+                published_at=now,
+                event_type="skill_tool",
+                event_type_label="🧩 提效 Skill / 插件",
+            )
+            for i in range(4)
+        ]
+        model_ev = WatchEvent(
+            uid="hf:orgmodel:deepseek-ai/deepseek-v5",
+            source_type="hf_model",
+            source_name="HuggingFace · deepseek-ai",
+            priority="P0",
+            title="官模首发：deepseek-ai/DeepSeek-V5",
+            url="https://huggingface.co/deepseek-ai/DeepSeek-V5",
+            published_at=now - timedelta(minutes=10),
+            event_type="new_model",
+            event_type_label="🚀 新模型发布",
+        )
+        sent = []
+        with patch.object(FeishuNotifier, "_post_payload", lambda self, p: sent.append(p) or {"code": 0}):
+            notifier = FeishuNotifier(webhook_url="https://open.feishu.cn/open-apis/bot/v2/hook/mock")
+            # Pass model AFTER 4 skills -> model must still go first as VIP red solo card!
+            cards = notifier.deliver_watch_events(skill_events + [model_ev])
+        self.assertEqual(cards, 2)
+        self.assertEqual(len(sent), 2)
+        self.assertIn("最高优 · 新模型发布", sent[0]["card"]["header"]["title"]["content"])
+        self.assertEqual(sent[0]["card"]["header"]["template"], "red")
+        self.assertIn("批量突袭", sent[1]["card"]["header"]["title"]["content"])
+
 
 if __name__ == "__main__":
     unittest.main()

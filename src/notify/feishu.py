@@ -232,7 +232,13 @@ class FeishuNotifier:
             etype, elabel = classify_event_type(event)
         default_template = EVENT_TYPE_META.get(etype, ("📰 行业重磅动态", "blue"))[1]
 
-        if is_resonance:
+        if etype == "new_model" and is_resonance:
+            header = f"🚨⚡ [最高优 · 多源共振新模型] {event.source_name}"
+            template = "red"
+        elif etype == "new_model":
+            header = f"🚨 [最高优 · 新模型发布] {event.source_name}"
+            template = "red"
+        elif is_resonance:
             header = f"⚡ [多源共振 · {elabel}] {event.source_name}"
             template = "red"
         else:
@@ -355,19 +361,43 @@ class FeishuNotifier:
         )
 
     def deliver_watch_events(self, events: List[WatchEvent]) -> int:
-        """Deliver new watch events with anti-flood bundling and rate-limit pacing."""
+        """Deliver alerts: New Model Releases ALWAYS go first as VIP solo red cards; never buried in a bundle."""
         if not events:
             return 0
-        if len(events) >= 4:
-            self.send_watch_bundle(events)
-            return 1
+
+        vip_models: List[WatchEvent] = []
+        others: List[WatchEvent] = []
+        for ev in events:
+            etype = ev.event_type or classify_event_type(ev)[0]
+            if etype == "new_model":
+                vip_models.append(ev)
+            else:
+                others.append(ev)
 
         sent = 0
-        for idx, ev in enumerate(events):
-            if idx > 0:
+        # 1. Always deliver New Model Releases first as dedicated full-detail VIP red cards (cap 5)
+        for ev in vip_models[:5]:
+            if sent > 0:
                 time.sleep(0.45)
             self.send_watch_event(ev)
             sent += 1
+        if len(vip_models) > 5:
+            time.sleep(0.45)
+            self.send_watch_bundle(vip_models[5:])
+            sent += 1
+
+        # 2. Deliver remaining Skill / Workflow / News events (bundle if >=4)
+        if len(others) >= 4:
+            if sent > 0:
+                time.sleep(0.45)
+            self.send_watch_bundle(others)
+            sent += 1
+        else:
+            for ev in others:
+                if sent > 0:
+                    time.sleep(0.45)
+                self.send_watch_event(ev)
+                sent += 1
         return sent
 
     def send_daily_digest(

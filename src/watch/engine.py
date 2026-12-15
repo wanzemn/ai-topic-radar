@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-from .enricher import enrich_events
+from .enricher import classify_event_type, enrich_events
 from .fetchers import (
     fetch_github_watch,
     fetch_hf_org_models,
@@ -19,6 +19,24 @@ from .models import SourceHealth, WatchEvent
 from .state import WatchState, canonicalize_url
 
 BJT = timezone(timedelta(hours=8))
+
+EVENT_TYPE_PRIORITY_RANK = {
+    "new_model": 0,      # 绝对最高优：新模型发布
+    "skill_tool": 1,     # 第二优：提效 Skill / 插件
+    "workflow_mcp": 2,   # 第三优：AI 工作流 / Agent 工具
+    "video_media": 3,    # 第四优：AI 视频 / 图像 / 音频
+    "api_release": 4,    # 第五优：版本 / API 升级
+    "industry_news": 5,  # 行业动态
+}
+
+
+def _event_sort_key(ev: WatchEvent) -> Tuple[int, int, int, float]:
+    """Strict creator priority order: New Model > Resonance > Skill/Workflow > P0/P1 > Newest."""
+    is_model = 0 if ev.event_type == "new_model" else 1
+    has_res = 0 if ev.resonance_with else 1
+    type_rank = EVENT_TYPE_PRIORITY_RANK.get(ev.event_type, 5)
+    pri_rank = 0 if ev.priority == "P0" else 1
+    return (is_model, has_res, type_rank, pri_rank - ev.published_at.timestamp() / 1e12)
 
 
 def _dedupe_events(events: List[WatchEvent]) -> List[WatchEvent]:
@@ -222,25 +240,27 @@ def run_watch(
         else:
             stale_unseen.append(ev)
 
-    # Cross-source resonance detection across history + current batch
+    # Pre-classify event type & cross-source resonance BEFORE sorting/truncation
+    # so New Model Releases are guaranteed #1 priority and never dropped!
     for ev in fresh_new:
+        etype, elabel = classify_event_type(ev)
+        ev.event_type = etype
+        ev.event_type_label = elabel
         ev.resonance_with = state.detect_resonance(
             ev, fresh_new, window_hours=resonance_window_hours, now=now
         )
-        if ev.resonance_with:
+        if ev.event_type == "new_model" or ev.resonance_with:
             ev.priority = "P0"
 
-    # Sort: Resonance first -> P0 before P1 -> newest first
-    fresh_new.sort(
-        key=lambda e: (
-            0 if e.resonance_with else 1,
-            0 if e.priority == "P0" else 1,
-            -e.published_at.timestamp(),
-        )
-    )
+    fresh_new.sort(key=_event_sort_key)
     alerts_to_send = fresh_new[:max_alerts_per_run]
     if alerts_to_send:
         enrich_events(alerts_to_send, fetch_remote=not dry_run)
+        # Re-sort after deep enrichment (e.g. README/LLM may refine event_type to new_model)
+        for ev in alerts_to_send:
+            if ev.event_type == "new_model" or ev.resonance_with:
+                ev.priority = "P0"
+        alerts_to_send.sort(key=_event_sort_key)
 
     snap = _write_watch_snapshot(output_dir, all_events, alerts_to_send, health_list, bootstrapped=False)
     print(
