@@ -1,7 +1,89 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-15T14:42:28.518912+00:00",
+  "last_run_at": "2026-12-15T14:49:48.938824+00:00",
   "seen": {
+    "gh:breakout:a7s-ai/a7s-builder": {
+      "entities": [
+        "a7s-builder"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "A7s-AI/a7s-builder（72h 破 128 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:cayden970207/nb3-pixel-character-craft": {
+      "entities": [
+        "nb3-pixel-character-craft"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "cayden970207/nb3-pixel-character-craft（72h 破 772 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:crispens/fanqiecli": {
+      "entities": [
+        "fanqiecli"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "crispens/fanqiecli（72h 破 271 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:current/matter": {
+      "entities": [
+        "matter"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "current/matter（72h 破 214 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:eschatialabs/localdive": {
+      "entities": [
+        "localdive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "EschatiaLabs/localdive（72h 破 137 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:flowith-ai/awesome-gpt-6.3-astra": {
+      "entities": [
+        "awesome-gpt-6.3-astra",
+        "gpt-6.3"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "flowith-ai/awesome-gpt-6.3-astra（72h 破 346 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:hejingzhouai/geminidock": {
+      "entities": [
+        "geminidock"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "hejingzhouai/geminidock（72h 破 795 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:icodehq/opensky": {
+      "entities": [
+        "opensky"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "icodehq/opensky（72h 破 192 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:oil-oil/xhs-check": {
+      "entities": [
+        "xhs-check"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "oil-oil/xhs-check（72h 破 113 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
     "gh:breakout:saadkamal/opensky": {
       "entities": [
         "opensky"
@@ -10,6 +92,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：saadkamal/opensky（48h 破 468 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:shino369/live2d-from-image": {
+      "entities": [
+        "live2d-from-image"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "shino369/live2d-from-image（72h 破 186 Star）",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
     },
     "gh:breakout:walidboulanouar/freefall": {
       "entities": [
@@ -68,6 +159,63 @@
       "source_type": "github_release",
       "title": "langchain-ai/langgraph 发布 langgraph-checkpoint==4.4.0",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:langgenius/dify@1.18.0": {
+      "entities": [
+        "dify"
+      ],
+      "source_name": "Release · langgenius/dify",
+      "source_type": "github_release",
+      "title": "langgenius/dify 发布 v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:langgenius/dify@1.19.0": {
+      "entities": [
+        "dify"
+      ],
+      "source_name": "Release · langgenius/dify",
+      "source_type": "github_release",
+      "title": "langgenius/dify 发布 v1.19.0 - Trace Your Workflows, Layer by Layer",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:langgenius/dify@1.20.0": {
+      "entities": [
+        "dify"
+      ],
+      "source_name": "Release · langgenius/dify",
+      "source_type": "github_release",
+      "title": "langgenius/dify 发布 v1.20.0",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:langgenius/dify@1.21.0": {
+      "entities": [
+        "dify"
+      ],
+      "source_name": "Release · langgenius/dify",
+      "source_type": "github_release",
+      "title": "langgenius/dify 发布 v1.21.0",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:n8n-io/n8n@n8n@1.123.109": {
+      "entities": [],
+      "source_name": "Release · n8n-io/n8n",
+      "source_type": "github_release",
+      "title": "n8n-io/n8n 发布 n8n@1.123.109",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:n8n-io/n8n@n8n@2.50.12": {
+      "entities": [],
+      "source_name": "Release · n8n-io/n8n",
+      "source_type": "github_release",
+      "title": "n8n-io/n8n 发布 n8n@2.50.12",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:n8n-io/n8n@v2": {
+      "entities": [],
+      "source_name": "Release · n8n-io/n8n",
+      "source_type": "github_release",
+      "title": "n8n-io/n8n 发布 v2",
+      "ts": "2026-12-15T14:49:48.938824+00:00"
     },
     "gh:rel:vllm-project/vllm@v0.32.0": {
       "entities": [
@@ -2683,6 +2831,7 @@
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
@@ -2691,6 +2840,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
@@ -2719,15 +2869,25 @@
     "https://github.com/anthropics/multi-agent-political-economy": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/chat-demo": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-managed-agents-workshop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/hermes-gemini-api-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/hejingzhouai/geminidock": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/langgenius/dify/releases/tag/1.19.0": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/langgenius/dify/releases/tag/1.20.0": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/langgenius/dify/releases/tag/1.21.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
@@ -2735,12 +2895,17 @@
     "https://github.com/modelcontextprotocol/php-sdk-client": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-schema": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-server": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/n8n-io/n8n/releases/tag/v2": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
+    "https://github.com/shino369/live2d-from-image": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Code": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
