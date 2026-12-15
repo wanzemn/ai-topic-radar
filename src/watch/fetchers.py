@@ -28,7 +28,7 @@ FAMILY_SUFFIX_RE = re.compile(
     r"[-_](?:fp8|bf16|fp16|base|instruct|chat|it|pt|thinking|distill|preview|sft|rl|v\d+)$",
     re.I,
 )
-SEMVER_RE = re.compile(r"^[^0-9]*?(\d+)\.(\d+)(?:\.(\d+))?")
+SEMVER_RE = re.compile(r"(?:^|[^0-9])v?(\d+)\.(\d+)(?:\.(\d+))?(?=$|[^0-9])")
 DATE_ISO_RE = re.compile(r"(20\d{2})[-/年.](\d{1,2})[-/月.](\d{1,2})")
 DATE_EN_RE = re.compile(
     r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|"
@@ -118,18 +118,21 @@ def _matches_keywords(text: str, keywords: List[str]) -> bool:
     return False
 
 
-def _is_minor_or_major_release(tag: str) -> bool:
+def _is_minor_or_major_release(tag: str, body: str = "") -> bool:
     """Filter out noisy daily patch bumps (x.y.z where z > 0) for rapid-release tools."""
     t = (tag or "").strip()
     if not t:
         return True
-    m = SEMVER_RE.match(t)
-    if not m:
-        return True
-    patch = m.group(3)
-    if patch is None:
-        return True
-    return int(patch) == 0
+    m = SEMVER_RE.search(t)
+    if m:
+        patch = m.group(3)
+        return patch is None or int(patch) == 0
+    # Rolling tags like 'v2' often embed actual semver in first line of release body (e.g. '## [2.50.12]')
+    first_line = (body or "").splitlines()[0] if body else ""
+    m_body = SEMVER_RE.search(first_line)
+    if m_body and m_body.group(3) is not None:
+        return int(m_body.group(3)) == 0
+    return True
 
 
 def _model_family_key(org: str, model_name: str) -> str:
@@ -610,12 +613,13 @@ def fetch_github_watch(gh_cfg: Dict[str, Any]) -> Tuple[List[WatchEvent], List[S
                                 if rel.get("draft") or rel.get("prerelease"):
                                     continue
                                 tag = (rel.get("tag_name") or "").strip()
-                                if rfilter == "minor_major" and not _is_minor_or_major_release(tag):
+                                raw_body = rel.get("body") or ""
+                                if rfilter == "minor_major" and not _is_minor_or_major_release(tag, raw_body):
                                     continue
                                 title = _clean_html(rel.get("name") or tag, max_len=160)
                                 url = rel.get("html_url") or f"https://github.com/{repo_full}/releases/tag/{tag}"
                                 pub = _parse_iso(rel.get("published_at") or rel.get("created_at") or "") or datetime.now(timezone.utc)
-                                body = _clean_html(rel.get("body") or "", max_len=360)
+                                body = _clean_html(raw_body, max_len=360)
                                 rel_events.append(
                                     WatchEvent(
                                         uid=f"gh:rel:{repo_full.lower()}@{tag.lower()}",

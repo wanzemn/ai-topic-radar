@@ -61,6 +61,9 @@ class WatchRadarTests(unittest.TestCase):
         self.assertTrue(_is_minor_or_major_release("deepseek-v4.1-1214"))
         self.assertFalse(_is_minor_or_major_release("v2.1.43"))
         self.assertFalse(_is_minor_or_major_release("1.0.7"))
+        self.assertFalse(_is_minor_or_major_release("n8n@1.123.109"))
+        self.assertFalse(_is_minor_or_major_release("v2", "## [2.50.12] (2026-12-15)"))
+        self.assertTrue(_is_minor_or_major_release("v2", "## [2.51.0] (2026-12-15)"))
 
     def test_model_family_grouping_and_sibling_dedup(self) -> None:
         now = datetime.now(timezone.utc)
