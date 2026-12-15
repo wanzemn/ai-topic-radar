@@ -185,14 +185,15 @@ github_watch:
     - { repo: browser-use/browser-use, track: ai_dev, filter: minor_major, priority: P1 }
     - { repo: langchain-ai/langgraph, track: ai_dev, filter: minor_major, priority: P1 }
 
-  # 48 小时内创建且 Star 暴涨的开源 AI 黑马（比 GitHub Trending 早 1~2 天）
+  # 48 小时内创建且 Star 暴涨的开源 AI 黑马（比 GitHub Trending 早 1~2 天；每条 query 严格 <= 4 个 OR）
   breakout:
     enabled: true
     lookback_hours: 48
     min_stars: 280
     queries:
-      - "llm OR ai-agent OR mcp OR claude OR deepseek OR qwen OR codex"
-      - "comfyui OR video-generation OR text-to-video OR talking-head OR voice-clone"
+      - "llm OR ai-agent OR mcp OR claude"
+      - "deepseek OR qwen OR codex OR reasoning"
+      - "comfyui OR video-generation OR text-to-video OR talking-head"
 
 # -----------------------------------------------------------------------------
 # 4. Hugging Face 官方组织新模型首发（自动去量化噪点 + 同家族变体合并成 1 张卡）
