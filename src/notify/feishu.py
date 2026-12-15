@@ -11,6 +11,7 @@ from typing import Any, Dict, List, Optional
 import httpx
 
 from ..models import TopicItem
+from ..watch.enricher import EVENT_TYPE_META, classify_event_type
 from ..watch.models import SourceHealth, WatchEvent
 
 BJT = timezone(timedelta(hours=8))
@@ -205,10 +206,10 @@ class FeishuNotifier:
         if preview_events:
             preview_lines = ["**最新 3 条一手动态预览（供确认解析效果）**："]
             for ev in preview_events[:3]:
-                badge = SOURCE_TYPE_BADGES.get(ev.source_type, ev.source_type)
+                ev_type = ev.event_type_label or classify_event_type(ev)[1]
                 ts = format_bjt_with_age(ev.published_at)
                 preview_lines.append(
-                    f"- **[{badge} · {ev.source_name}]** [{_escape_md(ev.title)}]({ev.url})  `{ts}`"
+                    f"- **[{ev_type} · {ev.source_name}]** [{_escape_md(ev.title)}]({ev.url})  `{ts}`"
                 )
             sections.append("\n".join(preview_lines))
 
@@ -220,84 +221,129 @@ class FeishuNotifier:
         )
 
     def send_watch_event(self, event: WatchEvent) -> Dict[str, Any]:
-        """Send a single P0/P1 breaking event card."""
+        """Send a rich, multi-section P0/P1 breaking event card with clear type & workflow value."""
         badge = SOURCE_TYPE_BADGES.get(event.source_type, event.source_type)
         track_label = TRACK_LABELS.get(event.track, event.track)
         is_resonance = bool(event.resonance_with)
 
+        etype = event.event_type
+        elabel = event.event_type_label
+        if not etype or not elabel:
+            etype, elabel = classify_event_type(event)
+        default_template = EVENT_TYPE_META.get(etype, ("📰 行业重磅动态", "blue"))[1]
+
         if is_resonance:
-            header = f"⚡ [多源共振 · {badge}] {event.source_name}"
-            template = "red"
-        elif event.priority == "P0":
-            header = f"🚨 [P0 突发 · {badge}] {event.source_name}"
+            header = f"⚡ [多源共振 · {elabel}] {event.source_name}"
             template = "red"
         else:
-            header = f"🔥 [P1 飙升 · {badge}] {event.source_name}"
-            template = "orange"
+            pri_tag = "P0" if event.priority == "P0" else "P1"
+            header = f"[{elabel} · {pri_tag}] {event.source_name}"
+            template = default_template
 
-        meta_parts = [
+        # Section 1: Title + Scannable Metadata
+        meta_line1 = [
+            f"**事件定性**：{elabel}",
+            f"**渠道**：{badge}",
             f"**赛道**：{track_label}",
-            f"**时间**：{format_bjt_with_age(event.published_at)}",
         ]
+        meta_line2 = [f"**时间**：{format_bjt_with_age(event.published_at)}"]
         if event.metrics:
             metric_bits = []
-            if "stars" in event.metrics:
+            if "stars" in event.metrics and event.metrics["stars"] > 0:
                 metric_bits.append(f"⭐ {int(event.metrics['stars'])}")
-            if "points" in event.metrics:
+            if "points" in event.metrics and event.metrics["points"] > 0:
                 metric_bits.append(f"▲ {int(event.metrics['points'])} pts")
-            if "comments" in event.metrics:
+            if "comments" in event.metrics and event.metrics["comments"] > 0:
                 metric_bits.append(f"💬 {int(event.metrics['comments'])}")
             if metric_bits:
-                meta_parts.append(f"**热度**：{' · '.join(metric_bits)}")
+                meta_line2.append(f"**热度**：{' · '.join(metric_bits)}")
 
-        body_lines = [f"### {_escape_md(event.title)}", " | ".join(meta_parts)]
+        sec1_lines = [
+            f"**{_escape_md(event.title)}**",
+            " | ".join(meta_line1),
+            " | ".join(meta_line2),
+        ]
         if is_resonance:
-            body_lines.append(
-                f"**⚡ 跨源共振**：近 6 小时已在 `{', '.join(event.resonance_with)}` 同步出现，高度疑似重磅发布！"
+            sec1_lines.append(
+                f"⚡ **跨源共振**：近 6 小时已在 `{', '.join(event.resonance_with)}` 同步出现，高度疑似重磅发布！"
             )
 
-        summary = _escape_md(event.summary)
-        if summary:
-            if len(summary) > 360:
-                summary = summary[:357].rstrip() + "..."
-            body_lines.append(f"\n**一手要点**：\n{summary}")
+        sections = ["\n".join(sec1_lines)]
 
+        # Section 2: Core Purpose (What it does) + Highlights / Specs / Install
+        sec2_lines: List[str] = []
+        what_text = _escape_md(event.what_it_does or event.summary)
+        if what_text:
+            if len(what_text) > 460:
+                what_text = what_text[:457].rstrip() + "..."
+            sec2_lines.append(f"**📋 它是干嘛的 / 核心内容**\n{what_text}")
+
+        if event.highlights:
+            hl_lines = ["**✨ 亮眼表现 & 关键规格**"]
+            for h in event.highlights[:4]:
+                hl_lines.append(f"• {_escape_md(h)}")
+            sec2_lines.append("\n".join(hl_lines))
+
+        if sec2_lines:
+            sections.append("\n\n".join(sec2_lines))
+
+        # Section 3: AI Workflow Fit + Shoot Angle + Related Links
+        sec3_lines: List[str] = []
+        if event.workflow_fit:
+            sec3_lines.append(f"**⚡ AI 工作流价值**：{_escape_md(event.workflow_fit)}")
+        if event.shoot_angle:
+            sec3_lines.append(f"**🎬 实测 / 首发切入**：{_escape_md(event.shoot_angle)}")
         if event.related_links:
-            rel_lines = ["\n**同批次关联仓库/变体**："]
+            rel_lines = ["**🔗 同批次关联链接 / 变体**："]
             for link in event.related_links[:5]:
                 rel_lines.append(f"- [{_escape_md(link['title'])}]({link['url']})")
-            body_lines.append("\n".join(rel_lines))
+            sec3_lines.append("\n".join(rel_lines))
+
+        if sec3_lines:
+            sections.append("\n".join(sec3_lines))
+
+        buttons = [{"text": "直达一手原文 / 仓库", "url": event.url}]
+        if event.related_links:
+            first_rel = event.related_links[0]
+            if first_rel.get("url") and first_rel["url"] != event.url:
+                buttons.append(
+                    {
+                        "text": first_rel.get("title", "查看关联链接")[:16],
+                        "url": first_rel["url"],
+                    }
+                )
 
         return self.send_card(
             header_title=header,
             template=template,
-            markdown_sections=["\n".join(body_lines)],
-            buttons=[{"text": "直达一手原文 / 仓库", "url": event.url}],
-            note=f"AI 突发雷达 · 建议：抢首发优先用「一手实测录屏 + 干声快反」90 分钟内出片",
+            markdown_sections=sections,
+            buttons=buttons,
+            note="Ai蛋蛋 · 一手雷达（已自动抓取 README/原文核心用途并定性分类）",
         )
 
     def send_watch_bundle(self, events: List[WatchEvent]) -> Dict[str, Any]:
-        """Bundle >=4 simultaneous alerts into one compact card to avoid spamming."""
+        """Bundle >=4 simultaneous alerts into one structured card with clear event types & purpose."""
         p0_cnt = sum(1 for e in events if e.priority == "P0")
         now_bjt = datetime.now(BJT).strftime("%m-%d %H:%M BJT")
         lines = [f"**捕获时间**：{now_bjt}（共 **{len(events)}** 条新动态，其中 P0 **{p0_cnt}** 条）\n"]
-        for idx, ev in enumerate(events[:10], start=1):
-            badge = SOURCE_TYPE_BADGES.get(ev.source_type, ev.source_type)
-            tag = "⚡共振" if ev.resonance_with else ev.priority
-            brief = _escape_md(ev.summary)[:90]
-            brief_part = f"\n  _{brief}_" if brief else ""
+        for idx, ev in enumerate(events[:8], start=1):
+            elabel = ev.event_type_label or classify_event_type(ev)[1]
+            tag = f"⚡共振 · {elabel}" if ev.resonance_with else elabel
+            brief = _escape_md(ev.what_it_does or ev.summary)[:130]
+            fit = f"\n  ↳ 工作流价值：{_escape_md(ev.workflow_fit)}" if ev.workflow_fit else ""
+            brief_part = f"\n  {brief}" if brief else ""
             lines.append(
-                f"**{idx}. [{tag} · {badge} · {ev.source_name}]** [{_escape_md(ev.title)}]({ev.url}){brief_part}"
+                f"**{idx}. [{tag} · {ev.source_name}]** [{_escape_md(ev.title)}]({ev.url}){brief_part}{fit}"
             )
-        if len(events) > 10:
-            lines.append(f"\n…另有 {len(events) - 10} 条已写入本次日志。")
+        if len(events) > 8:
+            lines.append(f"\n…另有 {len(events) - 8} 条已写入本次日志。")
 
         return self.send_card(
-            header_title=f"🚨 [P0 批量突袭] 同时捕获 {len(events)} 条 AI 一手新动态",
-            template="red" if p0_cnt > 0 else "orange",
+            header_title=f"🚨 [批量突袭] 同时捕获 {len(events)} 条 AI 一手新动态",
+            template="red" if p0_cnt > 0 else "purple",
             markdown_sections=["\n".join(lines)],
             buttons=[{"text": "打开首条重点原文", "url": events[0].url}],
-            note="已自动合并同批次多条更新，防止群消息刷屏",
+            note="已自动合并同批次多条更新，并标注事件性质与核心用途",
         )
 
     def deliver_watch_events(self, events: List[WatchEvent]) -> int:

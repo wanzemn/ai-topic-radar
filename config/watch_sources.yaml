@@ -179,21 +179,45 @@ github_watch:
     - { repo: anthropics/claude-code, track: ai_dev, filter: minor_major, priority: P0 }
     - { repo: openai/codex, track: ai_dev, filter: minor_major, priority: P0 }
     - { repo: google-gemini/gemini-cli, track: ai_dev, filter: minor_major, priority: P0 }
+    - { repo: cline/cline, track: ai_dev, filter: minor_major, priority: P0 }
     - { repo: comfyanonymous/ComfyUI, track: ai_video, filter: minor_major, priority: P0 }
+    - { repo: langgenius/dify, track: ai_dev, filter: minor_major, priority: P1 }
+    - { repo: n8n-io/n8n, track: ai_dev, filter: minor_major, priority: P1 }
     - { repo: vllm-project/vllm, track: ai_dev, filter: minor_major, priority: P1 }
     - { repo: ollama/ollama, track: opensource_tools, filter: minor_major, priority: P1 }
     - { repo: browser-use/browser-use, track: ai_dev, filter: minor_major, priority: P1 }
     - { repo: langchain-ai/langgraph, track: ai_dev, filter: minor_major, priority: P1 }
 
-  # 48 小时内创建且 Star 暴涨的开源 AI 黑马（比 GitHub Trending 早 1~2 天；每条 query 严格 <= 4 个 OR）
+  # 专项抓「提效 Skill / MCP / AI 工作流神器」+ 48h 开源黑马（每条 query 严格 <= 4 个 OR）
   breakout:
     enabled: true
     lookback_hours: 48
-    min_stars: 280
+    min_stars: 260
     queries:
-      - "llm OR ai-agent OR mcp OR claude"
-      - "deepseek OR qwen OR codex OR reasoning"
-      - "comfyui OR video-generation OR text-to-video OR talking-head"
+      - label: "Skill / Agent 提效神器"
+        query: "claude-skill OR agent-skill OR claude-code OR mcp-server"
+        lookback_hours: 72
+        min_stars: 100
+        track: ai_dev
+        priority: P0
+      - label: "AI 工作流 / 自动化黑马"
+        query: "ai-workflow OR browser-use OR computer-use OR coding-agent"
+        lookback_hours: 72
+        min_stars: 120
+        track: ai_dev
+        priority: P0
+      - label: "AI 大模型 / 开源工具黑马"
+        query: "llm OR deepseek OR qwen OR codex"
+        lookback_hours: 48
+        min_stars: 260
+        track: opensource_tools
+        priority: P1
+      - label: "AI 视频 / 创作工具黑马"
+        query: "comfyui OR video-generation OR text-to-video OR talking-head"
+        lookback_hours: 72
+        min_stars: 150
+        track: ai_video
+        priority: P1
 
 # -----------------------------------------------------------------------------
 # 4. Hugging Face 官方组织新模型首发（自动去量化噪点 + 同家族变体合并成 1 张卡）

@@ -685,26 +685,42 @@ def fetch_github_watch(gh_cfg: Dict[str, Any]) -> Tuple[List[WatchEvent], List[S
                 )
             )
 
-        # 3C. 48h AI Breakout Open-Source Repos
+        # 3C. Fast-Rising AI / Skill / Workflow Open-Source Repos
         bo_cfg = gh_cfg.get("breakout") or {}
         if bo_cfg.get("enabled", True):
             t0 = time.monotonic()
-            lookback_hours = int(bo_cfg.get("lookback_hours", 48))
-            min_stars = int(bo_cfg.get("min_stars", 250))
-            since_iso = (datetime.now(timezone.utc) - timedelta(hours=lookback_hours)).strftime("%Y-%m-%d")
+            default_lookback = int(bo_cfg.get("lookback_hours", 48))
+            default_min_stars = int(bo_cfg.get("min_stars", 250))
             bo_events: List[WatchEvent] = []
             bo_ok = not gh_unreachable
             bo_err = "GitHub host unreachable (circuit breaker)" if gh_unreachable else ""
             queries = [] if gh_unreachable else (
                 bo_cfg.get("queries")
-                or ["llm OR ai-agent OR mcp OR deepseek OR claude OR comfyui OR video-generation"]
+                or ["llm OR ai-agent OR mcp OR claude"]
             )
-            for q_raw in queries:
+            for q_entry in queries:
+                if isinstance(q_entry, dict):
+                    q_raw = q_entry.get("query", "")
+                    q_lookback = int(q_entry.get("lookback_hours", default_lookback))
+                    q_min_stars = int(q_entry.get("min_stars", default_min_stars))
+                    q_track = q_entry.get("track", "opensource_tools")
+                    q_priority = q_entry.get("priority", "P1")
+                    q_label = q_entry.get("label", "GitHub 开源黑马")
+                else:
+                    q_raw = str(q_entry)
+                    q_lookback = default_lookback
+                    q_min_stars = default_min_stars
+                    q_track = "opensource_tools"
+                    q_priority = "P1"
+                    q_label = "GitHub 48h 黑马"
+                if not q_raw:
+                    continue
+                since_iso = (datetime.now(timezone.utc) - timedelta(hours=q_lookback)).strftime("%Y-%m-%d")
                 try:
                     resp = client.get(
                         "https://api.github.com/search/repositories",
                         params={
-                            "q": f"({q_raw}) created:>={since_iso} stars:>={min_stars}",
+                            "q": f"({q_raw}) created:>={since_iso} stars:>={q_min_stars}",
                             "sort": "stars",
                             "order": "desc",
                             "per_page": 8,
@@ -724,17 +740,20 @@ def fetch_github_watch(gh_cfg: Dict[str, Any]) -> Tuple[List[WatchEvent], List[S
                         pub = _parse_iso(repo.get("created_at") or "") or datetime.now(timezone.utc)
                         desc = _clean_html(repo.get("description") or "", max_len=320)
                         stars = float(repo.get("stargazers_count") or 0)
+                        topics = [str(t) for t in (repo.get("topics") or [])[:5]]
+                        lang = repo.get("language") or ""
+                        meta_suffix = f"（{lang}" + (f" · {', '.join(topics)}" if topics else "") + "）" if lang else ""
                         bo_events.append(
                             WatchEvent(
                                 uid=f"gh:breakout:{full_name.lower()}",
                                 source_type="github_breakout",
-                                source_name="GitHub 48h 黑马",
-                                priority="P1",
-                                title=f"黑马飙升：{full_name}（48h 破 {int(stars)} Star）",
+                                source_name=q_label,
+                                priority=q_priority,
+                                title=f"{full_name}（{q_lookback}h 破 {int(stars)} Star）",
                                 url=repo.get("html_url", f"https://github.com/{full_name}"),
                                 published_at=pub,
-                                summary=desc,
-                                track="opensource_tools",
+                                summary=f"{desc}{meta_suffix}".strip(),
+                                track=q_track,
                                 entities=extract_event_entities(full_name, repo.get("html_url", "")),
                                 metrics={"stars": stars},
                             )
@@ -746,7 +765,7 @@ def fetch_github_watch(gh_cfg: Dict[str, Any]) -> Tuple[List[WatchEvent], List[S
             events.extend(bo_events)
             health.append(
                 SourceHealth(
-                    name="GitHub 48h 开源黑马",
+                    name="GitHub Skill & 开源黑马",
                     category="github_breakout",
                     ok=bo_ok,
                     count=len(bo_events),

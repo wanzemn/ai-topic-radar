@@ -59,6 +59,10 @@ jobs:
           FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           X_API_KEY: ${{ secrets.X_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: |
           ARGS="--push-feishu"
           if [ "${{ inputs.seed }}" = "true" ]; then

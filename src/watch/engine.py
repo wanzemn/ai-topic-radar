@@ -5,6 +5,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+from .enricher import enrich_events
 from .fetchers import (
     fetch_github_watch,
     fetch_hf_org_models,
@@ -62,12 +63,16 @@ def _write_watch_snapshot(
         lines.append("")
         for idx, ev in enumerate(new_events, start=1):
             pub_bjt = ev.published_at.astimezone(BJT).strftime("%m-%d %H:%M")
+            etype = ev.event_type_label or ev.priority
             res = f" | ⚡共振: {', '.join(ev.resonance_with)}" if ev.resonance_with else ""
             lines.append(
-                f"{idx}. **[{ev.priority} · {ev.source_name}]** [{ev.title}]({ev.url}) (`{pub_bjt} BJT`{res})"
+                f"{idx}. **[{etype} · {ev.source_name}]** [{ev.title}]({ev.url}) (`{pub_bjt} BJT`{res})"
             )
-            if ev.summary:
-                lines.append(f"   - {ev.summary[:260]}")
+            detail = ev.what_it_does or ev.summary
+            if detail:
+                lines.append(f"   - 用途/要点：{detail[:260]}")
+            if ev.workflow_fit:
+                lines.append(f"   - 工作流价值：{ev.workflow_fit}")
         lines.append("")
 
     lines.append("## 最近 12 条一手动态总览")
@@ -234,6 +239,8 @@ def run_watch(
         )
     )
     alerts_to_send = fresh_new[:max_alerts_per_run]
+    if alerts_to_send:
+        enrich_events(alerts_to_send, fetch_remote=not dry_run)
 
     snap = _write_watch_snapshot(output_dir, all_events, alerts_to_send, health_list, bootstrapped=False)
     print(

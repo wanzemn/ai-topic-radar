@@ -10,6 +10,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from src.notify.feishu import FeishuNotifier, sign_feishu
+from src.watch.enricher import classify_event_type, enrich_event
 from src.watch.engine import run_watch
 from src.watch.fetchers import (
     _group_model_events,
@@ -252,6 +253,62 @@ class WatchRadarTests(unittest.TestCase):
         self.assertEqual(events[0].published_at.strftime("%Y-%m-%d"), "2026-12-11")
         self.assertEqual(events[0].url, "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026")
         self.assertIn("5-minute TTL", events[0].summary)
+
+    def test_event_type_classification_and_readme_enrichment(self) -> None:
+        now = datetime.now(timezone.utc)
+        skill_ev = WatchEvent(
+            uid="gh:breakout:demo/super-claude-skill",
+            source_type="github_breakout",
+            source_name="Skill / Agent 提效神器",
+            priority="P0",
+            title="demo/super-claude-skill（72h 破 320 Star）",
+            url="https://github.com/demo/super-claude-skill",
+            published_at=now,
+            summary="A Claude Code skill pack that automates PR reviews and browser QA.",
+            track="ai_dev",
+            metrics={"stars": 320},
+        )
+        model_ev = WatchEvent(
+            uid="page:deepseek-1214",
+            source_type="official_page",
+            source_name="DeepSeek 官方更新日志",
+            priority="P0",
+            title="DeepSeek-V4.1-Flash-1214 更新",
+            url="https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1214",
+            published_at=now,
+            summary="桌面操控与代码工程大幅升级，价格不变。",
+            track="ai_news",
+        )
+        self.assertEqual(classify_event_type(skill_ev)[0], "skill_tool")
+        self.assertEqual(classify_event_type(model_ev)[0], "new_model")
+
+        fake_readme_lead = "Automate multi-step coding workflows, visual regression checks, and one-click PR fixes inside Claude Code."
+        fake_bullets = ["语言：TypeScript | 协议：MIT", "Zero-config browser QA runner", "Works with MCP tools"]
+        with patch(
+            "src.watch.enricher._fetch_github_enrichment",
+            return_value=(fake_readme_lead, fake_bullets, "npx super-claude-skill init"),
+        ), patch("src.watch.enricher._llm_analyze_event", return_value=None):
+            enrich_event(skill_ev, fetch_remote=True)
+
+        self.assertEqual(skill_ev.event_type, "skill_tool")
+        self.assertIn("提效 Skill", skill_ev.event_type_label)
+        self.assertIn("npx super-claude-skill init", "\n".join(skill_ev.highlights))
+        self.assertTrue(skill_ev.workflow_fit)
+        self.assertTrue(skill_ev.shoot_angle)
+
+        sent = []
+        with patch.object(FeishuNotifier, "_post_payload", lambda self, p: sent.append(p) or {"code": 0}):
+            n = FeishuNotifier(webhook_url="https://open.feishu.cn/open-apis/bot/v2/hook/mock")
+            n.send_watch_event(skill_ev)
+        card = sent[0]["card"]
+        self.assertEqual(card["header"]["template"], "purple")
+        self.assertIn("提效 Skill", card["header"]["title"]["content"])
+        card_text = "\n".join(el.get("content", "") for el in card["elements"])
+        self.assertIn("事件定性", card_text)
+        self.assertIn("它是干嘛的", card_text)
+        self.assertIn("亮眼表现", card_text)
+        self.assertIn("AI 工作流价值", card_text)
+        self.assertIn("实测 / 首发切入", card_text)
 
 
 if __name__ == "__main__":

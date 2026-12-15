@@ -22,6 +22,15 @@ class WatchEvent:
     related_links: List[Dict[str, str]] = field(default_factory=list)
     resonance_with: List[str] = field(default_factory=list)
     metrics: Dict[str, Any] = field(default_factory=dict)
+    # Enriched fields populated right before alerting
+    event_type: str = ""  # new_model | skill_tool | workflow_mcp | video_media | api_release | industry_news
+    event_type_label: str = ""
+    what_it_does: str = ""
+    highlights: List[str] = field(default_factory=list)
+    workflow_fit: str = ""
+    shoot_angle: str = ""
+    install_hint: str = ""
+    raw_excerpt: str = ""
 
     def age_hours(self, now: Optional[datetime] = None) -> float:
         ref = now or datetime.now(timezone.utc)
