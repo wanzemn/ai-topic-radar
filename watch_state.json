@@ -1,0 +1,2900 @@
+{
+  "initialized": true,
+  "last_run_at": "2026-12-15T14:40:42.365566+00:00",
+  "seen": {
+    "gh:rel:comfyanonymous/comfyui@v0.46.0": {
+      "entities": [
+        "comfyui",
+        "comfyui-v0.46.0"
+      ],
+      "source_name": "Release · comfyanonymous/ComfyUI",
+      "source_type": "github_release",
+      "title": "comfyanonymous/ComfyUI 发布 v0.46.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:comfyanonymous/comfyui@v0.47.0": {
+      "entities": [
+        "comfyui",
+        "comfyui-v0.47.0"
+      ],
+      "source_name": "Release · comfyanonymous/ComfyUI",
+      "source_type": "github_release",
+      "title": "comfyanonymous/ComfyUI 发布 v0.47.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:comfyanonymous/comfyui@v0.48.0": {
+      "entities": [
+        "comfyui",
+        "comfyui-v0.48.0"
+      ],
+      "source_name": "Release · comfyanonymous/ComfyUI",
+      "source_type": "github_release",
+      "title": "comfyanonymous/ComfyUI 发布 v0.48.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:comfyanonymous/comfyui@v0.49.0": {
+      "entities": [
+        "comfyui",
+        "comfyui-v0.49.0"
+      ],
+      "source_name": "Release · comfyanonymous/ComfyUI",
+      "source_type": "github_release",
+      "title": "comfyanonymous/ComfyUI 发布 v0.49.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:langchain-ai/langgraph@checkpoint==4.4.0": {
+      "entities": [
+        "langgraph"
+      ],
+      "source_name": "Release · langchain-ai/langgraph",
+      "source_type": "github_release",
+      "title": "langchain-ai/langgraph 发布 langgraph-checkpoint==4.4.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:vllm-project/vllm@v0.32.0": {
+      "entities": [
+        "vllm",
+        "vllm-project",
+        "vllm-v0.32.0"
+      ],
+      "source_name": "Release · vllm-project/vllm",
+      "source_type": "github_release",
+      "title": "vllm-project/vllm 发布 v0.32.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:vllm-project/vllm@v0.33.0rc3": {
+      "entities": [
+        "vllm",
+        "vllm-project",
+        "vllm-v0.33.0"
+      ],
+      "source_name": "Release · vllm-project/vllm",
+      "source_type": "github_release",
+      "title": "vllm-project/vllm 发布 v0.33.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:vllm-project/vllm@v0.34.0": {
+      "entities": [
+        "vllm",
+        "vllm-project",
+        "vllm-v0.34.0"
+      ],
+      "source_name": "Release · vllm-project/vllm",
+      "source_type": "github_release",
+      "title": "vllm-project/vllm 发布 v0.34.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:vllm-project/vllm@v0.35.0": {
+      "entities": [
+        "vllm",
+        "vllm-project",
+        "vllm-v0.35.0"
+      ],
+      "source_name": "Release · vllm-project/vllm",
+      "source_type": "github_release",
+      "title": "vllm-project/vllm 发布 v0.35.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/art-paper-data": {
+      "entities": [
+        "anthropics",
+        "art-paper-data"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/art-paper-data",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/flashprove": {
+      "entities": [
+        "anthropics",
+        "flashprove"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/FlashProve",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/multi-agent-political-economy": {
+      "entities": [
+        "anthropics",
+        "multi-agent-political-economy"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/multi-agent-political-economy",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/terraform-provider-anthropic": {
+      "entities": [
+        "anthropics",
+        "terraform-provider-anthropic"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/terraform-provider-anthropic",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:black-forest-labs/flux-3-image-klein": {
+      "entities": [
+        "black-forest-labs",
+        "flux-3",
+        "flux-3-image-klein"
+      ],
+      "source_name": "GitHub · black-forest-labs",
+      "source_type": "github_repo",
+      "title": "新公开仓库：black-forest-labs/flux-3-image-klein",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:bytedance-seed/cola2": {
+      "entities": [
+        "bytedance-seed",
+        "cola2"
+      ],
+      "source_name": "GitHub · ByteDance-Seed",
+      "source_type": "github_repo",
+      "title": "新公开仓库：ByteDance-Seed/Cola2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:bytedance-seed/genfirst": {
+      "entities": [
+        "bytedance-seed",
+        "genfirst"
+      ],
+      "source_name": "GitHub · ByteDance-Seed",
+      "source_type": "github_repo",
+      "title": "新公开仓库：ByteDance-Seed/GenFirst",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:bytedance-seed/rlec": {
+      "entities": [
+        "bytedance-seed",
+        "rlec"
+      ],
+      "source_name": "GitHub · ByteDance-Seed",
+      "source_type": "github_repo",
+      "title": "新公开仓库：ByteDance-Seed/RLEC",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:bytedance-seed/sae-interprets-moe": {
+      "entities": [
+        "bytedance-seed",
+        "sae-interprets-moe"
+      ],
+      "source_name": "GitHub · ByteDance-Seed",
+      "source_type": "github_repo",
+      "title": "新公开仓库：ByteDance-Seed/SAE-interprets-MoE",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:deepseek-ai/chat-demo": {
+      "entities": [
+        "chat-demo",
+        "deepseek-ai"
+      ],
+      "source_name": "GitHub · deepseek-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：deepseek-ai/chat-demo",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:deepseek-ai/deepinfer": {
+      "entities": [
+        "deepinfer",
+        "deepseek-ai"
+      ],
+      "source_name": "GitHub · deepseek-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：deepseek-ai/DeepInfer",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:deepseek-ai/dsh-libreoffice-kit": {
+      "entities": [
+        "deepseek-ai",
+        "dsh-libreoffice-kit"
+      ],
+      "source_name": "GitHub · deepseek-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：deepseek-ai/dsh-libreoffice-kit",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:deepseek-ai/dsh-superagent-prototype": {
+      "entities": [
+        "deepseek-ai",
+        "dsh-superagent-prototype"
+      ],
+      "source_name": "GitHub · deepseek-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：deepseek-ai/dsh-superagent-prototype",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:google-gemini/demolab": {
+      "entities": [
+        "demolab",
+        "gemini",
+        "google-gemini"
+      ],
+      "source_name": "GitHub · google-gemini",
+      "source_type": "github_repo",
+      "title": "新公开仓库：google-gemini/demolab",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:google-gemini/gemini-4-demo-vanilla-3d": {
+      "entities": [
+        "gemini",
+        "gemini-4",
+        "gemini-4-demo-vanilla-3d",
+        "google-gemini"
+      ],
+      "source_name": "GitHub · google-gemini",
+      "source_type": "github_repo",
+      "title": "新公开仓库：google-gemini/gemini-4-demo-vanilla-3D",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:google-gemini/gemini-managed-agents-workshop": {
+      "entities": [
+        "gemini",
+        "gemini-managed",
+        "gemini-managed-agents-workshop",
+        "google-gemini"
+      ],
+      "source_name": "GitHub · google-gemini",
+      "source_type": "github_repo",
+      "title": "新公开仓库：google-gemini/gemini-managed-agents-workshop",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:google-gemini/hermes-gemini-api-plugin": {
+      "entities": [
+        "gemini",
+        "gemini-api",
+        "google-gemini",
+        "hermes-gemini-api-plugin"
+      ],
+      "source_name": "GitHub · google-gemini",
+      "source_type": "github_repo",
+      "title": "新公开仓库：google-gemini/hermes-gemini-api-plugin",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:lightricks/.github": {
+      "entities": [
+        ".github",
+        "lightricks"
+      ],
+      "source_name": "GitHub · Lightricks",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Lightricks/.github",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:lightricks/ltx-cursor-plugin": {
+      "entities": [
+        "cursor-plugin",
+        "lightricks",
+        "ltx-cursor-plugin"
+      ],
+      "source_name": "GitHub · Lightricks",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Lightricks/ltx-cursor-plugin",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:lightricks/ltx-desktop": {
+      "entities": [
+        "lightricks",
+        "ltx-desktop"
+      ],
+      "source_name": "GitHub · Lightricks",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Lightricks/LTX-Desktop",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:meta-llama/llama-api-python": {
+      "entities": [
+        "llama",
+        "llama-api",
+        "llama-api-python",
+        "meta-llama"
+      ],
+      "source_name": "GitHub · meta-llama",
+      "source_type": "github_repo",
+      "title": "新公开仓库：meta-llama/llama-api-python",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:meta-llama/llama-api-typescript": {
+      "entities": [
+        "llama",
+        "llama-api",
+        "llama-api-typescript",
+        "meta-llama"
+      ],
+      "source_name": "GitHub · meta-llama",
+      "source_type": "github_repo",
+      "title": "新公开仓库：meta-llama/llama-api-typescript",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:meta-llama/synthetic-data-kit": {
+      "entities": [
+        "llama",
+        "meta-llama",
+        "synthetic-data-kit"
+      ],
+      "source_name": "GitHub · meta-llama",
+      "source_type": "github_repo",
+      "title": "新公开仓库：meta-llama/synthetic-data-kit",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:minimax-ai/finance-last-exam": {
+      "entities": [
+        "finance-last-exam",
+        "minimax-ai"
+      ],
+      "source_name": "GitHub · MiniMax-AI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MiniMax-AI/Finance-Last-Exam",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:minimax-ai/mflashkv": {
+      "entities": [
+        "mflashkv",
+        "minimax-ai"
+      ],
+      "source_name": "GitHub · MiniMax-AI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MiniMax-AI/MFlashKV",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:minimax-ai/minimax-m4": {
+      "entities": [
+        "minimax-ai",
+        "minimax-m4"
+      ],
+      "source_name": "GitHub · MiniMax-AI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MiniMax-AI/MiniMax-M4",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:minimax-ai/research": {
+      "entities": [
+        "minimax-ai",
+        "research"
+      ],
+      "source_name": "GitHub · MiniMax-AI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MiniMax-AI/Research",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:modelcontextprotocol/core-primitives-wg": {
+      "entities": [
+        "core-primitives-wg",
+        "modelcontextprotocol"
+      ],
+      "source_name": "GitHub · modelcontextprotocol",
+      "source_type": "github_repo",
+      "title": "新公开仓库：modelcontextprotocol/core-primitives-wg",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:modelcontextprotocol/php-sdk-client": {
+      "entities": [
+        "modelcontextprotocol",
+        "php-sdk-client"
+      ],
+      "source_name": "GitHub · modelcontextprotocol",
+      "source_type": "github_repo",
+      "title": "新公开仓库：modelcontextprotocol/php-sdk-client",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:modelcontextprotocol/php-sdk-schema": {
+      "entities": [
+        "modelcontextprotocol",
+        "php-sdk-schema"
+      ],
+      "source_name": "GitHub · modelcontextprotocol",
+      "source_type": "github_repo",
+      "title": "新公开仓库：modelcontextprotocol/php-sdk-schema",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:modelcontextprotocol/php-sdk-server": {
+      "entities": [
+        "modelcontextprotocol",
+        "php-sdk-server"
+      ],
+      "source_name": "GitHub · modelcontextprotocol",
+      "source_type": "github_repo",
+      "title": "新公开仓库：modelcontextprotocol/php-sdk-server",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:moonshotai/kha": {
+      "entities": [
+        "moonshotai"
+      ],
+      "source_name": "GitHub · MoonshotAI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MoonshotAI/kha",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:moonshotai/kimi-k3": {
+      "entities": [
+        "kimi-k3",
+        "moonshotai"
+      ],
+      "source_name": "GitHub · MoonshotAI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MoonshotAI/Kimi-K3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:moonshotai/moonep": {
+      "entities": [
+        "moonep",
+        "moonshotai"
+      ],
+      "source_name": "GitHub · MoonshotAI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MoonshotAI/MoonEP",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:moonshotai/tcsexam": {
+      "entities": [
+        "moonshotai",
+        "tcsexam"
+      ],
+      "source_name": "GitHub · MoonshotAI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MoonshotAI/TCSExam",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:openai/auth-javascript": {
+      "entities": [
+        "auth-javascript"
+      ],
+      "source_name": "GitHub · openai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：openai/auth-javascript",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:openai/mcpfs": {
+      "entities": [
+        "mcpfs"
+      ],
+      "source_name": "GitHub · openai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：openai/mcpfs",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:openai/textgrain": {
+      "entities": [
+        "textgrain"
+      ],
+      "source_name": "GitHub · openai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：openai/textgrain",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:openai/traces.gl": {
+      "entities": [
+        "traces.gl"
+      ],
+      "source_name": "GitHub · openai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：openai/traces.gl",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:qwenlm/babelarena": {
+      "entities": [
+        "babelarena",
+        "qwenlm"
+      ],
+      "source_name": "GitHub · QwenLM",
+      "source_type": "github_repo",
+      "title": "新公开仓库：QwenLM/BabelArena",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:qwenlm/blenderworld": {
+      "entities": [
+        "blenderworld",
+        "qwenlm"
+      ],
+      "source_name": "GitHub · QwenLM",
+      "source_type": "github_repo",
+      "title": "新公开仓库：QwenLM/BlenderWorld",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:qwenlm/qwen-live-delivery-plugin": {
+      "entities": [
+        "qwen-live",
+        "qwen-live-delivery-plugin",
+        "qwenlm"
+      ],
+      "source_name": "GitHub · QwenLM",
+      "source_type": "github_repo",
+      "title": "新公开仓库：QwenLM/Qwen-Live-Delivery-Plugin",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:qwenlm/qwen-svg": {
+      "entities": [
+        "qwen-svg",
+        "qwenlm"
+      ],
+      "source_name": "GitHub · QwenLM",
+      "source_type": "github_repo",
+      "title": "新公开仓库：QwenLM/Qwen-SVG",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:stepfun-ai/mobius-disjointness": {
+      "entities": [
+        "mobius-disjointness",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "GitHub · stepfun-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：stepfun-ai/mobius-disjointness",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:stepfun-ai/step-5-preview": {
+      "entities": [
+        "step-5",
+        "step-5-preview",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "GitHub · stepfun-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：stepfun-ai/Step-5-Preview",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:stepfun-ai/step-code": {
+      "entities": [
+        "step-code",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "GitHub · stepfun-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：stepfun-ai/Step-Code",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:stepfun-ai/step-cookbook": {
+      "entities": [
+        "step-cookbook",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "GitHub · stepfun-ai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：stepfun-ai/Step-Cookbook",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:tencent-hunyuan/hy-embodied-apexio-1.0": {
+      "entities": [
+        "hunyuan",
+        "hy-embodied-apexio-1.0",
+        "tencent-hunyuan"
+      ],
+      "source_name": "GitHub · Tencent-Hunyuan",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:tencent-hunyuan/hybiobench": {
+      "entities": [
+        "hunyuan",
+        "hybiobench",
+        "tencent-hunyuan"
+      ],
+      "source_name": "GitHub · Tencent-Hunyuan",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Tencent-Hunyuan/HyBioBench",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:tencent-hunyuan/infradev": {
+      "entities": [
+        "hunyuan",
+        "infradev",
+        "tencent-hunyuan"
+      ],
+      "source_name": "GitHub · Tencent-Hunyuan",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Tencent-Hunyuan/InfraDev",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:tencent-hunyuan/rirope": {
+      "entities": [
+        "hunyuan",
+        "rirope",
+        "tencent-hunyuan"
+      ],
+      "source_name": "GitHub · Tencent-Hunyuan",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Tencent-Hunyuan/RiRoPE",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:wan-video/wan-animate-2": {
+      "entities": [
+        "wan-animate",
+        "wan-animate-2",
+        "wan-video"
+      ],
+      "source_name": "GitHub · Wan-Video",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Wan-Video/Wan-Animate-2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:wan-video/wan-dancer": {
+      "entities": [
+        "wan-dancer",
+        "wan-video"
+      ],
+      "source_name": "GitHub · Wan-Video",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Wan-Video/Wan-Dancer",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:wan-video/wan-skills": {
+      "entities": [
+        "wan-skills",
+        "wan-video"
+      ],
+      "source_name": "GitHub · Wan-Video",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Wan-Video/Wan-skills",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:wan-video/wan2.2": {
+      "entities": [
+        "wan-video",
+        "wan2.2"
+      ],
+      "source_name": "GitHub · Wan-Video",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Wan-Video/Wan2.2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:xai-org/community-writer": {
+      "entities": [
+        "community-writer",
+        "xai-org"
+      ],
+      "source_name": "GitHub · xai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：xai-org/community-writer",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:xai-org/customer-education-workshops": {
+      "entities": [
+        "customer-education-workshops",
+        "xai-org"
+      ],
+      "source_name": "GitHub · xai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：xai-org/customer-education-workshops",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:xai-org/grok-build": {
+      "entities": [
+        "grok-build",
+        "xai-org"
+      ],
+      "source_name": "GitHub · xai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：xai-org/grok-build",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:xai-org/xai-sdk-ts": {
+      "entities": [
+        "xai-org",
+        "xai-sdk-ts"
+      ],
+      "source_name": "GitHub · xai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：xai-org/xai-sdk-ts",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:zai-org/aise-bench": {
+      "entities": [
+        "aise-bench",
+        "zai-org"
+      ],
+      "source_name": "GitHub · zai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：zai-org/AISE-Bench",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:zai-org/surveyreview": {
+      "entities": [
+        "surveyreview",
+        "zai-org"
+      ],
+      "source_name": "GitHub · zai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：zai-org/SurveyReview",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:zai-org/zcode": {
+      "entities": [
+        "zai-org",
+        "zcode"
+      ],
+      "source_name": "GitHub · zai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：zai-org/ZCode",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:zai-org/zcode-plugins": {
+      "entities": [
+        "zai-org",
+        "zcode-plugins"
+      ],
+      "source_name": "GitHub · zai-org",
+      "source_type": "github_repo",
+      "title": "新公开仓库：zai-org/zcode-plugins",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:black-forest-labs/flung-8b": {
+      "entities": [
+        "black-forest-labs"
+      ],
+      "source_name": "HuggingFace · black-forest-labs",
+      "source_type": "hf_model",
+      "title": "官模首发：black-forest-labs/flung-8b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:black-forest-labs/flux-3-image-klein": {
+      "entities": [
+        "black-forest-labs",
+        "flux-3"
+      ],
+      "source_name": "HuggingFace · black-forest-labs",
+      "source_type": "hf_model",
+      "title": "官模首发：black-forest-labs/flux-3-image-klein",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:black-forest-labs/flux-3-image-klein-comfy": {
+      "entities": [
+        "black-forest-labs",
+        "flux-3"
+      ],
+      "source_name": "HuggingFace · black-forest-labs",
+      "source_type": "hf_model",
+      "title": "官模首发：black-forest-labs/flux-3-image-klein-comfy",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:black-forest-labs/flux-3-image-klein-pup": {
+      "entities": [
+        "black-forest-labs",
+        "flux-3"
+      ],
+      "source_name": "HuggingFace · black-forest-labs",
+      "source_type": "hf_model",
+      "title": "官模首发：black-forest-labs/flux-3-image-klein-pup",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:black-forest-labs/hf-spaces-moderation-client": {
+      "entities": [
+        "black-forest-labs"
+      ],
+      "source_name": "HuggingFace · black-forest-labs",
+      "source_type": "hf_model",
+      "title": "官模首发：black-forest-labs/hf-spaces-moderation-client",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/cola2": {
+      "entities": [
+        "bytedance-seed"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/Cola2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/cross-layer-topk-clt": {
+      "entities": [
+        "bytedance-seed"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/Cross-Layer-TopK-CLT",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/genfirst": {
+      "entities": [
+        "bytedance-seed"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/GenFirst",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/par": {
+      "entities": [
+        "bytedance-seed"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/PAR",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/qwen3-30b-a3b-moe-sae": {
+      "entities": [
+        "bytedance-seed",
+        "qwen3"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:bytedance-seed/taskmem": {
+      "entities": [
+        "bytedance-seed"
+      ],
+      "source_name": "HuggingFace · ByteDance-Seed",
+      "source_type": "hf_model",
+      "title": "官模首发：ByteDance-Seed/TaskMem",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4-Flash-0731",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4-flash-vision-exp": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4-pro-0813": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4-Pro-0813",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4.1-flash": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4.1-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4.1-flash-1017": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:deepseek-ai/deepseek-v4.1-flash-1214": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "HuggingFace · deepseek-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/cellgemma-e4b": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/cellgemma-e4b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/embeddinggemma-2": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/embeddinggemma-2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/gnm-v3": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/gnm-v3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/magenta-realtime-3": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/magenta-realtime-3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/medgemma-2-26b-a4b-it": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/medgemma-2-26B-A4B-it",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/medgemma-2-e4b-it": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/medgemma-2-E4B-it",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2-marking": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2-Marking",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2.5-22b-ic-lora-alpha-gen": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2.5-22b-IC-LoRA-Alpha-Gen",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2.5-22b-ic-lora-layout-to-render": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2.5-22b-ic-lora-refine-details": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2.5-22b-ic-lora-restore": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2.5-22b-IC-LoRA-Restore",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:lightricks/ltx-2.5-22b-ic-lora-sdr-to-hdr": {
+      "entities": [
+        "lightricks"
+      ],
+      "source_name": "HuggingFace · Lightricks",
+      "source_type": "hf_model",
+      "title": "官模首发：Lightricks/LTX-2.5-22b-IC-LoRA-SDR-To-HDR",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-4-maverick-17b-128e-instruct-fp8-original": {
+      "entities": [
+        "llama",
+        "llama-4",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8-Original",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-4-maverick-17b-128e-instruct-original": {
+      "entities": [
+        "llama",
+        "llama-4",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-4-Maverick-17B-128E-Instruct-Original",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-4-maverick-17b-128e-original": {
+      "entities": [
+        "llama",
+        "llama-4",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-4-Maverick-17B-128E-Original",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-guard-4-12b": {
+      "entities": [
+        "llama",
+        "llama-guard",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-Guard-4-12B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-prompt-guard-2-22m": {
+      "entities": [
+        "llama",
+        "llama-prompt",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-Prompt-Guard-2-22M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:meta-llama/llama-prompt-guard-2-86m": {
+      "entities": [
+        "llama",
+        "llama-prompt",
+        "meta-llama"
+      ],
+      "source_name": "HuggingFace · meta-llama",
+      "source_type": "hf_model",
+      "title": "官模首发：meta-llama/Llama-Prompt-Guard-2-86M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-h3": {
+      "entities": [
+        "minimax-h3",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-H3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-h3-image": {
+      "entities": [
+        "minimax-h3",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-H3-Image",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-h3-image-pe": {
+      "entities": [
+        "minimax-h3",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-H3-Image-PE",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-m3-mxfp8": {
+      "entities": [
+        "minimax-m3",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-M3-MXFP8",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-m3.1-flash": {
+      "entities": [
+        "minimax-m3.1",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-M3.1-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:minimaxai/minimax-music3": {
+      "entities": [
+        "minimax-music3",
+        "minimaxai"
+      ],
+      "source_name": "HuggingFace · MiniMaxAI",
+      "source_type": "hf_model",
+      "title": "官模首发：MiniMaxAI/MiniMax-Music3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/mistral-large-4-1t-a52b-nvfp4": {
+      "entities": [
+        "mistral-large",
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Mistral-Large-4-1T-A52B-NVFP4",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/mistral-multimodal-embed-1b": {
+      "entities": [
+        "mistral-multimodal",
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Mistral-Multimodal-Embed-1B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/timestral-123m": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Timestral-123M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/timestral-209m": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Timestral-209M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/timestral-28m": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Timestral-28M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:mistralai/timestral-5m": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/Timestral-5M",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k2-thinking": {
+      "entities": [
+        "kimi-k2",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K2-Thinking",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k2.5": {
+      "entities": [
+        "kimi-k2.5",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K2.5",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k2.6": {
+      "entities": [
+        "kimi-k2.6",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K2.6",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k2.7-code": {
+      "entities": [
+        "kimi-k2.7",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K2.7-Code",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k3": {
+      "entities": [
+        "kimi-k3",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:moonshotai/kimi-k3.1-pro": {
+      "entities": [
+        "kimi-k3.1",
+        "moonshotai"
+      ],
+      "source_name": "HuggingFace · moonshotai",
+      "source_type": "hf_model",
+      "title": "官模首发：moonshotai/Kimi-K3.1-Pro",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/circuit-sparsity": {
+      "entities": [],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/circuit-sparsity",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/gpt-oss-120b": {
+      "entities": [
+        "gpt-oss"
+      ],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/gpt-oss-120b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/gpt-oss-20b": {
+      "entities": [
+        "gpt-oss"
+      ],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/gpt-oss-20b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/gpt-oss-safeguard-120b": {
+      "entities": [
+        "gpt-oss"
+      ],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/gpt-oss-safeguard-120b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/gpt-oss-safeguard-20b": {
+      "entities": [
+        "gpt-oss"
+      ],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/gpt-oss-safeguard-20b",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:openai/privacy-filter": {
+      "entities": [],
+      "source_name": "HuggingFace · openai",
+      "source_type": "hf_model",
+      "title": "官模首发：openai/privacy-filter",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:qwen/qwen-image-2.1": {
+      "entities": [
+        "qwen",
+        "qwen-image"
+      ],
+      "source_name": "HuggingFace · Qwen",
+      "source_type": "hf_model",
+      "title": "官模首发：Qwen/Qwen-Image-2.1",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:qwen/qwen-image-2.1-pe-i2i": {
+      "entities": [
+        "qwen",
+        "qwen-image"
+      ],
+      "source_name": "HuggingFace · Qwen",
+      "source_type": "hf_model",
+      "title": "官模首发：Qwen/Qwen-Image-2.1-PE-I2I",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:qwen/qwen-image-2.1-pe-t2i": {
+      "entities": [
+        "qwen",
+        "qwen-image"
+      ],
+      "source_name": "HuggingFace · Qwen",
+      "source_type": "hf_model",
+      "title": "官模首发：Qwen/Qwen-Image-2.1-PE-T2I",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:qwen/qwen-image-2.1-turbo": {
+      "entities": [
+        "qwen",
+        "qwen-image"
+      ],
+      "source_name": "HuggingFace · Qwen",
+      "source_type": "hf_model",
+      "title": "官模首发：Qwen/Qwen-Image-2.1-Turbo",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:qwen/qwen4-35b-a3b": {
+      "entities": [
+        "qwen",
+        "qwen4"
+      ],
+      "source_name": "HuggingFace · Qwen",
+      "source_type": "hf_model",
+      "title": "官模首发：Qwen/Qwen4-35B-A3B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:stepfun-ai/step-3.7-flash-fp8": {
+      "entities": [
+        "step-3.7",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "HuggingFace · stepfun-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：stepfun-ai/Step-3.7-Flash-FP8",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:stepfun-ai/step-3.7-flash-nvfp4": {
+      "entities": [
+        "step-3.7",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "HuggingFace · stepfun-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：stepfun-ai/Step-3.7-Flash-NVFP4",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:stepfun-ai/step-5-preview": {
+      "entities": [
+        "step-5",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "HuggingFace · stepfun-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：stepfun-ai/Step-5-Preview",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:stepfun-ai/step-5-preview-nvfp4": {
+      "entities": [
+        "step-5",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "HuggingFace · stepfun-ai",
+      "source_type": "hf_model",
+      "title": "官模首发：stepfun-ai/Step-5-Preview-NVFP4",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:tencent/livoice-simul-4b": {
+      "entities": [
+        "tencent"
+      ],
+      "source_name": "HuggingFace · tencent",
+      "source_type": "hf_model",
+      "title": "官模首发：tencent/LIVoice-Simul-4B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:tencent/wepocketmodel1.0-2b-mlx-4bit": {
+      "entities": [
+        "tencent"
+      ],
+      "source_name": "HuggingFace · tencent",
+      "source_type": "hf_model",
+      "title": "官模首发：tencent/WePocketModel1.0-2B-MLX-4bit",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan-dancer-14b": {
+      "entities": [
+        "wan-ai",
+        "wan-dancer"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan-Dancer-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan2.2-animate-14b": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan2.2-Animate-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan2.2-animate-14b-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan2.2-Animate-14B-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan2.2-animate-2-14b": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan2.2-Animate-2-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan2.2-animate-2-14b-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan2.2-Animate-2-14B-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:wan-ai/wan2.2-animate-2-14b-distilled-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "HuggingFace · Wan-AI",
+      "source_type": "hf_model",
+      "title": "官模首发：Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:zai-org/glm-5.2": {
+      "entities": [
+        "glm-5.2",
+        "zai-org"
+      ],
+      "source_name": "HuggingFace · zai-org",
+      "source_type": "hf_model",
+      "title": "官模首发：zai-org/GLM-5.2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:zai-org/glm-5.3": {
+      "entities": [
+        "glm-5.3",
+        "zai-org"
+      ],
+      "source_name": "HuggingFace · zai-org",
+      "source_type": "hf_model",
+      "title": "官模首发：zai-org/GLM-5.3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:zai-org/glm-5.3-flash": {
+      "entities": [
+        "glm-5.3",
+        "zai-org"
+      ],
+      "source_name": "HuggingFace · zai-org",
+      "source_type": "hf_model",
+      "title": "官模首发：zai-org/GLM-5.3-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hn:50902382": {
+      "entities": [
+        "math"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4-Flash-0731",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4-flash-vision-exp": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4-pro-0813": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4-Pro-0813",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4.1-flash": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4.1-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4.1-flash-1017": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:deepseek-ai/deepseek-v4.1-flash-1214": {
+      "entities": [
+        "deepseek-ai",
+        "deepseek-v4.1"
+      ],
+      "source_name": "魔搭 · deepseek-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-h3": {
+      "entities": [
+        "minimax",
+        "minimax-h3"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-H3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-h3-image": {
+      "entities": [
+        "minimax",
+        "minimax-h3"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-H3-Image",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-m2": {
+      "entities": [
+        "minimax",
+        "minimax-m2"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-M2",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-m2.1": {
+      "entities": [
+        "minimax",
+        "minimax-m2.1"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-M2.1",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-m2.5": {
+      "entities": [
+        "minimax",
+        "minimax-m2.5"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-M2.5",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:minimax/minimax-m3": {
+      "entities": [
+        "minimax",
+        "minimax-m3"
+      ],
+      "source_name": "魔搭 · MiniMax",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：MiniMax/MiniMax-M3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:qwen/qwen2-1.5b-instruct": {
+      "entities": [
+        "qwen",
+        "qwen2"
+      ],
+      "source_name": "魔搭 · Qwen",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Qwen/Qwen2-1.5B-Instruct",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:qwen/qwen2-vl-2b-instruct": {
+      "entities": [
+        "qwen",
+        "qwen2"
+      ],
+      "source_name": "魔搭 · Qwen",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Qwen/Qwen2-VL-2B-Instruct",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:qwen/qwen3.5-27b": {
+      "entities": [
+        "qwen",
+        "qwen3.5"
+      ],
+      "source_name": "魔搭 · Qwen",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Qwen/Qwen3.5-27B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:qwen/qwen3.5-35b-a3b": {
+      "entities": [
+        "qwen",
+        "qwen3.5"
+      ],
+      "source_name": "魔搭 · Qwen",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Qwen/Qwen3.5-35B-A3B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:qwen/qwen4-35b-a3b": {
+      "entities": [
+        "qwen",
+        "qwen4"
+      ],
+      "source_name": "魔搭 · Qwen",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Qwen/Qwen4-35B-A3B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:stepfun-ai/step-3.5-flash": {
+      "entities": [
+        "step-3.5",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "魔搭 · stepfun-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：stepfun-ai/Step-3.5-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:stepfun-ai/step-3.7-flash": {
+      "entities": [
+        "step-3.7",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "魔搭 · stepfun-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：stepfun-ai/Step-3.7-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:stepfun-ai/step-5-preview": {
+      "entities": [
+        "step-5",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "魔搭 · stepfun-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：stepfun-ai/Step-5-Preview",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:stepfun-ai/step-5-preview-nvfp4": {
+      "entities": [
+        "step-5",
+        "stepfun",
+        "stepfun-ai"
+      ],
+      "source_name": "魔搭 · stepfun-ai",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：stepfun-ai/Step-5-Preview-NVFP4",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan-dancer-14b": {
+      "entities": [
+        "wan-ai",
+        "wan-dancer"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan-Dancer-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan2.2-animate-14b": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan2.2-Animate-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan2.2-animate-14b-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan2.2-Animate-14B-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan2.2-animate-2-14b": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan2.2-Animate-2-14B",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan2.2-animate-2-14b-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan2.2-Animate-2-14B-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:wan-ai/wan2.2-animate-2-14b-distilled-diffusers": {
+      "entities": [
+        "wan-ai",
+        "wan2.2"
+      ],
+      "source_name": "魔搭 · Wan-AI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:zhipuai/glm-5.2-fp8": {
+      "entities": [
+        "glm-5.2",
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/GLM-5.2-FP8",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:zhipuai/glm-5.3": {
+      "entities": [
+        "glm-5.3",
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/GLM-5.3",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:zhipuai/glm-5.3-flash": {
+      "entities": [
+        "glm-5.3",
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/GLM-5.3-Flash",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:zhipuai/glm-ocr": {
+      "entities": [
+        "glm-ocr",
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/GLM-OCR",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#11-19-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-api"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "November 19, 2026：Genie 4 (genie-4) generally available (GA): Released Genie 4 (genie-4) on the Interactions API (v1beta) for real-time interactive world gene",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-01-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-4",
+        "gemini-api"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 1, 2026：Gemini 4 Argon deprecation: gemini-4-argon is deprecated. Effective December 15, 2026, Gemini 4 Argon will no longer be available to select ",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-02-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-3.8",
+        "gemini-4",
+        "gemini-api",
+        "gemini-live",
+        "step-reasoning"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 2, 2026：Gemini 4 Live (gemini-4-live): Released Gemini 4 Live (gemini-4-live) on the Gemini Live API. It unifies fast default dialogue and deeper ba",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-03-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-4",
+        "gemini-api",
+        "steps"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 3, 2026：Mid-conversation system instructions (Public Preview): The Interactions API now supports systeminput steps (v1beta). Send new system instruc",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-04-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-4",
+        "gemini-api"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 4, 2026：Durable implicit caching (SSD) for Gemini 4 models: Gemini 4 models can now store evicted implicit cache prefixes in encrypted durable stora",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-08-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-api",
+        "gemini-managed"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 8, 2026：Managed Agents Dashboard in Google AI Studio: Launched the Managed Agents Dashboard (Observe > Agents) to observe, configure, trigger, and d",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-10-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-3.5",
+        "gemini-api",
+        "gemini-transcribe"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 10, 2026：Gemini Transcribe 1 (gemini-transcribe-1): Released Gemini Transcribe 1 on the Interactions API and generateContent API as a drop-in upgrade",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-11-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-4",
+        "gemini-api"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 11, 2026：Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Ge",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4-Flash-Vision-Exp 发布",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-更新": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4-Flash 更新",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-pro-更新": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4-Pro 更新",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1017-更新": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4.1",
+        "deepseek-v41",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4.1-Flash-1017 更新",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1214-更新": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4.1",
+        "deepseek-v41",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4.1-Flash-1214 更新",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-发布": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek-v4.1",
+        "deepseek-v41",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "DeepSeek-V4.1-Flash 发布",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "发布全家桶应用 API",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#开放自研搜索-api": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "开放自研搜索 API",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://cursor.com/changelog/agent-sdk": {
+      "entities": [
+        "cursor changelog",
+        "cursor.com"
+      ],
+      "source_name": "Cursor Changelog",
+      "source_type": "official_page",
+      "title": "Oct 20, 2026",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://cursor.com/changelog/build-live-apps": {
+      "entities": [
+        "cursor changelog",
+        "cursor.com"
+      ],
+      "source_name": "Cursor Changelog",
+      "source_type": "official_page",
+      "title": "Nov 5, 2026",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://cursor.com/changelog/cloud-agent-canvases-and-environments": {
+      "entities": [
+        "cursor changelog",
+        "cursor.com"
+      ],
+      "source_name": "Cursor Changelog",
+      "source_type": "official_page",
+      "title": "Oct 16, 2026",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://cursor.com/changelog/multiplayer-slack": {
+      "entities": [
+        "cursor changelog",
+        "cursor.com"
+      ],
+      "source_name": "Cursor Changelog",
+      "source_type": "official_page",
+      "title": "Dec 7, 2026",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://cursor.com/changelog/voice-chat": {
+      "entities": [
+        "cursor changelog",
+        "cursor.com"
+      ],
+      "source_name": "Cursor Changelog",
+      "source_type": "official_page",
+      "title": "Nov 6, 2026",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://platform.claude.com/docs/en/release-notes/overview#december-14-2026": {
+      "entities": [
+        "claude platform release notes",
+        "claude.com"
+      ],
+      "source_name": "Claude Platform Release Notes",
+      "source_type": "official_page",
+      "title": "December 14, 2026：The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a val",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "AI for Science expands to foundations and research institutions",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/anthropic-prices-initial-public-offering": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Anthropic prices initial public offering",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/expanding-partnership-gsa": {
+      "entities": [
+        "anthropic news",
+        "claude-to"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/ipo-close": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/joint-statement-cryptography": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/risk-report-updates": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/roadshow-launch": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/s1-sec": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.minimaxi.com/news/minimax-speech-28": {
+      "entities": [
+        "minimax 官方新闻",
+        "minimax-speech",
+        "minimaxi.com"
+      ],
+      "source_name": "MiniMax 官方新闻",
+      "source_type": "official_page",
+      "title": "MiniMax Speech 2.8",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "3 things we learned from 60 million AI interactions",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "New updates to SynthID Detector",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/playground-expansion": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/products-and-platforms/products/search/nano-banana-3-search": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
+      "entities": [
+        "gemini-4",
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
+      "entities": [
+        "nvidia blog (ai & 算力)"
+      ],
+      "source_name": "NVIDIA Blog (AI & 算力)",
+      "source_type": "official_rss",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blogs.nvidia.com/blog/neurips-open-models-research": {
+      "entities": [
+        "nvidia blog (ai & 算力)"
+      ],
+      "source_name": "NVIDIA Blog (AI & 算力)",
+      "source_type": "official_rss",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
+      "entities": [
+        "nvidia blog (ai & 算力)"
+      ],
+      "source_name": "NVIDIA Blog (AI & 算力)",
+      "source_type": "official_rss",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Accurate, robust transcription for real-world audio",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Easing power grid congestion",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Longitudinal simulations for evaluating AI health agents",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": {
+      "entities": [
+        "gemini-enterprise",
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Tuning evaluation metrics to your agent's domain",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/allenai/google-cloud-neurips": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/color-speech": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Accelerating Color’s beta development with open models",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/hf-s3ream": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/ibm-research/programmatic-inference": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "The Open Data Behind Nemotron Models",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/phonon-15-languages": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Phonon TTS now speaks 15 languages",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/qvac/transcribepsy2": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/training-swarms-part-2": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+      "entities": [
+        "codex",
+        "codex-https",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/business/customer-stories/mixi-codex": {
+      "entities": [
+        "codex",
+        "codex-https",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "How teams across MIXI build software with Codex",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+      "entities": [
+        "codex-https",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/enterprise-ai-in-2027": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/is-insurance-the-answer": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Is insurance the answer?",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/meet-skydive": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Meet Skydive",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/norad-tracks-santa-2026": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/preserving-human-understanding": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/gspo": {
+      "entities": [
+        "qwen 官方博客",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen-image": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen-image",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen-Image: Crafting with Native Text Rendering",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen-image-edit": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen-image",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen-mt": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen-mt",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen-MT: Where Speed Meets Smart Translation",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen-tts": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen-tts",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Time to Speak Some Dialects, Qwen-TTS!",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen-vlo": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen-vlo",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen VLo: From \"Understanding\" the World to \"Depicting\" It",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen3-coder": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen3",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen3-Coder: Agentic Coding in the World",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://qwenlm.github.io/blog/qwen3guard": {
+      "entities": [
+        "qwen 官方博客",
+        "qwen3guard",
+        "qwenlm.github.io"
+      ],
+      "source_name": "Qwen 官方博客",
+      "source_type": "official_rss",
+      "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
+      "ts": "2026-12-15T14:40:42.365566+00:00"
+    }
+  },
+  "seen_urls": {
+    "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-03-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-04-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-更新": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-pro-更新": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1017-更新": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1214-更新": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-发布": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#开放自研搜索-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": "2026-12-15T14:40:42.365566+00:00",
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": "2026-12-15T14:40:42.365566+00:00",
+    "https://blogs.nvidia.com/blog/neurips-open-models-research": "2026-12-15T14:40:42.365566+00:00",
+    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-15T14:40:42.365566+00:00",
+    "https://cursor.com/changelog/agent-sdk": "2026-12-15T14:40:42.365566+00:00",
+    "https://cursor.com/changelog/build-live-apps": "2026-12-15T14:40:42.365566+00:00",
+    "https://cursor.com/changelog/cloud-agent-canvases-and-environments": "2026-12-15T14:40:42.365566+00:00",
+    "https://cursor.com/changelog/multiplayer-slack": "2026-12-15T14:40:42.365566+00:00",
+    "https://cursor.com/changelog/voice-chat": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/ByteDance-Seed/SAE-interprets-MoE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MiniMax-AI/Finance-Last-Exam": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MiniMax-AI/MFlashKV": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MiniMax-AI/MiniMax-M4": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MiniMax-AI/Research": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MoonshotAI/Kimi-K3": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Tencent-Hunyuan/InfraDev": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Tencent-Hunyuan/RiRoPE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Wan-Video/Wan-Animate-2": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Wan-Video/Wan-Dancer": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Wan-Video/Wan-skills": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/multi-agent-political-economy": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/deepseek-ai/chat-demo": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/google-gemini/gemini-managed-agents-workshop": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/google-gemini/hermes-gemini-api-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/modelcontextprotocol/core-primitives-wg": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/modelcontextprotocol/php-sdk-client": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/modelcontextprotocol/php-sdk-schema": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/modelcontextprotocol/php-sdk-server": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/stepfun-ai/Step-Code": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/stepfun-ai/mobius-disjointness": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.34.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xai-org/community-writer": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xai-org/customer-education-workshops": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xai-org/xai-sdk-ts": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/PAR": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/ByteDance-Seed/TaskMem": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2-Marking": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Alpha-Gen": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Restore": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-SDR-To-HDR": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-M3-MXFP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/MiniMaxAI/MiniMax-Music3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen-Image-2.1": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan-Dancer-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan2.2-Animate-14B-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan2.2-Animate-2-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan2.2-Animate-2-14B-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/flung-8b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein-base": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/flux-3-image-klein-pup": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/color-speech": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/hf-s3ream": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/training-swarms-part-2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/cellgemma-e4b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/embeddinggemma-2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/gnm-v3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/magenta-realtime-3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/medgemma-2-26B-A4B-it": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/medgemma-2-E4B-it": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8-Original": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-Original": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Original": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-Guard-4-12B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-22M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Timestral-123M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Timestral-209M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Timestral-28M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/Timestral-5M": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K2-Thinking": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K2.5": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K2.6": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K2.7-Code": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/moonshotai/Kimi-K3.1-Pro": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/circuit-sparsity": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/gpt-oss-120b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/gpt-oss-20b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/gpt-oss-safeguard-120b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/gpt-oss-safeguard-20b": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/openai/privacy-filter": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/stepfun-ai/Step-3.7-Flash-FP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/stepfun-ai/Step-3.7-Flash-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/tencent/LIVoice-Simul-4B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.2-FP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.3-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-M2": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-M2.1": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-M2.5": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/MiniMax/MiniMax-M3": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen2-1.5B-Instruct": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen2-VL-2B-Instruct": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen3.5-27B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen3.5-35B-A3B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B-FP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan-Dancer-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan2.2-Animate-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan2.2-Animate-14B-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan2.2-Animate-2-14B": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan2.2-Animate-2-14B-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.2-FP8": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.3": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.3-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-OCR": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/stepfun-ai/Step-3.5-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/stepfun-ai/Step-3.7-Flash": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://news.ycombinator.com/item": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
+    "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/gspo": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen-image": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen-image-edit": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen-mt": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen-tts": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen-vlo": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen3-coder": "2026-12-15T14:40:42.365566+00:00",
+    "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/expanding-partnership-gsa": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/ipo-close": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/risk-report-updates": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/roadshow-launch": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00"
+  },
+  "version": 1
+}
