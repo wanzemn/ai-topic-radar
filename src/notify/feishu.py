@@ -270,13 +270,21 @@ class FeishuNotifier:
 
         sections = ["\n".join(sec1_lines)]
 
-        # Section 2: Core Purpose (What it does) + Highlights / Specs / Install
+        # Section 2: Chinese Intro + Core Purpose + Highlights / Specs / Install
         sec2_lines: List[str] = []
-        what_text = _escape_md(event.what_it_does or event.summary)
-        if what_text:
-            if len(what_text) > 460:
-                what_text = what_text[:457].rstrip() + "..."
-            sec2_lines.append(f"**📋 它是干嘛的 / 核心内容**\n{what_text}")
+        zh_text = _escape_md(event.zh_intro)
+        raw_text = _escape_md(event.what_it_does or event.summary)
+        if zh_text:
+            if len(zh_text) > 420:
+                zh_text = zh_text[:417].rstrip() + "..."
+            sec2_lines.append(f"**🇨🇳 中文简介（它是干嘛的）**\n{zh_text}")
+            if raw_text and raw_text != zh_text and raw_text[:40].lower() != zh_text[:40].lower():
+                short_raw = raw_text[:200].rstrip() + ("..." if len(raw_text) > 200 else "")
+                sec2_lines.append(f"**📄 原文摘录**\n{short_raw}")
+        elif raw_text:
+            if len(raw_text) > 460:
+                raw_text = raw_text[:457].rstrip() + "..."
+            sec2_lines.append(f"**📋 它是干嘛的 / 核心内容**\n{raw_text}")
 
         if event.highlights:
             hl_lines = ["**✨ 亮眼表现 & 关键规格**"]
@@ -329,9 +337,9 @@ class FeishuNotifier:
         for idx, ev in enumerate(events[:8], start=1):
             elabel = ev.event_type_label or classify_event_type(ev)[1]
             tag = f"⚡共振 · {elabel}" if ev.resonance_with else elabel
-            brief = _escape_md(ev.what_it_does or ev.summary)[:130]
+            brief = _escape_md(ev.zh_intro or ev.what_it_does or ev.summary)[:160]
             fit = f"\n  ↳ 工作流价值：{_escape_md(ev.workflow_fit)}" if ev.workflow_fit else ""
-            brief_part = f"\n  {brief}" if brief else ""
+            brief_part = f"\n  🇨🇳 简介：{brief}" if brief else ""
             lines.append(
                 f"**{idx}. [{tag} · {ev.source_name}]** [{_escape_md(ev.title)}]({ev.url}){brief_part}{fit}"
             )

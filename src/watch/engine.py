@@ -68,9 +68,9 @@ def _write_watch_snapshot(
             lines.append(
                 f"{idx}. **[{etype} · {ev.source_name}]** [{ev.title}]({ev.url}) (`{pub_bjt} BJT`{res})"
             )
-            detail = ev.what_it_does or ev.summary
+            detail = ev.zh_intro or ev.what_it_does or ev.summary
             if detail:
-                lines.append(f"   - 用途/要点：{detail[:260]}")
+                lines.append(f"   - 中文简介：{detail[:280]}")
             if ev.workflow_fit:
                 lines.append(f"   - 工作流价值：{ev.workflow_fit}")
         lines.append("")

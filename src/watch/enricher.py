@@ -56,6 +56,60 @@ METRIC_FACT_RE = re.compile(
     r"(?:\$\d+(?:\.\d+)?(?:/\w+)?|\d+(?:\.\d+)?\s*(?:%|x\b|倍|B\b|M\b|K\s*context|tokens|fps|ms|GB|hours|分钟|美元))",
     re.I,
 )
+CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+ASCII_LETTER_RE = re.compile(r"[A-Za-z]")
+
+
+def needs_zh_translation(text: str) -> bool:
+    """Return True when text is predominantly non-Chinese (e.g. English) and worth translating."""
+    if not text or len(text.strip()) < 12:
+        return False
+    cjk_cnt = len(CJK_RE.findall(text))
+    en_cnt = len(ASCII_LETTER_RE.findall(text))
+    if en_cnt < 12:
+        return False
+    return (cjk_cnt / max(1, cjk_cnt + en_cnt)) < 0.14
+
+
+def translate_to_zh(text: str, max_len: int = 480) -> str:
+    """Zero-key English->Chinese translation using Google GTX with MyMemory fallback."""
+    src = re.sub(r"\s+", " ", (text or "").strip())[:max_len]
+    if not src:
+        return ""
+    if not needs_zh_translation(src):
+        return src
+
+    # Tier 1: Google Translate public GTX endpoint (fast, zero-key, stable on overseas runners)
+    try:
+        with make_watch_client(timeout=8.0) as client:
+            resp = client.get(
+                "https://translate.googleapis.com/translate_a/single",
+                params={"client": "gtx", "sl": "auto", "tl": "zh-CN", "dt": "t", "q": src},
+            )
+            if resp.status_code == 200:
+                payload = resp.json()
+                if isinstance(payload, list) and payload and isinstance(payload[0], list):
+                    joined = "".join(str(seg[0]) for seg in payload[0] if seg and seg[0])
+                    if joined.strip():
+                        return joined.strip()
+    except Exception:
+        pass
+
+    # Tier 2: MyMemory public fallback (free, no key)
+    try:
+        with make_watch_client(timeout=8.0) as client:
+            resp = client.get(
+                "https://api.mymemory.translated.net/get",
+                params={"q": src[:450], "langpair": "en|zh-CN"},
+            )
+            if resp.status_code == 200:
+                translated = ((resp.json().get("responseData") or {}).get("translatedText") or "").strip()
+                if translated and "MYMEMORY WARNING" not in translated.upper():
+                    return translated
+    except Exception:
+        pass
+
+    return ""
 
 
 def classify_event_type(event: WatchEvent, extra_text: str = "") -> Tuple[str, str]:
@@ -403,15 +457,19 @@ def enrich_event(event: WatchEvent, fetch_remote: bool = True) -> WatchEvent:
     event.shoot_angle = angle
 
     # Step 2: Optional LLM Chinese deep briefing (if DEEPSEEK_API_KEY / LLM_API_KEY is configured)
+    llm_applied = False
     if fetch_remote and combined_context:
         llm_res = _llm_analyze_event(event, combined_context)
         if llm_res:
+            llm_applied = True
             llm_type = str(llm_res.get("event_type") or "").strip()
             if llm_type in EVENT_TYPE_META:
                 event.event_type = llm_type
                 event.event_type_label = EVENT_TYPE_META[llm_type][0]
             if llm_res.get("what_it_does"):
-                event.what_it_does = str(llm_res["what_it_does"]).strip()[:420]
+                zh_text = str(llm_res["what_it_does"]).strip()[:420]
+                event.what_it_does = zh_text
+                event.zh_intro = zh_text
             llm_hl = llm_res.get("highlights")
             if isinstance(llm_hl, list) and llm_hl:
                 cleaned_hl = [str(x).strip()[:160] for x in llm_hl if str(x).strip()][:4]
@@ -422,6 +480,25 @@ def enrich_event(event: WatchEvent, fetch_remote: bool = True) -> WatchEvent:
                 event.workflow_fit = str(llm_res["workflow_fit"]).strip()[:140]
             if llm_res.get("shoot_angle"):
                 event.shoot_angle = str(llm_res["shoot_angle"]).strip()[:160]
+
+    # Step 3: Always guarantee a crisp Chinese intro (even with zero LLM API key!)
+    if not llm_applied:
+        source_intro = event.what_it_does or event.summary or event.title
+        if not needs_zh_translation(source_intro):
+            event.zh_intro = source_intro[:420]
+        elif fetch_remote:
+            zh_summary = translate_to_zh(source_intro, max_len=450)
+            if zh_summary:
+                event.zh_intro = zh_summary[:420]
+            # Also translate English feature bullets (skip meta/install lines)
+            translated_hl: List[str] = []
+            for h in event.highlights:
+                if h.startswith(("语言：", "快速安装/调用：")) or not needs_zh_translation(h):
+                    translated_hl.append(h)
+                else:
+                    zh_h = translate_to_zh(h, max_len=200)
+                    translated_hl.append(zh_h or h)
+            event.highlights = translated_hl[:4]
 
     return event
 

@@ -25,6 +25,7 @@ class WatchEvent:
     # Enriched fields populated right before alerting
     event_type: str = ""  # new_model | skill_tool | workflow_mcp | video_media | api_release | industry_news
     event_type_label: str = ""
+    zh_intro: str = ""
     what_it_does: str = ""
     highlights: List[str] = field(default_factory=list)
     workflow_fit: str = ""

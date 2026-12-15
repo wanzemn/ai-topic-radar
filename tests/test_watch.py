@@ -290,11 +290,17 @@ class WatchRadarTests(unittest.TestCase):
         with patch(
             "src.watch.enricher._fetch_github_enrichment",
             return_value=(fake_readme_lead, fake_bullets, "npx super-claude-skill init"),
-        ), patch("src.watch.enricher._llm_analyze_event", return_value=None):
+        ), patch("src.watch.enricher._llm_analyze_event", return_value=None), patch(
+            "src.watch.enricher.translate_to_zh",
+            side_effect=lambda txt, max_len=480: "自动在 Claude Code 内完成多步编码工作流与 PR 自动修复的提效 Skill。"
+            if "Automate" in txt or "Claude Code skill pack" in txt
+            else "支持零配置浏览器质检与 MCP 工具集成",
+        ):
             enrich_event(skill_ev, fetch_remote=True)
 
         self.assertEqual(skill_ev.event_type, "skill_tool")
         self.assertIn("提效 Skill", skill_ev.event_type_label)
+        self.assertIn("自动在 Claude Code", skill_ev.zh_intro)
         self.assertIn("npx super-claude-skill init", "\n".join(skill_ev.highlights))
         self.assertTrue(skill_ev.workflow_fit)
         self.assertTrue(skill_ev.shoot_angle)
@@ -308,7 +314,7 @@ class WatchRadarTests(unittest.TestCase):
         self.assertIn("提效 Skill", card["header"]["title"]["content"])
         card_text = "\n".join(el.get("content", "") for el in card["elements"])
         self.assertIn("事件定性", card_text)
-        self.assertIn("它是干嘛的", card_text)
+        self.assertIn("中文简介", card_text)
         self.assertIn("亮眼表现", card_text)
         self.assertIn("AI 工作流价值", card_text)
         self.assertIn("实测 / 首发切入", card_text)
