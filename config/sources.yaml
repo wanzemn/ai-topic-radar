@@ -1,0 +1,162 @@
+tracks:
+  ai_dev:
+    label: AI 开发
+    keywords:
+    - agent
+    - mcp
+    - rag
+    - llm
+    - claude
+    - cursor
+    - coding
+    - eval
+    - fine-tune
+    - vllm
+    - langgraph
+    - browser-use
+  ai_news:
+    label: AI 资讯
+    keywords:
+    - openai
+    - anthropic
+    - gemini
+    - deepseek
+    - qwen
+    - llama
+    - benchmark
+    - release
+    - paper
+    - multimodal
+    - reasoning
+  ai_video:
+    label: AI 短剧视频
+    keywords:
+    - comfyui
+    - video generation
+    - text-to-video
+    - image-to-video
+    - lip-sync
+    - talking head
+    - consistent character
+    - short film
+    - ai drama
+    - wan2
+    - hunyuan
+    - kling
+    - sora
+    - runway
+    - veo
+    - ltx
+    - flux
+    - seedance
+  opensource_tools:
+    label: 开源工具分享
+    keywords:
+    - open source
+    - self-hosted
+    - cli
+    - desktop
+    - automation
+    - ocr
+    - workflow
+    - local
+    - gui
+    - scraper
+github:
+  enabled: true
+  trending_languages:
+  - ''
+  - python
+  - typescript
+  search_lookback_days: 7
+  min_stars: 50
+  search_queries:
+  - query: topic:ai-agent OR topic:mcp OR mcp-server
+    track: ai_dev
+  - query: comfyui OR lip-sync OR video-generation OR talking-head
+    track: ai_video
+  - query: self-hosted OR cli-tool OR browser-automation llm
+    track: opensource_tools
+  fetch_readme_top_n: 15
+huggingface:
+  enabled: true
+  daily_papers_limit: 20
+  trending_models_limit: 25
+  trending_spaces_limit: 20
+  video_pipeline_tags:
+  - text-to-video
+  - image-to-video
+  - video-to-video
+  - text-to-image
+  - text-to-speech
+reddit:
+  enabled: true
+  limit_per_sub: 12
+  time_filter: day
+  fetch_comments_top_n: 12
+  subreddits:
+  - name: LocalLLaMA
+    track: ai_dev
+  - name: AI_Agents
+    track: ai_dev
+  - name: ClaudeAI
+    track: ai_dev
+  - name: singularity
+    track: ai_news
+  - name: artificial
+    track: ai_news
+  - name: comfyui
+    track: ai_video
+  - name: StableDiffusion
+    track: ai_video
+  - name: aivideo
+    track: ai_video
+  - name: opensource
+    track: opensource_tools
+  - name: selfhosted
+    track: opensource_tools
+  - name: SideProject
+    track: opensource_tools
+youtube:
+  enabled: true
+  lookback_hours: 72
+  max_per_channel: 5
+  fetch_transcript_top_n: 6
+  channels:
+  - name: Two Minute Papers
+    handle: '@TwoMinutePapers'
+    channel_id: UCbfYPyITQ-7l4upoX8nvctg
+    track: ai_news
+  - name: Matt Wolfe
+    handle: '@mreflow'
+    channel_id: UChpleBmo18P08aKCIgti38g
+    track: ai_news
+  - name: AI Jason
+    handle: '@AIJasonZ'
+    channel_id: UCrXSVX9a1mj8l0CMLwKgMVw
+    track: ai_dev
+  - name: Cole Medin
+    handle: '@ColeMedin'
+    channel_id: UCMwVTLZIRRUyyVrkjDpn4pA
+    track: ai_dev
+  - name: Pixaroma
+    handle: '@pixaroma'
+    channel_id: UCmMbwA-s3GZDKVzGZ-kPwaQ
+    track: ai_video
+  - name: NetworkChuck
+    handle: '@NetworkChuck'
+    channel_id: UC9x0AN7BWHpCDHSm9NiJFJQ
+    track: opensource_tools
+  api_search_queries:
+  - query: ComfyUI AI video workflow
+    track: ai_video
+  - query: AI short film consistent character
+    track: ai_video
+  - query: MCP server AI agent
+    track: ai_dev
+x_twitter:
+  enabled: false
+  provider: stub
+  lists: []
+  kol_handles: []
+  keywords: []

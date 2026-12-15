@@ -1,0 +1,51 @@
+name: Daily AI 4-Track Digest
+
+on:
+  schedule:
+    # 北京时间每天 08:30 (= UTC 00:30) 推送四赛道深度选题早报
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: daily-ai-digest
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch 4-track sources and push daily digest to Feishu
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+        run: |
+          python -m src.main run --top 35 --hours 72 --push-feishu
+
+      - name: Upload daily candidates artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-candidates
+          path: output/candidates_*
+          retention-days: 7

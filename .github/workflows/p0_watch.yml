@@ -1,0 +1,104 @@
+name: P0 First-Hand AI Radar
+
+on:
+  schedule:
+    # 每 10 分钟巡逻一次（错开整点防 GitHub Actions 排队抖动）
+    - cron: "3,13,23,33,43,53 * * * *"
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: "静默基线初始化（勾选后只建索引+发1条上线预览卡，不逐条轰炸）"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "仅演练检测（不改状态、不推飞书）"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: p0-first-hand-radar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore watch state from radar-state branch
+        run: |
+          mkdir -p data output
+          if git fetch --depth=1 origin radar-state 2>/dev/null; then
+            git show FETCH_HEAD:watch_state.json > data/watch_state.json 2>/dev/null || rm -f data/watch_state.json
+            echo "Restored watch_state.json from radar-state branch."
+          else
+            echo "No radar-state branch yet; will run silent bootstrap on first run."
+          fi
+
+      - name: Run P0 Watch Radar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+        run: |
+          ARGS="--push-feishu"
+          if [ "${{ inputs.seed }}" = "true" ]; then
+            ARGS="$ARGS --seed"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="--dry-run"
+          fi
+          python -m src.main watch $ARGS
+
+      - name: Persist updated state to radar-state branch
+        if: ${{ inputs.dry_run != true && inputs.dry_run != 'true' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f data/watch_state.json ]; then
+            echo "No watch_state.json generated; skipping state push."
+            exit 0
+          fi
+          rm -rf /tmp/radar_state_repo
+          mkdir -p /tmp/radar_state_repo
+          cd /tmp/radar_state_repo
+          git init -q
+          git config user.name "ai-topic-radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch --depth=1 origin radar-state 2>/dev/null; then
+            git checkout -B radar-state FETCH_HEAD
+          else
+            git checkout --orphan radar-state
+          fi
+          cp "${GITHUB_WORKSPACE}/data/watch_state.json" watch_state.json
+          if [ -f "${GITHUB_WORKSPACE}/output/watch_latest.md" ]; then
+            cp "${GITHUB_WORKSPACE}/output/watch_latest.md" watch_latest.md
+          fi
+          if [ -n "$(git status --porcelain)" ]; then
+            git add watch_state.json
+            [ -f watch_latest.md ] && git add watch_latest.md
+            git commit -m "chore(radar): update P0 watch state [skip ci]"
+            git push origin radar-state
+          else
+            echo "Watch state unchanged; no commit needed."
+          fi

@@ -1,0 +1,284 @@
+# =============================================================================
+# AI Topic Radar · P0 突发一手狙击雷达配置
+# 专注真正 T+0 ~ T+15min 的一手官方源（零二手博主、零社区噪音刷屏）
+# =============================================================================
+
+settings:
+  max_age_hours: 72          # 只推 72 小时内的新鲜条目（防老旧文章重排误报）
+  max_alerts_per_run: 10     # 单轮最多推送条数（>=4 条自动合并为单张批量卡片防刷屏）
+  resonance_window_hours: 6  # 6 小时内跨源出现同一模型/项目名，升级为「多源共振」红卡
+  state_retention_days: 60   # 去重历史保留天数
+
+# -----------------------------------------------------------------------------
+# 1. 官方博客 / Newsroom RSS（海外云端直连，零延迟）
+# -----------------------------------------------------------------------------
+rss_feeds:
+  - name: OpenAI News
+    url: https://openai.com/news/rss.xml
+    track: ai_news
+    priority: P0
+    max_items: 8
+
+  - name: Google AI Blog
+    url: https://blog.google/technology/ai/rss/
+    track: ai_news
+    priority: P0
+    max_items: 8
+
+  - name: Google DeepMind Blog
+    url: https://deepmind.google/blog/rss.xml
+    track: ai_news
+    priority: P0
+    max_items: 8
+
+  - name: Hugging Face Blog
+    url: https://huggingface.co/blog/feed.xml
+    track: ai_dev
+    priority: P0
+    max_items: 8
+
+  - name: Qwen 官方博客
+    url: https://qwenlm.github.io/blog/index.xml
+    track: ai_news
+    priority: P0
+    max_items: 8
+
+  - name: Google Developers Blog (AI)
+    url: https://developers.googleblog.com/feeds/posts/default
+    track: ai_dev
+    priority: P0
+    max_items: 10
+    keywords_any:
+      - gemini
+      - gemma
+      - veo
+      - imagen
+      - ai studio
+      - agent
+      - mcp
+      - deepmind
+      - antigravity
+
+  - name: NVIDIA Blog (AI & 算力)
+    url: https://blogs.nvidia.com/feed/
+    track: ai_news
+    priority: P1
+    max_items: 8
+    keywords_any:
+      - nemotron
+      - cosmos
+      - blackwell
+      - rubin
+      - tensorrt
+      - nim
+      - open model
+      - inference
+      - video generation
+
+# -----------------------------------------------------------------------------
+# 2. 官方更新日志 / 无 RSS 新闻室（结构化标题与链接抽取，绝不因页脚改字误报）
+# -----------------------------------------------------------------------------
+page_monitors:
+  - name: DeepSeek 官方更新日志
+    url: https://api-docs.deepseek.com/zh-cn/updates
+    mode: headings
+    heading_selector: "article h2, article h3"
+    track: ai_news
+    priority: P0
+    direct: true
+    max_items: 8
+
+  - name: Gemini API Changelog
+    url: https://ai.google.dev/gemini-api/docs/changelog.md.txt
+    display_url: https://ai.google.dev/gemini-api/docs/changelog
+    mode: markdown_headings
+    track: ai_dev
+    priority: P0
+    max_items: 8
+
+  - name: Anthropic News
+    url: https://www.anthropic.com/news
+    mode: links
+    link_pattern: "anthropic\\.com/news/[a-z0-9-]+$"
+    exclude_paths:
+      - announcements
+      - partnerships
+      - policy
+      - research
+      - product
+      - company
+    min_title_len: 10
+    track: ai_news
+    priority: P0
+    max_items: 10
+
+  - name: Claude Platform Release Notes
+    url: https://platform.claude.com/docs/en/release-notes/overview.md
+    display_url: https://platform.claude.com/docs/en/release-notes/overview
+    mode: markdown_headings
+    track: ai_dev
+    priority: P0
+    max_items: 8
+
+  - name: Cursor Changelog
+    url: https://cursor.com/changelog
+    mode: links
+    link_pattern: "cursor\\.com/changelog/[0-9a-z.-]+$"
+    min_title_len: 8
+    track: ai_dev
+    priority: P0
+    max_items: 6
+
+  - name: xAI News
+    enabled: false  # x.ai 官网目前开启 Cloudflare 403 拦截，xAI 动向已由 GitHub xai-org 覆盖
+    url: https://x.ai/news
+    mode: links
+    link_pattern: "x\\.ai/(?:news|blog)/[a-z0-9-]+$"
+    min_title_len: 8
+    track: ai_news
+    priority: P0
+    max_items: 8
+
+  - name: MiniMax 官方新闻
+    url: https://www.minimaxi.com/news
+    mode: links
+    link_pattern: "minimaxi\\.com/news/[a-z0-9-]+$"
+    min_title_len: 6
+    track: ai_news
+    priority: P0
+    direct: true
+    max_items: 8
+
+# -----------------------------------------------------------------------------
+# 3. GitHub 一手源：顶级大厂新仓 + 旗舰工具大版本 + 48h 飙升黑马
+# -----------------------------------------------------------------------------
+github_watch:
+  enabled: true
+  # 顶级 AI 实验室/团队：一旦公开新仓库，分钟级抢首发
+  orgs:
+    - { name: deepseek-ai, track: ai_news }
+    - { name: anthropics, track: ai_dev }
+    - { name: openai, track: ai_news }
+    - { name: google-gemini, track: ai_dev }
+    - { name: QwenLM, track: ai_news }
+    - { name: ByteDance-Seed, track: ai_news }
+    - { name: MoonshotAI, track: ai_news }
+    - { name: zai-org, track: ai_news }
+    - { name: Wan-Video, track: ai_video }
+    - { name: Tencent-Hunyuan, track: ai_video }
+    - { name: black-forest-labs, track: ai_video }
+    - { name: Lightricks, track: ai_video }
+    - { name: xai-org, track: ai_news }
+    - { name: meta-llama, track: ai_news }
+    - { name: stepfun-ai, track: ai_news }
+    - { name: MiniMax-AI, track: ai_news }
+    - { name: modelcontextprotocol, track: ai_dev }
+
+  # 旗舰工具 Release（minor_major 自动过滤高频小补丁如 2.1.43，只报大/中版本）
+  release_repos:
+    - { repo: anthropics/claude-code, track: ai_dev, filter: minor_major, priority: P0 }
+    - { repo: openai/codex, track: ai_dev, filter: minor_major, priority: P0 }
+    - { repo: google-gemini/gemini-cli, track: ai_dev, filter: minor_major, priority: P0 }
+    - { repo: comfyanonymous/ComfyUI, track: ai_video, filter: minor_major, priority: P0 }
+    - { repo: vllm-project/vllm, track: ai_dev, filter: minor_major, priority: P1 }
+    - { repo: ollama/ollama, track: opensource_tools, filter: minor_major, priority: P1 }
+    - { repo: browser-use/browser-use, track: ai_dev, filter: minor_major, priority: P1 }
+    - { repo: langchain-ai/langgraph, track: ai_dev, filter: minor_major, priority: P1 }
+
+  # 48 小时内创建且 Star 暴涨的开源 AI 黑马（比 GitHub Trending 早 1~2 天）
+  breakout:
+    enabled: true
+    lookback_hours: 48
+    min_stars: 280
+    queries:
+      - "llm OR ai-agent OR mcp OR claude OR deepseek OR qwen OR codex"
+      - "comfyui OR video-generation OR text-to-video OR talking-head OR voice-clone"
+
+# -----------------------------------------------------------------------------
+# 4. Hugging Face 官方组织新模型首发（自动去量化噪点 + 同家族变体合并成 1 张卡）
+# -----------------------------------------------------------------------------
+huggingface_watch:
+  enabled: true
+  orgs:
+    - { name: deepseek-ai, track: ai_news }
+    - { name: Qwen, track: ai_news }
+    - { name: Wan-AI, track: ai_video }
+    - { name: tencent, track: ai_video }
+    - { name: ByteDance-Seed, track: ai_news }
+    - { name: moonshotai, track: ai_news }
+    - { name: zai-org, track: ai_news }
+    - { name: black-forest-labs, track: ai_video }
+    - { name: Lightricks, track: ai_video }
+    - { name: stepfun-ai, track: ai_news }
+    - { name: MiniMaxAI, track: ai_news }
+    - { name: google, track: ai_news }
+    - { name: meta-llama, track: ai_news }
+    - { name: mistralai, track: ai_news }
+    - { name: openai, track: ai_news }
+
+# -----------------------------------------------------------------------------
+# 5. 魔搭 ModelScope 国内官方组织首发（国产模型同步最快源头）
+# -----------------------------------------------------------------------------
+modelscope_watch:
+  enabled: true
+  orgs:
+    - { name: deepseek-ai, track: ai_news }
+    - { name: Qwen, track: ai_news }
+    - { name: Wan-AI, track: ai_video }
+    - { name: ZhipuAI, track: ai_news }
+    - { name: stepfun-ai, track: ai_news }
+    - { name: MiniMax, track: ai_news }
+
+# -----------------------------------------------------------------------------
+# 6. Hacker News 极速爆发 AI 热帖（免费免 Key，捕获突发论文/神级开源项目）
+# -----------------------------------------------------------------------------
+hn_watch:
+  enabled: true
+  lookback_hours: 8
+  min_points: 100
+  p0_points: 240
+  keywords:
+    - openai
+    - anthropic
+    - claude
+    - gemini
+    - deepseek
+    - qwen
+    - llama
+    - mistral
+    - grok
+    - xai
+    - llm
+    - ai agent
+    - mcp
+    - cursor
+    - codex
+    - comfyui
+    - video generation
+    - diffusion
+    - reasoning model
+    - benchmark
+    - open weights
+    - vllm
+    - ollama
+    - hugging face
+
+# -----------------------------------------------------------------------------
+# 7. X (Twitter) 预留狙击插槽（默认关闭；后续若配 X_API_KEY 改成 enabled: true 即可秒开）
+# -----------------------------------------------------------------------------
+x_watch:
+  enabled: false
+  provider: twitterapi_io
+  min_likes: 80
+  kol_handles:
+    - deepseek_ai
+    - AnthropicAI
+    - OpenAI
+    - GoogleDeepMind
+    - Alibaba_Qwen
+    - xai
+    - bfl_ml
+    - karpathy
+    - sama
+    - claudeai
+    - cursor_ai
