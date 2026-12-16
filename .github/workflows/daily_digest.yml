@@ -2,8 +2,8 @@ name: Daily AI 4-Track Digest
 
 on:
   schedule:
-    # 北京时间每天 08:30 (= UTC 00:30) 推送四赛道深度选题早报
-    - cron: "30 0 * * *"
+    # 北京时间每天 08:32 (= UTC 00:32) 推送四赛道深度选题早报（错开 00:30 整半点高峰）
+    - cron: "32 0 * * *"
   workflow_dispatch:
 
 concurrency:

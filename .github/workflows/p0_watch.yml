@@ -2,8 +2,8 @@ name: P0 First-Hand AI Radar
 
 on:
   schedule:
-    # 每 10 分钟巡逻一次（错开整点防 GitHub Actions 排队抖动）
-    - cron: "3,13,23,33,43,53 * * * *"
+    # 每 10 分钟巡逻一次（错开整点与半点高峰，强制触发 GitHub Cron 注册）
+    - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
     inputs:
       seed:
