@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-16T04:45:26.772473+00:00",
+  "last_run_at": "2026-12-16T15:41:23.663705+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -37,6 +37,15 @@
       "source_type": "github_breakout",
       "title": "CharlieDreemur/Anyone3D（72h 破 129 Star）",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:breakout:corerivercommit59/exterro-ftk": {
+      "entities": [
+        "exterro-ftk"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "corerivercommit59/exterro-ftk（72h 破 144 Star）",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
     },
     "gh:breakout:crispens/fanqiecli": {
       "entities": [
@@ -102,6 +111,15 @@
       "title": "icodehq/opensky（72h 破 192 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:lymvista/deskdive": {
+      "entities": [
+        "deskdive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "lymvista/DeskDive（72h 破 508 Star）",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
     "gh:breakout:oil-oil/xhs-check": {
       "entities": [
         "xhs-check"
@@ -129,6 +147,15 @@
       "title": "shino369/live2d-from-image（72h 破 186 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:valen-team/open-skydive": {
+      "entities": [
+        "open-skydive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Valen-Team/open-skydive（72h 破 145 Star）",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
     "gh:breakout:walidboulanouar/freefall": {
       "entities": [
         "freefall"
@@ -137,6 +164,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：walidboulanouar/freefall（48h 破 2945 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:zseven-w/craft-flow": {
+      "entities": [
+        "craft-flow"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "ZSeven-W/craft-flow（72h 破 173 Star）",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
     },
     "gh:rel:comfyanonymous/comfyui@v0.46.0": {
       "entities": [
@@ -505,6 +541,16 @@
       "source_type": "github_repo",
       "title": "新公开仓库：Lightricks/c2pa-swift",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:repo:lightricks/ltx-2": {
+      "entities": [
+        "lightricks",
+        "ltx-2"
+      ],
+      "source_name": "GitHub · Lightricks",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Lightricks/LTX-2",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
     },
     "gh:repo:lightricks/ltx-cursor-plugin": {
       "entities": [
@@ -1740,6 +1786,15 @@
       "title": "Gemini Decision 2",
       "ts": "2026-12-16T04:45:26.772473+00:00"
     },
+    "hn:50916885": {
+      "entities": [
+        "deepseek-flash"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -2819,6 +2874,15 @@
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://huggingface.co/blog/tokenizers-v1-release": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
     "rss:https://huggingface.co/blog/training-swarms-part-2": {
       "entities": [
         "hugging face blog"
@@ -2838,6 +2902,15 @@
       "source_type": "official_rss",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "ts": "2026-12-16T15:41:23.663705+00:00"
     },
     "rss:https://openai.com/business/customer-stories/meesho-code-review-codex": {
       "entities": [
@@ -3089,6 +3162,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
@@ -3108,16 +3182,19 @@
     "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/InfraDev": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/RiRoPE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Valen-Team/open-skydive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Wan-Video/Wan-Animate-2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan-Dancer": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan-skills": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/multi-agent-political-economy": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/corerivercommit59/exterro-ftk": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
@@ -3138,6 +3215,7 @@
     "https://github.com/langgenius/dify/releases/tag/1.19.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.20.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.21.0": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
@@ -3222,6 +3300,7 @@
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-small": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-16T15:41:23.663705+00:00",
     "https://huggingface.co/blog/training-swarms-part-2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": "2026-12-15T14:40:42.365566+00:00",
@@ -3307,8 +3386,9 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
-    "https://news.ycombinator.com/item": "2026-12-16T04:45:26.772473+00:00",
+    "https://news.ycombinator.com/item": "2026-12-16T15:41:23.663705+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
     "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
@@ -3328,6 +3408,7 @@
     "https://qwenlm.github.io/blog/qwen-vlo": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen3-coder": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
+    "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-16T04:45:26.772473+00:00",
