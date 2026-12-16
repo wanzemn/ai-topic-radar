@@ -1,7 +1,16 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-15T14:49:48.938824+00:00",
+  "last_run_at": "2026-12-16T04:45:26.772473+00:00",
   "seen": {
+    "gh:breakout:0xsero/obliterate-model": {
+      "entities": [
+        "obliterate-model"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "0xSero/obliterate-model（72h 破 128 Star）",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "gh:breakout:a7s-ai/a7s-builder": {
       "entities": [
         "a7s-builder"
@@ -19,6 +28,15 @@
       "source_type": "github_breakout",
       "title": "cayden970207/nb3-pixel-character-craft（72h 破 772 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:charliedreemur/anyone3d": {
+      "entities": [
+        "anyone3d"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "CharlieDreemur/Anyone3D（72h 破 129 Star）",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "gh:breakout:crispens/fanqiecli": {
       "entities": [
@@ -65,6 +83,15 @@
       "source_type": "github_breakout",
       "title": "hejingzhouai/geminidock（72h 破 795 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:icodehq/icode-dive": {
+      "entities": [
+        "icode-dive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "icodehq/icode-dive（72h 破 375 Star）",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "gh:breakout:icodehq/opensky": {
       "entities": [
@@ -151,6 +178,16 @@
       "title": "comfyanonymous/ComfyUI 发布 v0.49.0",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "gh:rel:google-gemini/gemini-cli@v0.74.0": {
+      "entities": [
+        "gemini",
+        "gemini-cli"
+      ],
+      "source_name": "Release · google-gemini/gemini-cli",
+      "source_type": "github_release",
+      "title": "google-gemini/gemini-cli 发布 Release v0.74.0",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "gh:rel:langchain-ai/langgraph@checkpoint==4.4.0": {
       "entities": [
         "langgraph"
@@ -216,6 +253,16 @@
       "source_type": "github_release",
       "title": "n8n-io/n8n 发布 v2",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:rel:openai/codex@rust-v0.178.0": {
+      "entities": [
+        "codex",
+        "codex-0.178.0"
+      ],
+      "source_name": "Release · openai/codex",
+      "source_type": "github_release",
+      "title": "openai/codex 发布 0.178.0",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "gh:rel:vllm-project/vllm@v0.32.0": {
       "entities": [
@@ -448,6 +495,16 @@
       "source_type": "github_repo",
       "title": "新公开仓库：Lightricks/.github",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:lightricks/c2pa-swift": {
+      "entities": [
+        "c2pa-swift",
+        "lightricks"
+      ],
+      "source_name": "GitHub · Lightricks",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Lightricks/c2pa-swift",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "gh:repo:lightricks/ltx-cursor-plugin": {
       "entities": [
@@ -1673,6 +1730,16 @@
       "title": "Beal's Conjecture Solved [pdf]",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "hn:50911482": {
+      "entities": [
+        "gemini-decision",
+        "gemini-models"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Gemini Decision 2",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -2079,6 +2146,17 @@
       "title": "December 11, 2026：Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Ge",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-15-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-api",
+        "gemini-decision"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 15, 2026：Gemini Decision 2 (gemini-decision-2): Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": {
       "entities": [
         "deepseek 官方更新日志",
@@ -2246,6 +2324,16 @@
       "title": "Anthropic prices initial public offering",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "page:https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+      "entities": [
+        "anthropic news",
+        "claude-in"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "page:https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": {
       "entities": [
         "anthropic news"
@@ -2291,6 +2379,15 @@
       "source_type": "official_page",
       "title": "Joint statement on transition to post-quantum cryptography",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "page:https://www.anthropic.com/news/risk-report-updates": {
       "entities": [
@@ -2339,6 +2436,25 @@
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": {
+      "entities": [
+        "gemini-4",
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "A more helpful creative agent in Google Flow",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": {
       "entities": [
         "google ai blog"
@@ -2356,6 +2472,15 @@
       "source_type": "official_rss",
       "title": "3 things we learned from 60 million AI interactions",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "How scientists really use AI, according to new data",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
       "entities": [
@@ -2475,6 +2600,26 @@
       "title": "Finding faster quantum algorithms with agents and formal verification",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+      "entities": [
+        "gemini-decision",
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+      "entities": [
+        "gemini-4",
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": {
       "entities": [
         "google deepmind blog"
@@ -2483,6 +2628,15 @@
       "source_type": "official_rss",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
       "entities": [
@@ -2520,6 +2674,15 @@
       "title": "Longitudinal simulations for evaluating AI health agents",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://developers.googleblog.com/publish-more-apps-google-ai-studio": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Google AI Studio: Publish more, see your data, track usage",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": {
       "entities": [
         "google developers blog (ai)"
@@ -2548,6 +2711,15 @@
       "title": "Tuning evaluation metrics to your agent's domain",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://huggingface.co/blog/allenai/google-cloud-neurips": {
       "entities": [
         "hugging face blog"
@@ -2565,6 +2737,15 @@
       "source_type": "official_rss",
       "title": "Accelerating Color’s beta development with open models",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/diffusersjs": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://huggingface.co/blog/hf-s3ream": {
       "entities": [
@@ -2584,6 +2765,24 @@
       "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://huggingface.co/blog/ibm-research/rad-tfm": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
       "entities": [
         "hugging face blog"
@@ -2601,6 +2800,15 @@
       "source_type": "official_rss",
       "title": "Phonon TTS now speaks 15 languages",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/phonon-small": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://huggingface.co/blog/qvac/transcribepsy2": {
       "entities": [
@@ -2631,6 +2839,16 @@
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/business/customer-stories/meesho-code-review-codex": {
+      "entities": [
+        "codex",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
     "rss:https://openai.com/business/customer-stories/mixi-codex": {
       "entities": [
         "codex",
@@ -2651,6 +2869,15 @@
       "source_type": "official_rss",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/dynamic-weird-machine-programming": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Dynamic Weird Machine Programming",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://openai.com/index/enterprise-ai-in-2027": {
       "entities": [
@@ -2696,6 +2923,15 @@
       "source_type": "official_rss",
       "title": "Preserving human understanding in the age of superintelligence",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/the-judgement-bubble": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "The judgement bubble",
+      "ts": "2026-12-16T04:45:26.772473+00:00"
     },
     "rss:https://qwenlm.github.io/blog/gspo": {
       "entities": [
@@ -2794,6 +3030,7 @@
     "https://ai.google.dev/gemini-api/docs/changelog#12-08-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-10-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-更新": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-pro-更新": "2026-12-15T14:40:42.365566+00:00",
@@ -2803,8 +3040,12 @@
     "https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#开放自研搜索-api": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-16T04:45:26.772473+00:00",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T04:45:26.772473+00:00",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-15T14:40:42.365566+00:00",
@@ -2823,19 +3064,25 @@
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": "2026-12-16T04:45:26.772473+00:00",
+    "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16T04:45:26.772473+00:00",
     "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": "2026-12-16T04:45:26.772473+00:00",
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/SAE-interprets-MoE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/CharlieDreemur/Anyone3D": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
@@ -2843,6 +3090,7 @@
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/Finance-Last-Exam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/MFlashKV": "2026-12-15T14:40:42.365566+00:00",
@@ -2879,9 +3127,11 @@
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/google-gemini/gemini-managed-agents-workshop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/hermes-gemini-api-plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/hejingzhouai/geminidock": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
@@ -2900,6 +3150,7 @@
     "https://github.com/n8n-io/n8n/releases/tag/v2": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
@@ -2959,12 +3210,17 @@
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-pup": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/allenai/google-cloud-neurips": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/color-speech": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/diffusersjs": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/hf-s3ream": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/ibm-research/rad-tfm": "2026-12-16T04:45:26.772473+00:00",
+    "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/phonon-small": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/training-swarms-part-2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
@@ -3051,15 +3307,18 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
-    "https://news.ycombinator.com/item": "2026-12-15T14:40:42.365566+00:00",
+    "https://news.ycombinator.com/item": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/gspo": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen-image": "2026-12-15T14:40:42.365566+00:00",
@@ -3071,11 +3330,13 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-16T04:45:26.772473+00:00",
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/expanding-partnership-gsa": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/ipo-close": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators": "2026-12-16T04:45:26.772473+00:00",
     "https://www.anthropic.com/news/risk-report-updates": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/roadshow-launch": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
