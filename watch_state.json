@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-17T09:39:09.272284+00:00",
+  "last_run_at": "2026-12-17T16:06:47.315068+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -28,6 +28,15 @@
       "source_type": "github_breakout",
       "title": "cayden970207/nb3-pixel-character-craft（72h 破 772 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:challmy/sharkode": {
+      "entities": [
+        "sharkode"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "challmy/Sharkode（48h 破 278 Star）",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
     },
     "gh:breakout:charliedreemur/anyone3d": {
       "entities": [
@@ -156,6 +165,15 @@
       "title": "oil-oil/xhs-check（72h 破 113 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:prithvi-web/cinematic-city-blender": {
+      "entities": [
+        "cinematic-city-blender"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Prithvi-Web/cinematic-city-blender（72h 破 189 Star）",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
+    },
     "gh:breakout:saadkamal/opensky": {
       "entities": [
         "opensky"
@@ -200,6 +218,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：walidboulanouar/freefall（48h 破 2945 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:xuliang2024/lowb": {
+      "entities": [
+        "lowb"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "xuliang2024/lowb（72h 破 189 Star）",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
     },
     "gh:breakout:xzx34/paperdraw": {
       "entities": [
@@ -1273,6 +1300,13 @@
       "source_type": "hf_model",
       "title": "官模首发：google/gnm-v3",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:google/gnm-v4": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/gnm-v4",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
     },
     "hf:orgmodel:google/magenta-realtime-3": {
       "entities": [],
@@ -2672,6 +2706,15 @@
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "What artists taught us about creative tools in 2026",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
+    },
     "rss:https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": {
       "entities": [
         "google ai blog"
@@ -2902,6 +2945,16 @@
       "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a": {
+      "entities": [
+        "gemini-enterprise",
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
+    },
     "rss:https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": {
       "entities": [
         "google developers blog (ai)"
@@ -3074,6 +3127,15 @@
       "source_type": "official_rss",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://huggingface.co/blog/smolswarm": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "ts": "2026-12-17T16:06:47.315068+00:00"
     },
     "rss:https://huggingface.co/blog/tokenizers-v1-release": {
       "entities": [
@@ -3339,6 +3401,7 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": "2026-12-17T16:06:47.315068+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
@@ -3369,6 +3432,7 @@
     "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a": "2026-12-17T16:06:47.315068+00:00",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
@@ -3401,6 +3465,7 @@
     "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
@@ -3423,6 +3488,7 @@
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/challmy/Sharkode": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/corerivercommit59/exterro-ftk": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
@@ -3479,6 +3545,7 @@
     "https://github.com/xai-org/customer-education-workshops": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/xai-sdk-ts": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xuliang2024/lowb": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/xzx34/PaperDraw": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
@@ -3533,6 +3600,7 @@
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-small": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/smolswarm": "2026-12-17T16:06:47.315068+00:00",
     "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-16T15:41:23.663705+00:00",
     "https://huggingface.co/blog/training-swarms-part-2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
@@ -3547,6 +3615,7 @@
     "https://huggingface.co/google/gmr-v4": "2026-12-17T09:39:09.272284+00:00",
     "https://huggingface.co/google/gnm-expression-mapper-v4": "2026-12-17T09:39:09.272284+00:00",
     "https://huggingface.co/google/gnm-v3": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/gnm-v4": "2026-12-17T16:06:47.315068+00:00",
     "https://huggingface.co/google/magenta-realtime-3": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/medgemma-2-26B-A4B-it": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/medgemma-2-E4B-it": "2026-12-15T14:40:42.365566+00:00",
