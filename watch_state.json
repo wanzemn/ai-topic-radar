@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-16T22:48:11.467213+00:00",
+  "last_run_at": "2026-12-17T09:39:09.272284+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -138,6 +138,15 @@
       "title": "nexu-io/opendesign-tv（72h 破 318 Star）",
       "ts": "2026-12-16T22:48:11.467213+00:00"
     },
+    "gh:breakout:nexu-io/opentv": {
+      "entities": [
+        "opentv"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "nexu-io/opentv（72h 破 746 Star）",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
     "gh:breakout:oil-oil/xhs-check": {
       "entities": [
         "xhs-check"
@@ -191,6 +200,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：walidboulanouar/freefall（48h 破 2945 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:xzx34/paperdraw": {
+      "entities": [
+        "paperdraw"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "xzx34/PaperDraw（72h 破 328 Star）",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
     },
     "gh:breakout:zseven-w/craft-flow": {
       "entities": [
@@ -1228,6 +1246,27 @@
       "title": "官模首发：google/embeddinggemma-2",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "hf:orgmodel:google/glr-v4": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/glr-v4",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "hf:orgmodel:google/gmr-v4": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/gmr-v4",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "hf:orgmodel:google/gnm-expression-mapper-v4": {
+      "entities": [],
+      "source_name": "HuggingFace · google",
+      "source_type": "hf_model",
+      "title": "官模首发：google/gnm-expression-mapper-v4",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
     "hf:orgmodel:google/gnm-v3": {
       "entities": [],
       "source_name": "HuggingFace · google",
@@ -1869,6 +1908,13 @@
       "source_type": "hn_breakout",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "ts": "2026-12-16T22:48:11.467213+00:00"
+    },
+    "hn:50930674": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
     },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
@@ -3107,6 +3153,15 @@
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/business/customer-stories/perfectted": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
     "rss:https://openai.com/index/dynamic-weird-machine-programming": {
       "entities": [
         "openai news"
@@ -3401,6 +3456,7 @@
     "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/v2": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/nexu-io/opendesign-tv": "2026-12-16T22:48:11.467213+00:00",
+    "https://github.com/nexu-io/opentv": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
@@ -3423,6 +3479,7 @@
     "https://github.com/xai-org/customer-education-workshops": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/xai-sdk-ts": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xzx34/PaperDraw": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
@@ -3486,6 +3543,9 @@
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/cellgemma-e4b": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/embeddinggemma-2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/google/glr-v4": "2026-12-17T09:39:09.272284+00:00",
+    "https://huggingface.co/google/gmr-v4": "2026-12-17T09:39:09.272284+00:00",
+    "https://huggingface.co/google/gnm-expression-mapper-v4": "2026-12-17T09:39:09.272284+00:00",
     "https://huggingface.co/google/gnm-v3": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/magenta-realtime-3": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/google/medgemma-2-26B-A4B-it": "2026-12-15T14:40:42.365566+00:00",
@@ -3564,13 +3624,14 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-16T22:48:11.467213+00:00",
+    "https://news.ycombinator.com/item": "2026-12-17T09:39:09.272284+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
     "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/business/customer-stories/perfectted": "2026-12-17T09:39:09.272284+00:00",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
@@ -3579,6 +3640,7 @@
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
+    "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior": "2026-12-17T09:39:09.272284+00:00",
     "https://qwenlm.github.io/blog/gspo": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen-image": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen-image-edit": "2026-12-15T14:40:42.365566+00:00",
