@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-17T20:33:24.806788+00:00",
+  "last_run_at": "2026-12-17T23:51:54.526178+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -371,6 +371,16 @@
       "source_type": "github_release",
       "title": "openai/codex 发布 0.178.0",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:rel:openai/codex@rust-v0.179.0": {
+      "entities": [
+        "codex",
+        "codex-0.179.0"
+      ],
+      "source_name": "Release · openai/codex",
+      "source_type": "github_release",
+      "title": "openai/codex 发布 0.179.0",
+      "ts": "2026-12-17T23:51:54.526178+00:00"
     },
     "gh:rel:vllm-project/vllm@v0.32.0": {
       "entities": [
@@ -3215,6 +3225,15 @@
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "ts": "2026-12-17T20:33:24.806788+00:00"
     },
+    "rss:https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "ts": "2026-12-17T23:51:54.526178+00:00"
+    },
     "rss:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
       "entities": [
         "hugging face blog"
@@ -3672,6 +3691,7 @@
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
+    "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
     "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
@@ -3744,6 +3764,7 @@
     "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/ibm-research/rad-tfm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": "2026-12-17T20:33:24.806788+00:00",
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-17T23:51:54.526178+00:00",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
