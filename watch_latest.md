@@ -1,68 +1,84 @@
 # AI P0 突袭雷达 · 最新巡逻快照
 
-- **巡逻时间**：2026-12-18 00:07:01 BJT
+- **巡逻时间**：2026-12-18 04:33:40 BJT
 - **模式**：增量监测
-- **信源健康**：19/19 正常 | 本次抓取 287 条 | 新增待推 7 条
+- **信源健康**：19/19 正常 | 本次抓取 291 条 | 新增待推 10 条
 
 ## 本次新捕获突发动态
 
-1. **[🚀 新模型发布 · HuggingFace · google]** [官模首发：google/gnm-v4](https://huggingface.co/google/gnm-v4) (`12-15 23:45 BJT`)
-   - 中文简介：任务类型: LLM / 多模态 | 标签: 3d, computer-vision, human-head, mesh, 3dmm GNM (Generative aNthropometric Model) - v4.0 [](https://arxiv.org/abs/2607.23687) [](https://github.com/google/GNM) [](https://opensource.org/licenses/Apache-2.0) [](https://xrblocks.github.io/docs/samples/GNM-Head
-   - 工作流价值：低成本 / 开源可本地复现，观众实操转化率高
-2. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [Prithvi-Web/cinematic-city-blender（72h 破 189 Star）](https://github.com/Prithvi-Web/cinematic-city-blender) (`12-16 13:16 BJT`)
-   - 中文简介：曼哈顿 10 秒 8K 电影，完全使用 Blender 代码构建。拥有完整的指南、源代码和 Claude 代码技能，让更多人喜欢它。（Python）
+1. **[🚀 新模型发布 · Hacker News]** [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201) (`12-17 23:30 BJT` | ⚡共振: HuggingFace · mistralai)
+   - 中文简介：HN 讨论热帖（123 赞 / 25 评论）。讨论区：https://news.ycombinator.com/item?id=50937281
+magnet:?xt=urn:btih:2300356313d680587c85537f8f58f04e8ef73f67&dn=NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL&tr=udp%3A%2F%https://t.co/ACaLKg6tHd%3A1337%2Fannounce magnet:?xt=urn:btih:6153747d7ba8e83649c1081cbfb
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+2. **[🚀 新模型发布 · HuggingFace · mistralai]** [官模首发：mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (`12-16 21:29 BJT` | ⚡共振: Hacker News)
+   - 中文简介：任务类型: LLM / 多模态 | 标签: vLLM, en, fr, de, es
+Mistral 5 Nano - NemoChonk 95B (Preview) Mistral 5 Nano Preview, part of the NemoChonk family, matches the frontier performance of other open-source frontier models in a mixture-of-experts package with 95.2B total parameters and 6.7B act
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+3. **[🚀 新模型发布 · HuggingFace · mistralai]** [官模首发：mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (`12-16 21:27 BJT` | ⚡共振: Hacker News)
+   - 中文简介：任务类型: LLM / 多模态 | 标签: vLLM, en, fr, de, es
+Mistral 5 Flash Preview, part of the NemoChonk family, delivers the best balance of frontier intelligence, speed, and cost for production AI workloads. It matches the frontier performance of other open-source frontier models, with partic
+   - 工作流价值：MCP 插件能力，适合串联跨软件工作流 · 直击视频/音频/图文创作生产提效
+4. **[🚀 新模型发布 · Hacker News]** [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) (`12-18 02:33 BJT`)
+   - 中文简介：HN 讨论热帖（384 赞 / 156 评论）。讨论区：https://news.ycombinator.com/item?id=50940325
+Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models e
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+5. **[🚀 新模型发布 · Google AI Blog]** [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/) (`12-18 01:00 BJT`)
+   - 中文简介：EmbeddingGemma for Biomedicine
+Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.
+   - 工作流价值：直击视频/音频/图文创作生产提效
+6. **[🚀 新模型发布 · Hacker News]** [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) (`12-18 00:45 BJT`)
+   - 中文简介：HN 讨论热帖（339 赞 / 165 评论）。讨论区：https://news.ycombinator.com/item?id=50938539
+Google suspended our whole GCP project on a suspected Gemini terms violation Update, same evening. Senpai noticed me. Two hours after I posted this on Hacker News , a human from Google wrote to me, and the 
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+7. **[🧩 提效 Skill / 插件 · Google Developers Blog (AI)]** [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/) (`12-18 04:33 BJT`)
+   - 中文简介：LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos
    - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 支持电脑/浏览器自动操控，极易出实测演示画面
-3. **[🔌 AI 工作流 / Agent 工具 · Google Developers Blog (AI)]** [Beyond the chat window: Calling Gemini Enterprise agents with A2A](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/) (`12-18 00:06 BJT`)
-   - 中文简介：了解如何从外部应用程序、自定义门户和多代理协调器调用在 Gemini Enterprise 中注册的自定义 ADK、A2A、Dialogflow 和 Workflow Builder 聊天代理，而无需建立独立的 A2A 服务器。本指南涵盖了托管 A2A 0.3.0 (HTTP+JSON) 代理架构、何时选择 A2A 与 StreamAssist、最低权限 IAM 以及可运行的curl、Pytho
-   - 工作流价值：支持电脑/浏览器自动操控，极易出实测演示画面 · 多智能体/自动化编排，适合做效率翻倍对比
-4. **[🔌 AI 工作流 / Agent 工具 · Skill / Agent 提效神器]** [xuliang2024/lowb（72h 破 189 Star）](https://github.com/xuliang2024/lowb) (`12-16 22:46 BJT`)
-   - 中文简介：AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.（TypeScript · ai, ai-agent, ai-pricing, ai-subscription, api-
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-5. **[🔌 AI 工作流 / Agent 工具 · AI 大模型 / 开源工具黑马]** [challmy/Sharkode（48h 破 278 Star）](https://github.com/challmy/Sharkode) (`12-17 12:55 BJT`)
-   - 中文简介：用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.（Go · android, codex, cursor, go, ios）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 支持电脑/浏览器自动操控，极易出实测演示画面
-6. **[🎬 AI 视频 / 图像 / 音频 · Google AI Blog]** [What artists taught us about creative tools in 2026](https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/) (`12-17 22:00 BJT`)
-   - 中文简介：各种艺术作品的滚动拼贴艺术家和电影制作人在 2026 年帮助塑造了 Veo 和 Flow 等 Google 创意工具。阅读关键要点。
-   - 工作流价值：MCP 插件能力，适合串联跨软件工作流
-7. **[📰 行业重磅动态 · Hugging Face Blog]** [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm) (`12-17 08:00 BJT`)
-   - 中文简介：我们正在通过开源和开放科学推进人工智能并使之民主化。
+8. **[🔌 AI 工作流 / Agent 工具 · Hacker News]** [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) (`12-18 00:05 BJT`)
+   - 中文简介：HN 讨论热帖（303 赞 / 9 评论）。讨论区：https://news.ycombinator.com/item?id=50937919
+← Back to live feed · 1 stories across 1 day Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API. The Flash model features a 1M token context window and supports tool use and image input.
+   - 工作流价值：MCP 插件能力，适合串联跨软件工作流 · 直击视频/音频/图文创作生产提效
+9. **[📰 行业重磅动态 · Hugging Face Blog]** [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) (`12-18 03:24 BJT`)
+   - 中文简介：A Blog post by Ai2 on Hugging Face
    - 工作流价值：低成本 / 开源可本地复现，观众实操转化率高
+10. **[📰 行业重磅动态 · Hugging Face Blog]** [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) (`12-18 01:52 BJT`)
+   - 中文简介：A Blog post by IBM Granite on Hugging Face
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
 
 ## 最近 12 条一手动态总览
 
-- `[2026-12-18 00:06]` **MiniMax 官方新闻**: [MiniMax Speech 2.8](https://www.minimaxi.com/news/minimax-speech-28)
-- `[2026-12-18 00:06]` **Anthropic News**: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
-- `[2026-12-18 00:06]` **Anthropic News**: [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
-- `[2026-12-18 00:06]` **Anthropic News**: [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
-- `[2026-12-18 00:06]` **Anthropic News**: [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
-- `[2026-12-18 00:06]` **Anthropic News**: [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
-- `[2026-12-18 00:06]` **Anthropic News**: [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
-- `[2026-12-18 00:06]` **Anthropic News**: [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
-- `[2026-12-18 00:06]` **Anthropic News**: [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
-- `[2026-12-18 00:06]` **Anthropic News**: [Anthropic launches roadshow for proposed initial public offering](https://www.anthropic.com/news/roadshow-launch)
-- `[2026-12-18 00:06]` **Anthropic News**: [AI for Science expands to foundations and research institutions](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)
-- `[2026-12-18 00:06]` **Google Developers Blog (AI)**: [Beyond the chat window: Calling Gemini Enterprise agents with A2A](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/)
+- `[2026-12-18 04:33]` **MiniMax 官方新闻**: [MiniMax Speech 2.8](https://www.minimaxi.com/news/minimax-speech-28)
+- `[2026-12-18 04:33]` **Anthropic News**: [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+- `[2026-12-18 04:33]` **Anthropic News**: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- `[2026-12-18 04:33]` **Anthropic News**: [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+- `[2026-12-18 04:33]` **Anthropic News**: [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- `[2026-12-18 04:33]` **Anthropic News**: [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+- `[2026-12-18 04:33]` **Anthropic News**: [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- `[2026-12-18 04:33]` **Anthropic News**: [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
+- `[2026-12-18 04:33]` **Anthropic News**: [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
+- `[2026-12-18 04:33]` **Anthropic News**: [Anthropic launches roadshow for proposed initial public offering](https://www.anthropic.com/news/roadshow-launch)
+- `[2026-12-18 04:33]` **Anthropic News**: [AI for Science expands to foundations and research institutions](https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)
+- `[2026-12-18 04:33]` **Google Developers Blog (AI)**: [Beyond the chat window: Calling Gemini Enterprise agents with A2A](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/)
 
 ## 信源健康检查
 
 | 状态 | 信源 | 条数 | 耗时(ms) | 备注 |
 | :--- | :--- | ---: | ---: | :--- |
-| ✅ | GitHub Skill & 开源黑马 | 24 | 1735 |  |
-| ✅ | GitHub 旗舰 Release (11/11) | 13 | 4282 |  |
-| ✅ | GitHub 官方组织新仓 (17/17) | 64 | 6224 |  |
-| ✅ | HuggingFace 官方权重 (15/15) | 79 | 1525 |  |
-| ✅ | Hacker News AI 爆发 | 0 | 381 |  |
-| ✅ | 魔搭 ModelScope 官方权重 (6/6) | 31 | 7978 |  |
-| ✅ | Anthropic News | 10 | 887 |  |
-| ✅ | Claude Platform Release Notes | 8 | 858 |  |
-| ✅ | Cursor Changelog | 5 | 647 |  |
-| ✅ | DeepSeek 官方更新日志 | 8 | 729 |  |
-| ✅ | Gemini API Changelog | 8 | 890 |  |
-| ✅ | MiniMax 官方新闻 | 1 | 3813 |  |
-| ✅ | Google AI Blog | 8 | 701 |  |
-| ✅ | Google DeepMind Blog | 8 | 782 |  |
-| ✅ | Google Developers Blog (AI) | 8 | 766 |  |
-| ✅ | Hugging Face Blog | 8 | 701 |  |
-| ✅ | NVIDIA Blog (AI & 算力) | 3 | 520 |  |
-| ✅ | OpenAI News | 8 | 859 |  |
-| ✅ | Qwen 官方博客 | 8 | 77 |  |
+| ✅ | GitHub Skill & 开源黑马 | 25 | 1739 |  |
+| ✅ | GitHub 旗舰 Release (11/11) | 12 | 4299 |  |
+| ✅ | GitHub 官方组织新仓 (17/17) | 64 | 5870 |  |
+| ✅ | HuggingFace 官方权重 (15/15) | 79 | 532 |  |
+| ✅ | Hacker News AI 爆发 | 5 | 416 |  |
+| ✅ | 魔搭 ModelScope 官方权重 (6/6) | 31 | 6172 |  |
+| ✅ | Anthropic News | 10 | 496 |  |
+| ✅ | Claude Platform Release Notes | 8 | 454 |  |
+| ✅ | Cursor Changelog | 5 | 411 |  |
+| ✅ | DeepSeek 官方更新日志 | 8 | 901 |  |
+| ✅ | Gemini API Changelog | 8 | 792 |  |
+| ✅ | MiniMax 官方新闻 | 1 | 2961 |  |
+| ✅ | Google AI Blog | 8 | 424 |  |
+| ✅ | Google DeepMind Blog | 8 | 446 |  |
+| ✅ | Google Developers Blog (AI) | 8 | 450 |  |
+| ✅ | Hugging Face Blog | 8 | 241 |  |
+| ✅ | NVIDIA Blog (AI & 算力) | 3 | 386 |  |
+| ✅ | OpenAI News | 8 | 843 |  |
+| ✅ | Qwen 官方博客 | 8 | 76 |  |

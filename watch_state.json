@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-17T16:06:47.315068+00:00",
+  "last_run_at": "2026-12-17T20:33:24.806788+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -465,6 +465,16 @@
       "source_type": "github_repo",
       "title": "新公开仓库：anthropics/terraform-provider-anthropic",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/via-align": {
+      "entities": [
+        "anthropics",
+        "via-align"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/via-align",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
     },
     "gh:repo:black-forest-labs/flux-3-image-klein": {
       "entities": [
@@ -1529,6 +1539,24 @@
       "title": "官模首发：mistralai/Mistral-Multimodal-Embed-1B",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "hf:orgmodel:mistralai/nemochonk-flash-422b-a24b-preview": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "hf:orgmodel:mistralai/nemochonk-nano-95b-a7b-preview": {
+      "entities": [
+        "mistralai"
+      ],
+      "source_name": "HuggingFace · mistralai",
+      "source_type": "hf_model",
+      "title": "官模首发：mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
     "hf:orgmodel:mistralai/timestral-123m": {
       "entities": [
         "mistralai"
@@ -1949,6 +1977,54 @@
       "source_type": "hn_breakout",
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "hn:50937281": {
+      "entities": [
+        "mistral-model",
+        "mistralai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "New Mistral Model",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "hn:50937919": {
+      "entities": [
+        "mistral-5",
+        "mistral-ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Mistral 5 Flash and Nano",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "hn:50938539": {
+      "entities": [
+        "gemini-terms"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "hn:50938868": {
+      "entities": [
+        "claude-conjectures"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude Conjectures",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "hn:50940325": {
+      "entities": [
+        "mistral-5",
+        "mistral.ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Mistral 5 Nano and Flash",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
     },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
@@ -2760,6 +2836,24 @@
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "rss:https://blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
     "rss:https://blog.google/products-and-platforms/products/search/nano-banana-3-search": {
       "entities": [
         "google ai blog"
@@ -2992,6 +3086,15 @@
       "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
     "rss:https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": {
       "entities": [
         "gemini-enterprise",
@@ -3029,6 +3132,17 @@
       "title": "Training the next Olmo with Google Cloud TPUs",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://huggingface.co/blog/allenai/molmo3-vllm": {
+      "entities": [
+        "hugging face blog",
+        "vllm",
+        "vllm-for"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
     "rss:https://huggingface.co/blog/color-speech": {
       "entities": [
         "hugging face blog"
@@ -3065,6 +3179,15 @@
       "title": "Hugging Face Memo Series",
       "ts": "2026-12-16T22:48:11.467213+00:00"
     },
+    "rss:https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
     "rss:https://huggingface.co/blog/ibm-research/programmatic-inference": {
       "entities": [
         "hugging face blog"
@@ -3082,6 +3205,15 @@
       "source_type": "official_rss",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
     },
     "rss:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
       "entities": [
@@ -3241,6 +3373,15 @@
       "source_type": "official_rss",
       "title": "AI use is accelerating. So is the gap between companies.",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/global-post-election-report": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Global post-election report",
+      "ts": "2026-12-17T20:33:24.806788+00:00"
     },
     "rss:https://openai.com/index/is-insurance-the-answer": {
       "entities": [
@@ -3407,11 +3548,14 @@
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "2026-12-17T20:33:24.806788+00:00",
+    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": "2026-12-17T20:33:24.806788+00:00",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/neurips-open-models-research": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-15T14:40:42.365566+00:00",
+    "https://canarics.com/blog/google-suspended-our-gcp-project": "2026-12-17T20:33:24.806788+00:00",
     "https://cursor.com/changelog/agent-sdk": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/build-live-apps": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/cloud-agent-canvases-and-environments": "2026-12-15T14:40:42.365566+00:00",
@@ -3437,6 +3581,7 @@
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": "2026-12-17T20:33:24.806788+00:00",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
@@ -3486,6 +3631,7 @@
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/multi-agent-political-economy": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/challmy/Sharkode": "2026-12-17T16:06:47.315068+00:00",
@@ -3589,12 +3735,15 @@
     "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/allenai/google-cloud-neurips": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-17T20:33:24.806788+00:00",
     "https://huggingface.co/blog/color-speech": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/diffusersjs": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/hf-s3ream": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security": "2026-12-16T22:48:11.467213+00:00",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": "2026-12-17T20:33:24.806788+00:00",
     "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/ibm-research/rad-tfm": "2026-12-16T04:45:26.772473+00:00",
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem": "2026-12-17T20:33:24.806788+00:00",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
@@ -3627,6 +3776,8 @@
     "https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview": "2026-12-17T20:33:24.806788+00:00",
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview": "2026-12-17T20:33:24.806788+00:00",
     "https://huggingface.co/mistralai/Timestral-123M": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/mistralai/Timestral-209M": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/mistralai/Timestral-28M": "2026-12-15T14:40:42.365566+00:00",
@@ -3656,7 +3807,9 @@
     "https://huggingface.co/zai-org/GLM-5.3-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
+    "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-M2": "2026-12-15T14:40:42.365566+00:00",
@@ -3693,7 +3846,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-17T09:39:09.272284+00:00",
+    "https://news.ycombinator.com/item": "2026-12-17T20:33:24.806788+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
@@ -3703,6 +3856,7 @@
     "https://openai.com/business/customer-stories/perfectted": "2026-12-17T09:39:09.272284+00:00",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/global-post-election-report": "2026-12-17T20:33:24.806788+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
@@ -3719,6 +3873,8 @@
     "https://qwenlm.github.io/blog/qwen3-coder": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
+    "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
+    "https://www.anthropic.com/conjectures": "2026-12-17T20:33:24.806788+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-16T04:45:26.772473+00:00",
