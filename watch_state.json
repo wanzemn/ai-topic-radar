@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-18T16:13:31.833821+00:00",
+  "last_run_at": "2026-12-18T20:36:22.748184+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -254,6 +254,15 @@
       "source_type": "github_breakout",
       "title": "shino369/live2d-from-image（72h 破 186 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "entities": [
+        "uncensored-ai-photo-video-generator"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator（72h 破 959 Star）",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
     },
     "gh:breakout:tielixir/blender-anything": {
       "entities": [
@@ -2146,6 +2155,16 @@
       "title": "Mistral 5 Nano and Flash",
       "ts": "2026-12-17T20:33:24.806788+00:00"
     },
+    "hn:50953587": {
+      "entities": [
+        "gemini-helium",
+        "gemini-models"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Gemini Helium",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -2914,6 +2933,15 @@
       "title": "We’re co-designing an AI research assistant for policymakers.",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
     "rss:https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": {
       "entities": [
         "google ai blog"
@@ -3209,6 +3237,16 @@
       "title": "Evaluating sandbox agents with Harbor on Gemini platform",
       "ts": "2026-12-16T22:48:11.467213+00:00"
     },
+    "rss:https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": {
+      "entities": [
+        "gemini-helium",
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
     "rss:https://developers.googleblog.com/publish-more-apps-google-ai-studio": {
       "entities": [
         "google developers blog (ai)"
@@ -3254,6 +3292,15 @@
       "source_type": "official_rss",
       "title": "Self evolving AI in practice: Six emerging enterprise patterns",
       "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
+    "rss:https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
     },
     "rss:https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": {
       "entities": [
@@ -3561,6 +3608,24 @@
       "title": "Global post-election report",
       "ts": "2026-12-17T20:33:24.806788+00:00"
     },
+    "rss:https://openai.com/index/how-we-built-intelligent-ui": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
+    "rss:https://openai.com/index/human-oversight-of-ai-research": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
     "rss:https://openai.com/index/introducing-gpt-live-1-2": {
       "entities": [
         "gpt-live",
@@ -3579,6 +3644,15 @@
       "source_type": "official_rss",
       "title": "Is insurance the answer?",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/market-beyond-your-means": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Market beyond your means",
+      "ts": "2026-12-18T20:36:22.748184+00:00"
     },
     "rss:https://openai.com/index/meet-skydive": {
       "entities": [
@@ -3728,9 +3802,11 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": "2026-12-16T22:48:11.467213+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-16T22:48:11.467213+00:00",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-18T20:36:22.748184+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review": "2026-12-18T20:36:22.748184+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": "2026-12-17T16:06:47.315068+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": "2026-12-16T04:45:26.772473+00:00",
@@ -3769,11 +3845,13 @@
     "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog": "2026-12-18T16:13:31.833821+00:00",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": "2026-12-16T22:48:11.467213+00:00",
+    "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": "2026-12-18T20:36:22.748184+00:00",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": "2026-12-17T20:33:24.806788+00:00",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": "2026-12-18T16:13:31.833821+00:00",
+    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus": "2026-12-18T20:36:22.748184+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
@@ -3879,6 +3957,7 @@
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/shino369/live2d-from-image": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-18T20:36:22.748184+00:00",
     "https://github.com/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Code": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
@@ -4053,7 +4132,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-17T20:33:24.806788+00:00",
+    "https://news.ycombinator.com/item": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
@@ -4064,8 +4143,11 @@
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/global-post-election-report": "2026-12-17T20:33:24.806788+00:00",
+    "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18T20:36:22.748184+00:00",
+    "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T16:13:31.833821+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/market-beyond-your-means": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
