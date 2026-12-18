@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-18T20:36:22.748184+00:00",
+  "last_run_at": "2026-12-18T23:54:38.401470+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -2165,6 +2165,16 @@
       "title": "Gemini Helium",
       "ts": "2026-12-18T20:36:22.748184+00:00"
     },
+    "hn:50956530": {
+      "entities": [
+        "chonk.cpp",
+        "mistral-5"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "ts": "2026-12-18T23:54:38.401470+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -3581,6 +3591,15 @@
       "title": "PerfectTed is making AI everyone’s advantage",
       "ts": "2026-12-17T09:39:09.272284+00:00"
     },
+    "rss:https://openai.com/business/customer-stories/qodo": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "ts": "2026-12-18T23:54:38.401470+00:00"
+    },
     "rss:https://openai.com/index/dynamic-weird-machine-programming": {
       "entities": [
         "openai news"
@@ -3598,6 +3617,15 @@
       "source_type": "official_rss",
       "title": "AI use is accelerating. So is the gap between companies.",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://openai.com/index/faster-inference-with-etched": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "From better models to faster inference with Etched",
+      "ts": "2026-12-18T23:54:38.401470+00:00"
     },
     "rss:https://openai.com/index/global-post-election-report": {
       "entities": [
@@ -3892,6 +3920,7 @@
     "https://github.com/Tencent-Hunyuan/InfraDev": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/RiRoPE": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/TiElixir/blender-anything": "2026-12-16T22:48:11.467213+00:00",
+    "https://github.com/V3sr/chonk.cpp": "2026-12-18T23:54:38.401470+00:00",
     "https://github.com/Valen-Team/open-skydive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Wan-Video/Wan-Animate-2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan-Dancer": "2026-12-15T14:40:42.365566+00:00",
@@ -4132,7 +4161,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-18T20:36:22.748184+00:00",
+    "https://news.ycombinator.com/item": "2026-12-18T23:54:38.401470+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
@@ -4140,8 +4169,10 @@
     "https://openai.com/business/customer-stories/mixi-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/perfectted": "2026-12-17T09:39:09.272284+00:00",
+    "https://openai.com/business/customer-stories/qodo": "2026-12-18T23:54:38.401470+00:00",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:54:38.401470+00:00",
     "https://openai.com/index/global-post-election-report": "2026-12-17T20:33:24.806788+00:00",
     "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T20:36:22.748184+00:00",
