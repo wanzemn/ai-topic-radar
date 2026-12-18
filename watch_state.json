@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-17T23:51:54.526178+00:00",
+  "last_run_at": "2026-12-18T03:39:32.006168+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -46,6 +46,15 @@
       "source_type": "github_breakout",
       "title": "CharlieDreemur/Anyone3D（72h 破 129 Star）",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:breakout:colonelpanic8/freefall": {
+      "entities": [
+        "freefall"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "colonelpanic8/freefall（72h 破 192 Star）",
+      "ts": "2026-12-18T03:39:32.006168+00:00"
     },
     "gh:breakout:corerivercommit59/exterro-ftk": {
       "entities": [
@@ -93,6 +102,15 @@
       "title": "flowith-ai/awesome-gpt-6.3-astra（72h 破 346 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:guptaaminata/cartoon-animator-5-pipeline": {
+      "entities": [
+        "cartoon-animator-5-pipeline"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "GuptaAminata/cartoon-animator-5-pipeline（72h 破 150 Star）",
+      "ts": "2026-12-18T03:39:32.006168+00:00"
+    },
     "gh:breakout:hejingzhouai/geminidock": {
       "entities": [
         "geminidock"
@@ -101,6 +119,15 @@
       "source_type": "github_breakout",
       "title": "hejingzhouai/geminidock（72h 破 795 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:high-old-link/clip-studio-tabmate": {
+      "entities": [
+        "clip-studio-tabmate"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "High-old-link/clip-studio-tabmate（72h 破 151 Star）",
+      "ts": "2026-12-18T03:39:32.006168+00:00"
     },
     "gh:breakout:ia-pour-adultes/ai-best-video-tool": {
       "entities": [
@@ -218,6 +245,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：walidboulanouar/freefall（48h 破 2945 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:web-casa/divemakeup": {
+      "entities": [
+        "divemakeup"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "web-casa/divemakeup（72h 破 174 Star）",
+      "ts": "2026-12-18T03:39:32.006168+00:00"
     },
     "gh:breakout:xuliang2024/lowb": {
       "entities": [
@@ -3615,6 +3651,8 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
+    "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
@@ -3654,6 +3692,7 @@
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/challmy/Sharkode": "2026-12-17T16:06:47.315068+00:00",
+    "https://github.com/colonelpanic8/freefall": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/corerivercommit59/exterro-ftk": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
@@ -3707,6 +3746,7 @@
     "https://github.com/vllm-project/vllm/releases/tag/v0.34.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.35.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/walidboulanouar/freefall": "2026-12-15T14:42:28.518912+00:00",
+    "https://github.com/web-casa/divemakeup": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/xai-org/community-writer": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/customer-education-workshops": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
