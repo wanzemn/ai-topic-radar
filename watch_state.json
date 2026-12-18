@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-18T10:05:37.720911+00:00",
+  "last_run_at": "2026-12-18T16:13:31.833821+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -386,6 +386,15 @@
       "title": "langchain-ai/langgraph 发布 langgraph-checkpoint==4.4.0",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "gh:rel:langchain-ai/langgraph@prebuilt==1.2.0": {
+      "entities": [
+        "langgraph"
+      ],
+      "source_name": "Release · langchain-ai/langgraph",
+      "source_type": "github_release",
+      "title": "langchain-ai/langgraph 发布 langgraph-prebuilt==1.2.0",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
     "gh:rel:langgenius/dify@1.18.0": {
       "entities": [
         "dify"
@@ -546,6 +555,16 @@
       "source_type": "github_repo",
       "title": "新公开仓库：anthropics/multi-agent-political-economy",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:anthropics/rattle": {
+      "entities": [
+        "anthropics",
+        "rattle"
+      ],
+      "source_name": "GitHub · anthropics",
+      "source_type": "github_repo",
+      "title": "新公开仓库：anthropics/rattle",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
     },
     "gh:repo:anthropics/terraform-provider-anthropic": {
       "entities": [
@@ -2556,6 +2575,18 @@
       "title": "December 16, 2026：Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video mode",
       "ts": "2026-12-16T22:48:11.467213+00:00"
     },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-18-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-4",
+        "gemini-api",
+        "gemini-helium"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 18, 2026：Gemini Helium (gemini-helium) generally available (GA): Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI ",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
     "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": {
       "entities": [
         "deepseek 官方更新日志",
@@ -3150,6 +3181,15 @@
       "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
       "ts": "2026-12-17T16:06:47.315068+00:00"
     },
+    "rss:https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
     "rss:https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": {
       "entities": [
         "google developers blog (ai)"
@@ -3205,6 +3245,15 @@
       "source_type": "official_rss",
       "title": "Securing machine-to-machine access to Gemini Enterprise agents",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
     },
     "rss:https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": {
       "entities": [
@@ -3379,6 +3428,16 @@
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://huggingface.co/blog/qwen4-harness-adapters": {
+      "entities": [
+        "hugging face blog",
+        "qwen4"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
     "rss:https://huggingface.co/blog/smolswarm": {
       "entities": [
         "hugging face blog"
@@ -3501,6 +3560,16 @@
       "source_type": "official_rss",
       "title": "Global post-election report",
       "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "rss:https://openai.com/index/introducing-gpt-live-1-2": {
+      "entities": [
+        "gpt-live",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "ts": "2026-12-18T16:13:31.833821+00:00"
     },
     "rss:https://openai.com/index/is-insurance-the-answer": {
       "entities": [
@@ -3646,6 +3715,7 @@
     "https://ai.google.dev/gemini-api/docs/changelog#12-11-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026": "2026-12-16T22:48:11.467213+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026": "2026-12-18T16:13:31.833821+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-更新": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-pro-更新": "2026-12-15T14:40:42.365566+00:00",
@@ -3696,12 +3766,14 @@
     "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a": "2026-12-17T16:06:47.315068+00:00",
+    "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog": "2026-12-18T16:13:31.833821+00:00",
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": "2026-12-17T20:33:24.806788+00:00",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": "2026-12-18T16:13:31.833821+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
@@ -3753,6 +3825,7 @@
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/multi-agent-political-economy": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/anthropics/rattle": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
@@ -3778,6 +3851,7 @@
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.19.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.20.0": "2026-12-15T14:49:48.938824+00:00",
@@ -3880,6 +3954,7 @@
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-small": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/qvac/transcribepsy2": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/qwen4-harness-adapters": "2026-12-18T16:13:31.833821+00:00",
     "https://huggingface.co/blog/smolswarm": "2026-12-17T16:06:47.315068+00:00",
     "https://huggingface.co/blog/tokenizers-v1-release": "2026-12-16T15:41:23.663705+00:00",
     "https://huggingface.co/blog/training-swarms-part-2": "2026-12-15T14:40:42.365566+00:00",
@@ -3989,6 +4064,7 @@
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/global-post-election-report": "2026-12-17T20:33:24.806788+00:00",
+    "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T16:13:31.833821+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
