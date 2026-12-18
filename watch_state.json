@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-18T03:39:32.006168+00:00",
+  "last_run_at": "2026-12-18T10:05:37.720911+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -19,6 +19,15 @@
       "source_type": "github_breakout",
       "title": "A7s-AI/a7s-builder（72h 破 128 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:alesha-pro/weird-silicon": {
+      "entities": [
+        "weird-silicon"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "alesha-pro/weird-silicon（72h 破 158 Star）",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
     },
     "gh:breakout:cayden970207/nb3-pixel-character-craft": {
       "entities": [
@@ -129,6 +138,24 @@
       "title": "High-old-link/clip-studio-tabmate（72h 破 151 Star）",
       "ts": "2026-12-18T03:39:32.006168+00:00"
     },
+    "gh:breakout:hightech04/toon-boom-harmony-24-essentials": {
+      "entities": [
+        "toon-boom-harmony-24-essentials"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "hightech04/toon-boom-harmony-24-essentials（72h 破 183 Star）",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:hungevans90/toon-boom-harmony-24-premium": {
+      "entities": [
+        "toon-boom-harmony-24-premium"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "HungEvans90/toon-boom-harmony-24-premium（72h 破 182 Star）",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
     "gh:breakout:ia-pour-adultes/ai-best-video-tool": {
       "entities": [
         "ai-best-video-tool"
@@ -155,6 +182,15 @@
       "source_type": "github_breakout",
       "title": "icodehq/opensky（72h 破 192 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:jd-opensource/anydive": {
+      "entities": [
+        "anydive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "jd-opensource/AnyDive（72h 破 630 Star）",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
     },
     "gh:breakout:lymvista/deskdive": {
       "entities": [
@@ -272,6 +308,15 @@
       "source_type": "github_breakout",
       "title": "xzx34/PaperDraw（72h 破 328 Star）",
       "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "gh:breakout:zhbozkurt/toon-boom-harmony-24-advanced": {
+      "entities": [
+        "toon-boom-harmony-24-advanced"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "zhbozkurt/toon-boom-harmony-24-advanced（72h 破 181 Star）",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
     },
     "gh:breakout:zseven-w/craft-flow": {
       "entities": [
@@ -1852,6 +1897,16 @@
       "title": "官模首发：tencent/LIVoice-Simul-4B",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "hf:orgmodel:tencent/qwen4-35b-a3b-dspine2-b8": {
+      "entities": [
+        "qwen4",
+        "tencent"
+      ],
+      "source_name": "HuggingFace · tencent",
+      "source_type": "hf_model",
+      "title": "官模首发：tencent/Qwen4-35B-A3B-DSpine2-b8",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
     "hf:orgmodel:tencent/wepocketmodel1.0-2b-mlx-4bit": {
       "entities": [
         "tencent"
@@ -3270,6 +3325,15 @@
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "ts": "2026-12-17T23:51:54.526178+00:00"
     },
+    "rss:https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
     "rss:https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": {
       "entities": [
         "hugging face blog"
@@ -3653,6 +3717,7 @@
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
+    "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
@@ -3683,6 +3748,7 @@
     "https://github.com/Wan-Video/Wan-skills": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
+    "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
@@ -3707,8 +3773,10 @@
     "https://github.com/google-gemini/gemini-managed-agents-workshop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/hermes-gemini-api-plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/hejingzhouai/geminidock": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/hightech04/toon-boom-harmony-24-essentials": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.19.0": "2026-12-15T14:49:48.938824+00:00",
@@ -3757,6 +3825,7 @@
     "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
@@ -3805,6 +3874,7 @@
     "https://huggingface.co/blog/ibm-research/rad-tfm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": "2026-12-17T20:33:24.806788+00:00",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-17T23:51:54.526178+00:00",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/phonon-15-languages": "2026-12-15T14:40:42.365566+00:00",
@@ -3861,6 +3931,7 @@
     "https://huggingface.co/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/tencent/LIVoice-Simul-4B": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.2-FP8": "2026-12-15T14:40:42.365566+00:00",
