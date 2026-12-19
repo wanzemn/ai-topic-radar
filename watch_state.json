@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-19T09:58:45.740205+00:00",
+  "last_run_at": "2026-12-19T15:27:28.837340+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -109,6 +109,15 @@
       "source_type": "github_breakout",
       "title": "current/matter（72h 破 214 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:danteboiz420/immersive-section-skill": {
+      "entities": [
+        "immersive-section-skill"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "DanteboIz420/immersive-section-skill（72h 破 171 Star）",
+      "ts": "2026-12-19T15:27:28.837340+00:00"
     },
     "gh:breakout:deadinternetstudios/dead-internet-skills": {
       "entities": [
@@ -2263,6 +2272,13 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "ts": "2026-12-19T04:04:12.831002+00:00"
     },
+    "hn:50965083": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "ts": "2026-12-19T15:27:28.837340+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4009,6 +4025,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
@@ -4287,7 +4304,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-19T04:04:12.831002+00:00",
+    "https://news.ycombinator.com/item": "2026-12-19T15:27:28.837340+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
@@ -4322,6 +4339,7 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
+    "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-19T15:27:28.837340+00:00",
     "https://www.anthropic.com/conjectures": "2026-12-17T20:33:24.806788+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
