@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-19T19:14:58.702774+00:00",
+  "last_run_at": "2026-12-19T22:18:42.844522+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -164,6 +164,15 @@
       "source_type": "github_breakout",
       "title": "ftooling/fcode（72h 破 176 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:gmidave/ai-motion-studio": {
+      "entities": [
+        "ai-motion-studio"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "gmidave/ai-motion-studio（72h 破 184 Star）",
+      "ts": "2026-12-19T22:18:42.844522+00:00"
     },
     "gh:breakout:guptaaminata/cartoon-animator-5-pipeline": {
       "entities": [
@@ -2314,6 +2323,15 @@
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "ts": "2026-12-19T19:14:58.702774+00:00"
     },
+    "hn:50970379": {
+      "entities": [
+        "claude-and"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "ts": "2026-12-19T22:18:42.844522+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4048,6 +4066,7 @@
     "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": "2026-12-18T16:13:31.833821+00:00",
     "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus": "2026-12-18T20:36:22.748184+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
+    "https://dumpclaude.com": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
@@ -4122,6 +4141,7 @@
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/gmidave/ai-motion-studio": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0": "2026-12-16T04:45:26.772473+00:00",
@@ -4342,7 +4362,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-19T19:14:58.702774+00:00",
+    "https://news.ycombinator.com/item": "2026-12-19T22:18:42.844522+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
