@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-19T04:04:12.831002+00:00",
+  "last_run_at": "2026-12-19T09:58:45.740205+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -344,6 +344,15 @@
       "source_type": "github_breakout",
       "title": "TiElixir/blender-anything（72h 破 225 Star）",
       "ts": "2026-12-16T22:48:11.467213+00:00"
+    },
+    "gh:breakout:tu95/skypro": {
+      "entities": [
+        "skypro"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "tu95/Skypro（72h 破 152 Star）",
+      "ts": "2026-12-19T09:58:45.740205+00:00"
     },
     "gh:breakout:valen-team/open-skydive": {
       "entities": [
@@ -4106,6 +4115,7 @@
     "https://github.com/stepfun-ai/Step-Code": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/mobius-disjointness": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/tu95/Skypro": "2026-12-19T09:58:45.740205+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.34.0": "2026-12-15T14:40:42.365566+00:00",
