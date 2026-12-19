@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-19T15:27:28.837340+00:00",
+  "last_run_at": "2026-12-19T19:14:58.702774+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -300,6 +300,15 @@
       "title": "nexu-io/opentv（72h 破 746 Star）",
       "ts": "2026-12-17T09:39:09.272284+00:00"
     },
+    "gh:breakout:noizai/auraworld": {
+      "entities": [
+        "auraworld"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "NoizAI/AuraWorld（72h 破 178 Star）",
+      "ts": "2026-12-19T19:14:58.702774+00:00"
+    },
     "gh:breakout:oil-oil/xhs-check": {
       "entities": [
         "xhs-check"
@@ -344,6 +353,15 @@
       "source_type": "github_breakout",
       "title": "stefaniaeth2/uncensored-ai-photo-video-generator（72h 破 959 Star）",
       "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
+    "gh:breakout:testingspecialist999/global-ai-api-gateway-rankings": {
+      "entities": [
+        "global-ai-api-gateway-rankings"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings（72h 破 212 Star）",
+      "ts": "2026-12-19T19:14:58.702774+00:00"
     },
     "gh:breakout:tielixir/blender-anything": {
       "entities": [
@@ -2272,12 +2290,29 @@
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "ts": "2026-12-19T04:04:12.831002+00:00"
     },
+    "hn:50964854": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "ts": "2026-12-19T19:14:58.702774+00:00"
+    },
     "hn:50965083": {
       "entities": [],
       "source_name": "Hacker News",
       "source_type": "hn_breakout",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "ts": "2026-12-19T15:27:28.837340+00:00"
+    },
+    "hn:50966598": {
+      "entities": [
+        "claude-license",
+        "mitnc"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "ts": "2026-12-19T19:14:58.702774+00:00"
     },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
@@ -4045,6 +4080,7 @@
     "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/NoizAI/AuraWorld": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
@@ -4054,6 +4090,7 @@
     "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/InfraDev": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/RiRoPE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/TiElixir/blender-anything": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/V3sr/chonk.cpp": "2026-12-18T23:54:38.401470+00:00",
     "https://github.com/Valen-Team/open-skydive": "2026-12-16T15:41:23.663705+00:00",
@@ -4132,6 +4169,7 @@
     "https://github.com/stepfun-ai/Step-Code": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/mobius-disjointness": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/the-shop/mitnc": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/tu95/Skypro": "2026-12-19T09:58:45.740205+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
@@ -4304,7 +4342,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-19T15:27:28.837340+00:00",
+    "https://news.ycombinator.com/item": "2026-12-19T19:14:58.702774+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
@@ -4357,6 +4395,7 @@
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00"
   },
   "version": 1
