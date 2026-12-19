@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-18T23:54:38.401470+00:00",
+  "last_run_at": "2026-12-19T04:04:12.831002+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -29,6 +29,15 @@
       "title": "alesha-pro/weird-silicon（72h 破 158 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
     },
+    "gh:breakout:aryabandhu/jiwa": {
+      "entities": [
+        "jiwa"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "AryaBandhu/jiwa（72h 破 158 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "gh:breakout:cayden970207/nb3-pixel-character-craft": {
       "entities": [
         "nb3-pixel-character-craft"
@@ -37,6 +46,15 @@
       "source_type": "github_breakout",
       "title": "cayden970207/nb3-pixel-character-craft（72h 破 772 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:cayden970207/pixel-barista": {
+      "entities": [
+        "pixel-barista"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "cayden970207/pixel-barista（72h 破 122 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
     },
     "gh:breakout:challmy/sharkode": {
       "entities": [
@@ -92,6 +110,24 @@
       "title": "current/matter（72h 破 214 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:deadinternetstudios/dead-internet-skills": {
+      "entities": [
+        "dead-internet-skills"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "DeadInternetStudios/dead-internet-skills（72h 破 149 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:deonmenezes/hinge-skillall": {
+      "entities": [
+        "hinge-skillall"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "deonmenezes/hinge-skillAll（72h 破 166 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "gh:breakout:eschatialabs/localdive": {
       "entities": [
         "localdive"
@@ -110,6 +146,15 @@
       "source_type": "github_breakout",
       "title": "flowith-ai/awesome-gpt-6.3-astra（72h 破 346 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:ftooling/fcode": {
+      "entities": [
+        "fcode"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "ftooling/fcode（72h 破 176 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
     },
     "gh:breakout:guptaaminata/cartoon-animator-5-pipeline": {
       "entities": [
@@ -146,6 +191,15 @@
       "source_type": "github_breakout",
       "title": "hightech04/toon-boom-harmony-24-essentials（72h 破 183 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:howtomakeaname/dsh-cua-turbo": {
+      "entities": [
+        "dsh-cua-turbo"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "howtomakeaname/dsh-cua-turbo（72h 破 170 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
     },
     "gh:breakout:hungevans90/toon-boom-harmony-24-premium": {
       "entities": [
@@ -192,6 +246,15 @@
       "title": "jd-opensource/AnyDive（72h 破 630 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
     },
+    "gh:breakout:kenveroworks/benson": {
+      "entities": [
+        "benson"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "kenveroworks/benson（72h 破 138 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "gh:breakout:lymvista/deskdive": {
       "entities": [
         "deskdive"
@@ -200,6 +263,15 @@
       "source_type": "github_breakout",
       "title": "lymvista/DeskDive（72h 破 508 Star）",
       "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
+    "gh:breakout:ndragun92/gamedev-craft": {
+      "entities": [
+        "gamedev-craft"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "ndragun92/gamedev-craft（72h 破 187 Star）",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
     },
     "gh:breakout:nexu-io/opendesign-tv": {
       "entities": [
@@ -2175,6 +2247,13 @@
       "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "ts": "2026-12-18T23:54:38.401470+00:00"
     },
+    "hn:50958822": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -2812,6 +2891,15 @@
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "page:https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Expanding our safeguards on AI research",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "page:https://www.anthropic.com/news/ipo-close": {
       "entities": [
         "anthropic news"
@@ -2883,6 +2971,15 @@
       "source_type": "official_page",
       "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "page:https://www.anthropic.com/news/safeguards": {
+      "entities": [
+        "anthropic news"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Safeguards",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
     },
     "page:https://www.minimaxi.com/news/minimax-speech-28": {
       "entities": [
@@ -3522,6 +3619,16 @@
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+      "entities": [
+        "codex",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
     "rss:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
       "entities": [
         "openai news"
@@ -3883,6 +3990,7 @@
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
@@ -3892,6 +4000,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
@@ -3937,6 +4046,7 @@
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/cayden970207/pixel-barista": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/challmy/Sharkode": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/colonelpanic8/freefall": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/corerivercommit59/exterro-ftk": "2026-12-16T15:41:23.663705+00:00",
@@ -3946,7 +4056,9 @@
     "https://github.com/deepseek-ai/chat-demo": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0": "2026-12-16T04:45:26.772473+00:00",
@@ -3954,9 +4066,11 @@
     "https://github.com/google-gemini/hermes-gemini-api-plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/hejingzhouai/geminidock": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/hightech04/toon-boom-harmony-24-essentials": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/howtomakeaname/dsh-cua-turbo": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
@@ -3974,6 +4088,7 @@
     "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/v2": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/ndragun92/gamedev-craft": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/nexu-io/opendesign-tv": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/nexu-io/opentv": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
@@ -4160,8 +4275,10 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-18T23:54:38.401470+00:00",
+    "https://news.ycombinator.com/item": "2026-12-19T04:04:12.831002+00:00",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:41:23.663705+00:00",
@@ -4201,6 +4318,7 @@
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": "2026-12-16T04:45:26.772473+00:00",
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/expanding-partnership-gsa": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19T04:04:12.831002+00:00",
     "https://www.anthropic.com/news/ipo-close": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-15T14:40:42.365566+00:00",
@@ -4209,6 +4327,7 @@
     "https://www.anthropic.com/news/risk-report-updates": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/roadshow-launch": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00"
   },
