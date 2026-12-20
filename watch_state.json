@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T20:43:59.045837+00:00",
+  "last_run_at": "2026-12-20T23:57:02.462032+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -2432,6 +2432,15 @@
       "title": "3FS: High Performance Distributed Filesystem",
       "ts": "2026-12-20T20:43:59.045837+00:00"
     },
+    "hn:50980867": {
+      "entities": [
+        "gemini-chat"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "ts": "2026-12-20T23:57:02.462032+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4473,7 +4482,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-20T20:43:59.045837+00:00",
+    "https://news.ycombinator.com/item": "2026-12-20T23:57:02.462032+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
@@ -4496,6 +4505,7 @@
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
+    "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-20T23:57:02.462032+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
     "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior": "2026-12-17T09:39:09.272284+00:00",
     "https://qwenlm.github.io/blog/gspo": "2026-12-15T14:40:42.365566+00:00",
