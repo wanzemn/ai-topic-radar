@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T06:37:04.499404+00:00",
+  "last_run_at": "2026-12-20T12:52:39.064258+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -37,6 +37,15 @@
       "source_type": "github_breakout",
       "title": "alesha-pro/weird-silicon（72h 破 158 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:andyhuo520/ink-in-motion": {
+      "entities": [
+        "ink-in-motion"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "andyhuo520/ink-in-motion（72h 破 100 Star）",
+      "ts": "2026-12-20T12:52:39.064258+00:00"
     },
     "gh:breakout:aryabandhu/jiwa": {
       "entities": [
@@ -4186,6 +4195,7 @@
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/andyhuo520/ink-in-motion": "2026-12-20T12:52:39.064258+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
