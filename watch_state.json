@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T12:52:39.064258+00:00",
+  "last_run_at": "2026-12-20T17:35:35.916315+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -299,6 +299,15 @@
       "source_type": "github_breakout",
       "title": "Jingran96/jr-agent（72h 破 106 Star）",
       "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
+    "gh:breakout:jlsteenwyk/iris": {
+      "entities": [
+        "iris"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "JLSteenwyk/iris（72h 破 154 Star）",
+      "ts": "2026-12-20T17:35:35.916315+00:00"
     },
     "gh:breakout:kenveroworks/benson": {
       "entities": [
@@ -2405,6 +2414,15 @@
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "ts": "2026-12-20T06:37:04.499404+00:00"
     },
+    "hn:50976255": {
+      "entities": [
+        "robotic"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Block Anthropic traffic from your websites",
+      "ts": "2026-12-20T17:35:35.916315+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4161,7 +4179,9 @@
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
+    "https://github.com/JLSteenwyk/iris": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/LEXUGE/robotic": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
@@ -4443,7 +4463,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-20T06:37:04.499404+00:00",
+    "https://news.ycombinator.com/item": "2026-12-20T17:35:35.916315+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
