@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T17:35:35.916315+00:00",
+  "last_run_at": "2026-12-20T20:43:59.045837+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -2423,6 +2423,15 @@
       "title": "Block Anthropic traffic from your websites",
       "ts": "2026-12-20T17:35:35.916315+00:00"
     },
+    "hn:50979897": {
+      "entities": [
+        "deepseek-ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "ts": "2026-12-20T20:43:59.045837+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4231,6 +4240,7 @@
     "https://github.com/corerivercommit59/exterro-ftk": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/deepseek-ai/3fs": "2026-12-20T20:43:59.045837+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/chat-demo": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
@@ -4463,7 +4473,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-20T17:35:35.916315+00:00",
+    "https://news.ycombinator.com/item": "2026-12-20T20:43:59.045837+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
