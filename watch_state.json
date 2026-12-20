@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-19T22:18:42.844522+00:00",
+  "last_run_at": "2026-12-20T01:15:35.127655+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -10,6 +10,15 @@
       "source_type": "github_breakout",
       "title": "0xSero/obliterate-model（72h 破 128 Star）",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:breakout:51bodila/multi-model-cheat-codes": {
+      "entities": [
+        "multi-model-cheat-codes"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "51bodila/multi-model-cheat-codes（72h 破 108 Star）",
+      "ts": "2026-12-20T01:15:35.127655+00:00"
     },
     "gh:breakout:a7s-ai/a7s-builder": {
       "entities": [
@@ -136,6 +145,15 @@
       "source_type": "github_breakout",
       "title": "deonmenezes/hinge-skillAll（72h 破 166 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:erkamyaman/rustify": {
+      "entities": [
+        "rustify"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "erkamyaman/rustify（72h 破 167 Star）",
+      "ts": "2026-12-20T01:15:35.127655+00:00"
     },
     "gh:breakout:eschatialabs/localdive": {
       "entities": [
@@ -264,6 +282,15 @@
       "title": "jd-opensource/AnyDive（72h 破 630 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
     },
+    "gh:breakout:jingran96/jr-agent": {
+      "entities": [
+        "jr-agent"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Jingran96/jr-agent（72h 破 106 Star）",
+      "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
     "gh:breakout:kenveroworks/benson": {
       "entities": [
         "benson"
@@ -272,6 +299,15 @@
       "source_type": "github_breakout",
       "title": "kenveroworks/benson（72h 破 138 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:kevintngo/handcraft": {
+      "entities": [
+        "handcraft"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "kevintngo/handcraft（72h 破 160 Star）",
+      "ts": "2026-12-20T01:15:35.127655+00:00"
     },
     "gh:breakout:lymvista/deskdive": {
       "entities": [
@@ -2332,6 +2368,15 @@
       "title": "Cancel Claude and Keep AI Research Open",
       "ts": "2026-12-19T22:18:42.844522+00:00"
     },
+    "hn:50971112": {
+      "entities": [
+        "claude-api"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Don't pay Claude API rates",
+      "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4068,6 +4113,7 @@
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
     "https://dumpclaude.com": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
+    "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
@@ -4086,6 +4132,7 @@
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
+    "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
@@ -4139,6 +4186,7 @@
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/gmidave/ai-motion-studio": "2026-12-19T22:18:42.844522+00:00",
@@ -4154,6 +4202,7 @@
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/kevintngo/handcraft": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
@@ -4323,6 +4372,7 @@
     "https://huggingface.co/zai-org/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
     "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
@@ -4362,7 +4412,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-19T22:18:42.844522+00:00",
+    "https://news.ycombinator.com/item": "2026-12-20T01:15:35.127655+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
