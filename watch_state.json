@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T01:15:35.127655+00:00",
+  "last_run_at": "2026-12-20T06:37:04.499404+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -416,6 +416,15 @@
       "source_type": "github_breakout",
       "title": "TiElixir/blender-anything（72h 破 225 Star）",
       "ts": "2026-12-16T22:48:11.467213+00:00"
+    },
+    "gh:breakout:tt-a1i/html-canvas": {
+      "entities": [
+        "html-canvas"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "tt-a1i/html-canvas（72h 破 143 Star）",
+      "ts": "2026-12-20T06:37:04.499404+00:00"
     },
     "gh:breakout:tu95/skypro": {
       "entities": [
@@ -2377,6 +2386,16 @@
       "title": "Don't pay Claude API rates",
       "ts": "2026-12-20T01:15:35.127655+00:00"
     },
+    "hn:50972876": {
+      "entities": [
+        "deepseek-v4",
+        "deepseek-v4.1"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "ts": "2026-12-20T06:37:04.499404+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4079,6 +4098,7 @@
     "https://blogs.nvidia.com/blog/neurips-open-models-research": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": "2026-12-15T14:40:42.365566+00:00",
     "https://canarics.com/blog/google-suspended-our-gcp-project": "2026-12-17T20:33:24.806788+00:00",
+    "https://compute.cheap/models/deepseek-v4-1-flash": "2026-12-20T06:37:04.499404+00:00",
     "https://cursor.com/changelog/agent-sdk": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/build-live-apps": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/cloud-agent-canvases-and-environments": "2026-12-15T14:40:42.365566+00:00",
@@ -4239,6 +4259,7 @@
     "https://github.com/stepfun-ai/Step-Cookbook": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/stepfun-ai/mobius-disjointness": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/the-shop/mitnc": "2026-12-19T19:14:58.702774+00:00",
+    "https://github.com/tt-a1i/html-canvas": "2026-12-20T06:37:04.499404+00:00",
     "https://github.com/tu95/Skypro": "2026-12-19T09:58:45.740205+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
@@ -4412,7 +4433,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-20T01:15:35.127655+00:00",
+    "https://news.ycombinator.com/item": "2026-12-20T06:37:04.499404+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
