@@ -1,77 +1,77 @@
 # AI P0 突袭雷达 · 最新巡逻快照
 
-- **巡逻时间**：2026-12-21 21:05:55 BJT
+- **巡逻时间**：2026-12-22 05:39:18 BJT
 - **模式**：增量监测
-- **信源健康**：19/19 正常 | 本次抓取 295 条 | 新增待推 10 条
+- **信源健康**：19/19 正常 | 本次抓取 286 条 | 新增待推 10 条
 
 ## 本次新捕获突发动态
 
-1. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [dockerfileworker484/agent-browser-skills-kit（72h 破 260 Star）](https://github.com/dockerfileworker484/agent-browser-skills-kit) (`12-21 18:58 BJT`)
-   - 中文简介：制作代理技能 for Agent Browser & Skills Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-browser, agent-skills, ai-agents, anthropic, claude-code）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 支持电脑/浏览器自动操控，极易出实测演示画面
-2. **[🧩 提效 Skill / 插件 · AI 工作流 / 自动化黑马]** [journald85/agent-browser-kit（72h 破 260 Star）](https://github.com/journald85/agent-browser-kit) (`12-21 18:58 BJT`)
-   - 中文简介：制作 Agent Skills for Agent & Browser Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent, agent-skills, ai-agents, anthropic, apple-design）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · MCP 插件能力，适合串联跨软件工作流
-3. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [crane921/skill-creator-remotion-kit（72h 破 260 Star）](https://github.com/crane921/skill-creator-remotion-kit) (`12-21 18:56 BJT`)
-   - 中文简介：生产代理技能 for Skill Creator & Remotion Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills, ai-agents, anthropic, claude-code, claude-skills）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-4. **[🧩 提效 Skill / 插件 · AI 工作流 / 自动化黑马]** [warblerfuse549/go-code-review-kit（72h 破 260 Star）](https://github.com/warblerfuse549/go-code-review-kit) (`12-21 18:54 BJT`)
-   - 中文简介：Production Agent Skills for Go & Code Review Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills, ai-agents, anthropic, claude-code, claude-skills）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-5. **[🧩 提效 Skill / 插件 · AI 工作流 / 自动化黑马]** [vault8849/agents-animation-kit（72h 破 260 Star）](https://github.com/vault8849/agents-animation-kit) (`12-21 18:52 BJT`)
-   - 中文简介：制作 Agent Skills for Agents & Animation Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills,agents,ai-agents,animation,anthropic）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-6. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [lucene-lambda/design-system-claude-kit（72h 破 260 Star）](https://github.com/lucene-lambda/design-system-claude-kit) (`12-21 18:48 BJT`)
-   - 中文简介：设计系统制作代理技能 & Claude Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills, ai-agents, anthropic, claude, claude-code）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-7. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [falconer1340/vector-search-rag-kit（72h 破 261 Star）](https://github.com/falconer1340/vector-search-rag-kit) (`12-21 17:40 BJT`)
-   - 中文简介：混合矢量搜索、重新排名、pgvector 和 Qdrant 套件 — 为 Claude Code、Cursor、Codex 和 Windsurf 策划的代理技能。（JavaScript · agent-skills, ai-agents, anthropic, Cheerio, chrome-extension-mv3）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-8. **[🧩 提效 Skill / 插件 · Skill / Agent 提效神器]** [rolandglass79/threejs-shaders-kit（72h 破 261 Star）](https://github.com/rolandglass79/threejs-shaders-kit) (`12-21 17:30 BJT`)
-   - 中文简介：Three.js WebGL 着色器、后处理和 3D 场景套件 — 针对 Claude Code、Cursor、Codex 和 Windsurf 精心策划的代理技能。（JavaScript · agent-skills, ai-agents, anthropic, claude-code, claude-skills）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-9. **[🧩 提效 Skill / 插件 · AI 大模型 / 开源工具黑马]** [slate7814/codex-cloudflare-workers-kit（48h 破 260 Star）](https://github.com/slate7814/codex-cloudflare-workers-kit) (`12-21 18:49 BJT`)
-   - 中文简介：Production Agent Skills for Codex & Cloudflare Workers Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills, ai-agents, anthropic, claude-code, claude-skills）
-   - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 低成本 / 开源可本地复现，观众实操转化率高
-10. **[🧩 提效 Skill / 插件 · AI 大模型 / 开源工具黑马]** [wander171/video-ios-kit（48h 破 260 Star）](https://github.com/wander171/video-ios-kit) (`12-21 18:49 BJT`)
-   - 中文简介：Production Agent Skills for Video & Ios Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).（JavaScript·agent-skills, ai-agents, anthropic, claude-code, claude-skills）
+1. **[🚀 新模型发布 · Hugging Face Blog]** [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) (`12-22 02:12 BJT`)
+   - 中文简介：Liquid AI 关于 Hugging Face 的博客文章
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+2. **[🚀 新模型发布 · OpenAI News]** [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber) (`12-21 08:00 BJT`)
+   - 中文简介：了解 GPT-6.2 Cyber​​，这是 OpenAI 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 抢先体验。
+   - 工作流价值：新模型一线发布，适合抢 90 分钟实测首发
+3. **[🔌 AI 工作流 / Agent 工具 · Google Developers Blog (AI)]** [Using decision models with A2UI](https://developers.googleblog.com/using-decision-models-with-a2ui/) (`12-22 05:39 BJT`)
+   - 中文简介：A2UI 是一种开放协议，可让 AI 代理显示用户界面而不仅仅是文本。代理... A2UI 是一种开放协议，可让 AI 代理显示用户界面而不仅仅是文本。代理描述一个屏幕，例如表单或卡片，应用程序使用自己的本机组件绘制它。 A2UI Agent SDK 可帮助代理编写该描述。对于法学硕士，描述通常以 A2UI Express 编写，这是一种紧凑的格式，可以
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
+4. **[🔌 AI 工作流 / Agent 工具 · Hugging Face Blog]** [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) (`12-22 01:08 BJT`)
+   - 中文简介：NVIDIA 关于 Hugging Face 的博客文章
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
+5. **[🔌 AI 工作流 / Agent 工具 · GitHub · MiniMax-AI]** [新公开仓库：MiniMax-AI/Chip-First-Exam](https://github.com/MiniMax-AI/Chip-First-Exam) (`12-21 19:27 BJT`)
+   - 中文简介：官方组织 MiniMax-AI 刚刚公开的新仓库 Evaluating Frontier AI Agents Across the Real-World Silicon Engineering Stack Website (chipfirstexam.ai)  ·  01 · Analog Design Bench  ·  Harbor Tasks  ·  Harbor Hub
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
+6. **[🎬 AI 视频 / 图像 / 音频 · AI 工作流 / 自动化黑马]** [qybaihe/skyphone（72h 破 343 Star）](https://github.com/qybaihe/skyphone) (`12-21 00:38 BJT`)
+   - 中文简介：与您的 Android 手机对话：一个二进制 Rust CLI，可通过 WebRTC 将您的手机屏幕传输到 ChatGPT 的 Skydive 实时计算机使用引擎，并实时执行语音或文本命令。（Rust · adb, ai-agent, android, chatgpt, cli）
+   - 工作流价值：支持电脑/浏览器自动操控，极易出实测演示画面
+7. **[🎬 AI 视频 / 图像 / 音频 · Skill / Agent 提效神器]** [Hajimi0721owo/HachiMic（72h 破 153 Star）](https://github.com/Hajimi0721owo/HachiMic) (`12-20 21:19 BJT`)
+   - 中文简介：哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice（Python · ai-agents, claude-code, codex, local-ai, mlx）
    - 工作流价值：可直接装进 AI 编程/Agent 提效链路 · 直击视频/音频/图文创作生产提效
+8. **[📰 行业重磅动态 · Anthropic News]** [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution) (`12-22 05:39 BJT`)
+   - 中文简介：更新克劳德的章程我们更新了克劳德的章程，它描述了我们训练克劳德的目标性格和行为。
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
+9. **[📰 行业重磅动态 · Hacker News]** [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (`12-22 03:36 BJT`)
+   - 中文简介：HN 讨论热帖（630 赞 / 554 评论）。讨论区：https://news.ycombinator.com/item?id=50995718 我们将推出 Opus 5.6 和 Sonnet 5.6：两个更加智能的编码、分析和设计模型，在高风险领域提供强有力的保障。 Claude Opus 5.6 是 Claude Opus 5.5 的重大改进，并且以相同的价格提供。它比 Opus 5.5 更认真，深入阅读源代码并做更多检查其工作。它显示出特别的改进
+   - 工作流价值：低成本 / 开源可本地复现，观众实操转化率高
+10. **[📰 行业重磅动态 · Hacker News]** [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) (`12-22 02:40 BJT`)
+   - 中文简介：HN 讨论热帖（387 赞 / 74 评论）。讨论区：https://news.ycombinator.com/item?id=50994725
+   - 工作流价值：高关注度行业动态，按需决定是否跟进点评
 
 ## 最近 12 条一手动态总览
 
-- `[2026-12-21 21:05]` **MiniMax 官方新闻**: [MiniMax Speech 2.8](https://www.minimaxi.com/news/minimax-speech-28)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs](https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Self evolving AI in practice: Six emerging enterprise patterns](https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Go agentic across robotics domains with Gemini Helium and Google Antigravity](https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Beyond the chat window: Calling Gemini Enterprise agents with A2A](https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Run Gemma 4 faster on desktop with new LiteRT accelerators](https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents](https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Evaluating sandbox agents with Harbor on Gemini platform](https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Google AI Studio: Publish more, see your data, track usage](https://developers.googleblog.com/publish-more-apps-google-ai-studio/)
-- `[2026-12-21 21:05]` **Google Developers Blog (AI)**: [Tuning evaluation metrics to your agent's domain](https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/)
-- `[2026-12-21 21:05]` **Anthropic News**: [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
-- `[2026-12-21 21:05]` **Anthropic News**: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- `[2026-12-22 05:39]` **MiniMax 官方新闻**: [MiniMax Speech 2.8](https://www.minimaxi.com/news/minimax-speech-28)
+- `[2026-12-22 05:39]` **Anthropic News**: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography)
+- `[2026-12-22 05:39]` **Anthropic News**: [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
+- `[2026-12-22 05:39]` **Anthropic News**: [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- `[2026-12-22 05:39]` **Anthropic News**: [Safeguards](https://www.anthropic.com/news/safeguards)
+- `[2026-12-22 05:39]` **Anthropic News**: [Advancing the Model Hardware Standard with Arm](https://www.anthropic.com/news/model-hardware-standard-arm)
+- `[2026-12-22 05:39]` **Anthropic News**: [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+- `[2026-12-22 05:39]` **Anthropic News**: [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+- `[2026-12-22 05:39]` **Anthropic News**: [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
+- `[2026-12-22 05:39]` **Anthropic News**: [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+- `[2026-12-22 05:39]` **Anthropic News**: [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
+- `[2026-12-22 05:39]` **Google Developers Blog (AI)**: [Using decision models with A2UI](https://developers.googleblog.com/using-decision-models-with-a2ui/)
 
 ## 信源健康检查
 
 | 状态 | 信源 | 条数 | 耗时(ms) | 备注 |
 | :--- | :--- | ---: | ---: | :--- |
-| ✅ | GitHub Skill & 开源黑马 | 30 | 1525 |  |
-| ✅ | GitHub 旗舰 Release (11/11) | 13 | 3752 |  |
-| ✅ | GitHub 官方组织新仓 (17/17) | 64 | 5180 |  |
-| ✅ | HuggingFace 官方权重 (15/15) | 80 | 1431 |  |
-| ✅ | Hacker News AI 爆发 | 1 | 437 |  |
-| ✅ | 魔搭 ModelScope 官方权重 (6/6) | 31 | 11409 |  |
-| ✅ | Anthropic News | 10 | 248 |  |
-| ✅ | Claude Platform Release Notes | 8 | 726 |  |
-| ✅ | Cursor Changelog | 5 | 176 |  |
-| ✅ | DeepSeek 官方更新日志 | 8 | 837 |  |
-| ✅ | Gemini API Changelog | 8 | 1463 |  |
-| ✅ | MiniMax 官方新闻 | 1 | 2467 |  |
-| ✅ | Google AI Blog | 8 | 535 |  |
-| ✅ | Google DeepMind Blog | 8 | 218 |  |
-| ✅ | Google Developers Blog (AI) | 9 | 617 |  |
-| ✅ | Hugging Face Blog | 8 | 195 |  |
-| ✅ | NVIDIA Blog (AI & 算力) | 3 | 500 |  |
-| ✅ | OpenAI News | 8 | 728 |  |
-| ✅ | Qwen 官方博客 | 8 | 78 |  |
+| ✅ | GitHub Skill & 开源黑马 | 10 | 1145 |  |
+| ✅ | GitHub 旗舰 Release (11/11) | 13 | 3822 |  |
+| ✅ | GitHub 官方组织新仓 (17/17) | 64 | 4815 |  |
+| ✅ | HuggingFace 官方权重 (15/15) | 80 | 841 |  |
+| ✅ | Hacker News AI 爆发 | 6 | 615 |  |
+| ✅ | 魔搭 ModelScope 官方权重 (6/6) | 31 | 6466 |  |
+| ✅ | Anthropic News | 10 | 632 |  |
+| ✅ | Claude Platform Release Notes | 8 | 610 |  |
+| ✅ | Cursor Changelog | 5 | 502 |  |
+| ✅ | DeepSeek 官方更新日志 | 8 | 919 |  |
+| ✅ | Gemini API Changelog | 8 | 743 |  |
+| ✅ | MiniMax 官方新闻 | 1 | 2804 |  |
+| ✅ | Google AI Blog | 8 | 546 |  |
+| ✅ | Google DeepMind Blog | 8 | 611 |  |
+| ✅ | Google Developers Blog (AI) | 9 | 575 |  |
+| ✅ | Hugging Face Blog | 8 | 147 |  |
+| ✅ | NVIDIA Blog (AI & 算力) | 3 | 464 |  |
+| ✅ | OpenAI News | 8 | 595 |  |
+| ✅ | Qwen 官方博客 | 8 | 126 |  |

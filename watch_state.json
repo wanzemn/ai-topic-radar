@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-21T13:05:41.285743+00:00",
+  "last_run_at": "2026-12-21T21:39:06.183111+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -265,6 +265,15 @@
       "title": "GuptaAminata/cartoon-animator-5-pipeline（72h 破 150 Star）",
       "ts": "2026-12-18T03:39:32.006168+00:00"
     },
+    "gh:breakout:hajimi0721owo/hachimic": {
+      "entities": [
+        "hachimic"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Hajimi0721owo/HachiMic（72h 破 153 Star）",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "gh:breakout:hejingzhouai/geminidock": {
       "entities": [
         "geminidock"
@@ -502,6 +511,15 @@
       "source_type": "github_breakout",
       "title": "quorum99/claude-code-audio-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:qybaihe/skyphone": {
+      "entities": [
+        "skyphone"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "qybaihe/skyphone（72h 破 343 Star）",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "gh:breakout:rolandglass79/threejs-shaders-kit": {
       "entities": [
@@ -1178,6 +1196,16 @@
       "title": "新公开仓库：meta-llama/synthetic-data-kit",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "gh:repo:minimax-ai/chip-first-exam": {
+      "entities": [
+        "chip-first-exam",
+        "minimax-ai"
+      ],
+      "source_name": "GitHub · MiniMax-AI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MiniMax-AI/Chip-First-Exam",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "gh:repo:minimax-ai/finance-last-exam": {
       "entities": [
         "finance-last-exam",
@@ -1305,6 +1333,15 @@
       "source_type": "github_repo",
       "title": "新公开仓库：openai/auth-javascript",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:openai/jillclimb": {
+      "entities": [
+        "jillclimb"
+      ],
+      "source_name": "GitHub · openai",
+      "source_type": "github_repo",
+      "title": "新公开仓库：openai/jillclimb",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "gh:repo:openai/mcpfs": {
       "entities": [
@@ -2686,6 +2723,42 @@
       "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "hn:50991352": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "hn:50994725": {
+      "entities": [
+        "claude-sabotaged"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude sabotaged latest Strata release?",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "hn:50995436": {
+      "entities": [
+        "claude-opus",
+        "claude-sonnet",
+        "claude.com"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "hn:50995718": {
+      "entities": [
+        "claude-opus"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -3413,6 +3486,17 @@
       "title": "Safeguards",
       "ts": "2026-12-19T04:04:12.831002+00:00"
     },
+    "page:https://www.anthropic.com/news/updating-claudes-constitution": {
+      "entities": [
+        "anthropic news",
+        "claude",
+        "claudes"
+      ],
+      "source_name": "Anthropic News",
+      "source_type": "official_page",
+      "title": "Updating Claude’s constitution",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "page:https://www.minimaxi.com/news/minimax-speech-28": {
       "entities": [
         "minimax 官方新闻",
@@ -3507,6 +3591,15 @@
       "source_type": "official_rss",
       "title": "How scientists really use AI, according to new data",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "rss:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
       "entities": [
@@ -3850,6 +3943,24 @@
       "title": "Tuning evaluation metrics to your agent's domain",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://developers.googleblog.com/using-decision-models-with-a2ui": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "Using decision models with A2UI",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "rss:https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "rss:https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
       "entities": [
         "hugging face blog"
@@ -3950,6 +4061,15 @@
       "source_type": "official_rss",
       "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
       "ts": "2026-12-17T20:33:24.806788+00:00"
+    },
+    "rss:https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+      "entities": [
+        "hugging face blog"
+      ],
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "rss:https://huggingface.co/blog/nvidia/nemotron-decide-handoff": {
       "entities": [
@@ -4175,6 +4295,16 @@
       "title": "Global post-election report",
       "ts": "2026-12-17T20:33:24.806788+00:00"
     },
+    "rss:https://openai.com/index/gpt-ada-physics": {
+      "entities": [
+        "gpt-ada",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "rss:https://openai.com/index/how-we-built-intelligent-ui": {
       "entities": [
         "openai news"
@@ -4192,6 +4322,16 @@
       "source_type": "official_rss",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "ts": "2026-12-18T20:36:22.748184+00:00"
+    },
+    "rss:https://openai.com/index/introducing-gpt-6-2-cyber": {
+      "entities": [
+        "gpt-6",
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "rss:https://openai.com/index/introducing-gpt-live-1-2": {
       "entities": [
@@ -4230,6 +4370,15 @@
       "title": "Meet Skydive",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/index/next-generation-game-development": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "The next generation of game development",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
     "rss:https://openai.com/index/norad-tracks-santa-2026": {
       "entities": [
         "openai news"
@@ -4256,6 +4405,15 @@
       "source_type": "official_rss",
       "title": "The judgement bubble",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "rss:https://openai.com/index/voyager": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Introducing OpenAI Voyager",
+      "ts": "2026-12-21T21:39:06.183111+00:00"
     },
     "rss:https://qwenlm.github.io/blog/gspo": {
       "entities": [
@@ -4365,6 +4523,7 @@
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-发布": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#开放自研搜索-api": "2026-12-15T14:40:42.365566+00:00",
+    "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf": "2026-12-21T21:39:06.183111+00:00",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1": "2026-12-16T22:48:11.467213+00:00",
@@ -4377,6 +4536,7 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026": "2026-12-17T16:06:47.315068+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": "2026-12-16T04:45:26.772473+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2026-12-21T21:39:06.183111+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-15T14:40:42.365566+00:00",
@@ -4422,6 +4582,7 @@
     "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns": "2026-12-18T16:13:31.833821+00:00",
     "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus": "2026-12-18T20:36:22.748184+00:00",
     "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain": "2026-12-15T14:40:42.365566+00:00",
+    "https://developers.googleblog.com/using-decision-models-with-a2ui": "2026-12-21T21:39:06.183111+00:00",
     "https://dumpclaude.com": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
@@ -4440,6 +4601,7 @@
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
+    "https://github.com/Hajimi0721owo/HachiMic": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
@@ -4451,6 +4613,7 @@
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MiniMax-AI/Chip-First-Exam": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/MiniMax-AI/Finance-Last-Exam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/MFlashKV": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/MiniMax-M4": "2026-12-15T14:40:42.365566+00:00",
@@ -4552,12 +4715,14 @@
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
+    "https://github.com/openai/jillclimb": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/shard518/find-skills-ai-video-generation-kit": "2026-12-21T13:05:41.285743+00:00",
@@ -4628,6 +4793,7 @@
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/black-forest-labs/flux-3-image-klein-pup": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": "2026-12-21T21:39:06.183111+00:00",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/allenai/google-cloud-neurips": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-17T20:33:24.806788+00:00",
@@ -4639,6 +4805,7 @@
     "https://huggingface.co/blog/ibm-research/programmatic-inference": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/blog/ibm-research/rad-tfm": "2026-12-16T04:45:26.772473+00:00",
     "https://huggingface.co/blog/mapping-evaluation-ecosystem": "2026-12-17T20:33:24.806788+00:00",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": "2026-12-21T21:39:06.183111+00:00",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff": "2026-12-17T23:51:54.526178+00:00",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T04:45:26.772473+00:00",
@@ -4747,7 +4914,8 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-21T13:05:41.285743+00:00",
+    "https://news.ycombinator.com/item": "2026-12-21T21:39:06.183111+00:00",
+    "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
@@ -4761,15 +4929,19 @@
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/faster-inference-with-etched": "2026-12-18T23:54:38.401470+00:00",
     "https://openai.com/index/global-post-election-report": "2026-12-17T20:33:24.806788+00:00",
+    "https://openai.com/index/gpt-ada-physics": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/index/how-we-built-intelligent-ui": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/index/human-oversight-of-ai-research": "2026-12-18T20:36:22.748184+00:00",
+    "https://openai.com/index/introducing-gpt-6-2-cyber": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-18T16:13:31.833821+00:00",
     "https://openai.com/index/is-insurance-the-answer": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/market-beyond-your-means": "2026-12-18T20:36:22.748184+00:00",
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/next-generation-game-development": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
+    "https://openai.com/index/voyager": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21T05:09:47.372032+00:00",
     "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-20T23:57:02.462032+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
@@ -4782,6 +4954,7 @@
     "https://qwenlm.github.io/blog/qwen-vlo": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen3-coder": "2026-12-15T14:40:42.365566+00:00",
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
+    "https://simmsreeve.com/blog/lucky": "2026-12-21T21:39:06.183111+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
     "https://twitter.com/arthurmensch/status/2134902728568774739": "2026-12-21T13:05:41.285743+00:00",
@@ -4789,6 +4962,7 @@
     "https://twitter.com/macintogdev/status/2134722652149358923": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-19T15:27:28.837340+00:00",
     "https://verne.sh/goodbye-anthropic": "2026-12-21T05:09:47.372032+00:00",
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-21T21:39:06.183111+00:00",
     "https://www.anthropic.com/conjectures": "2026-12-17T20:33:24.806788+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
@@ -4805,6 +4979,7 @@
     "https://www.anthropic.com/news/roadshow-launch": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
+    "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21T21:39:06.183111+00:00",
     "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21T05:09:47.372032+00:00",
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
