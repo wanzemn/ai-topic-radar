@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-20T23:57:02.462032+00:00",
+  "last_run_at": "2026-12-21T05:09:47.372032+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -2441,6 +2441,65 @@
       "title": "I got a live feed of everyone's Gemini chat titles",
       "ts": "2026-12-20T23:57:02.462032+00:00"
     },
+    "hn:50982847": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Unexpected goal drift during use of an internal model",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50983207": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Goodbye, Anthropic",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50983657": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50983734": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50984048": {
+      "entities": [
+        "claude-from",
+        "claude.html"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50984133": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50984235": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
+    "hn:50984921": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "ts": "2026-12-21T05:09:47.372032+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4149,6 +4208,7 @@
     "https://cursor.com/changelog/cloud-agent-canvases-and-environments": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/multiplayer-slack": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/voice-chat": "2026-12-15T14:40:42.365566+00:00",
+    "https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21T05:09:47.372032+00:00",
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-16T22:48:11.467213+00:00",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-15T14:40:42.365566+00:00",
@@ -4482,7 +4542,7 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-20T23:57:02.462032+00:00",
+    "https://news.ycombinator.com/item": "2026-12-21T05:09:47.372032+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
     "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-15T14:40:42.365566+00:00",
@@ -4505,6 +4565,7 @@
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21T05:09:47.372032+00:00",
     "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-20T23:57:02.462032+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
     "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior": "2026-12-17T09:39:09.272284+00:00",
@@ -4518,7 +4579,10 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
+    "https://twitter.com/hanoverr56/status/2134663585133412667": "2026-12-21T05:09:47.372032+00:00",
+    "https://twitter.com/macintogdev/status/2134722652149358923": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-19T15:27:28.837340+00:00",
+    "https://verne.sh/goodbye-anthropic": "2026-12-21T05:09:47.372032+00:00",
     "https://www.anthropic.com/conjectures": "2026-12-17T20:33:24.806788+00:00",
     "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering": "2026-12-15T14:40:42.365566+00:00",
@@ -4535,9 +4599,12 @@
     "https://www.anthropic.com/news/roadshow-launch": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
+    "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21T05:09:47.372032+00:00",
+    "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
-    "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00"
+    "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
+    "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00"
   },
   "version": 1
 }
