@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-22T02:53:21.221100+00:00",
+  "last_run_at": "2026-12-22T09:49:42.037608+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -438,6 +438,15 @@
       "title": "lymvista/DeskDive（72h 破 508 Star）",
       "ts": "2026-12-16T15:41:23.663705+00:00"
     },
+    "gh:breakout:motionsites-ai/walk-in-skill": {
+      "entities": [
+        "walk-in-skill"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Motionsites-AI/walk-in-skill（72h 破 136 Star）",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
     "gh:breakout:ndragun92/gamedev-craft": {
       "entities": [
         "gamedev-craft"
@@ -501,6 +510,15 @@
       "source_type": "github_breakout",
       "title": "Prithvi-Web/cinematic-city-blender（72h 破 189 Star）",
       "ts": "2026-12-17T16:06:47.315068+00:00"
+    },
+    "gh:breakout:pyckamil/skyfall": {
+      "entities": [
+        "skyfall"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "PycKamil/skyfall（72h 破 171 Star）",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
     },
     "gh:breakout:quorum99/claude-code-audio-kit": {
       "entities": [
@@ -703,6 +721,15 @@
       "source_type": "github_breakout",
       "title": "zhbozkurt/toon-boom-harmony-24-advanced（72h 破 181 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:zhu-j-faceonlive/diffusers.js": {
+      "entities": [
+        "diffusers.js"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "zhu-j-faceonlive/diffusers.js（72h 破 172 Star）",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
     },
     "gh:breakout:zseven-w/craft-flow": {
       "entities": [
@@ -2785,6 +2812,32 @@
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "ts": "2026-12-22T02:53:21.221100+00:00"
     },
+    "hn:51000839": {
+      "entities": [
+        "deepseek-is",
+        "deepseek-prices"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
+    "hn:51001448": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
+    "hn:51002442": {
+      "entities": [
+        "claude-won"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4671,8 +4724,10 @@
     "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Motionsites-AI/walk-in-skill": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/NoizAI/AuraWorld": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
+    "https://github.com/PycKamil/skyfall": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
@@ -4806,6 +4861,7 @@
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/zhu-j-faceonlive/diffusers.js": "2026-12-22T09:49:42.037608+00:00",
     "https://huggingface.co/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
@@ -4923,6 +4979,7 @@
     "https://huggingface.co/zai-org/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
+    "https://kevinnbass.github.io/anthropic-network-money-congress": "2026-12-22T09:49:42.037608+00:00",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
     "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
@@ -4963,7 +5020,8 @@
     "https://modelscope.cn/models/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
-    "https://news.ycombinator.com/item": "2026-12-22T02:53:21.221100+00:00",
+    "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
+    "https://news.ycombinator.com/item": "2026-12-22T09:49:42.037608+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5033,6 +5091,7 @@
     "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
     "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21T21:39:06.183111+00:00",
     "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21T05:09:47.372032+00:00",
+    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": "2026-12-22T09:49:42.037608+00:00",
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
