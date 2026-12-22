@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-22T09:49:42.037608+00:00",
+  "last_run_at": "2026-12-22T17:21:27.963644+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -55,6 +55,15 @@
       "source_type": "github_breakout",
       "title": "AryaBandhu/jiwa（72h 破 158 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:bizbox-asia/box-adb": {
+      "entities": [
+        "box-adb"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "bizbox-asia/box-adb（72h 破 101 Star）",
+      "ts": "2026-12-22T17:21:27.963644+00:00"
     },
     "gh:breakout:cayden970207/nb3-pixel-character-craft": {
       "entities": [
@@ -721,6 +730,15 @@
       "source_type": "github_breakout",
       "title": "zhbozkurt/toon-boom-harmony-24-advanced（72h 破 181 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:zhu-j-faceonlive/chotu-tts": {
+      "entities": [
+        "chotu-tts"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "zhu-j-faceonlive/Chotu-TTS（48h 破 272 Star）",
+      "ts": "2026-12-22T17:21:27.963644+00:00"
     },
     "gh:breakout:zhu-j-faceonlive/diffusers.js": {
       "entities": [
@@ -2838,6 +2856,16 @@
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "ts": "2026-12-22T09:49:42.037608+00:00"
     },
+    "hn:51008586": {
+      "entities": [
+        "mistral-discovery",
+        "mistral.ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "ts": "2026-12-22T17:21:27.963644+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -3808,6 +3836,15 @@
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+      "entities": [
+        "google deepmind blog"
+      ],
+      "source_name": "Google DeepMind Blog",
+      "source_type": "official_rss",
+      "title": "Bringing real-time security oversight to AI agents",
+      "ts": "2026-12-22T17:21:27.963644+00:00"
+    },
     "rss:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
       "entities": [
         "google deepmind blog"
@@ -4488,6 +4525,15 @@
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/index/opening-an-openai-office-in-canada": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Opening an OpenAI Office in Canada",
+      "ts": "2026-12-22T17:21:27.963644+00:00"
+    },
     "rss:https://openai.com/index/preserving-human-understanding": {
       "entities": [
         "openai news"
@@ -4660,6 +4706,7 @@
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-16T22:48:11.467213+00:00",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-15T14:40:42.365566+00:00",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": "2026-12-22T17:21:27.963644+00:00",
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification": "2026-12-15T14:40:42.365566+00:00",
@@ -4754,6 +4801,7 @@
     "https://github.com/anthropics/rattle": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
+    "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/cayden970207/pixel-barista": "2026-12-19T04:04:12.831002+00:00",
@@ -4861,6 +4909,7 @@
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/zhu-j-faceonlive/Chotu-TTS": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/zhu-j-faceonlive/diffusers.js": "2026-12-22T09:49:42.037608+00:00",
     "https://huggingface.co/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT": "2026-12-15T14:40:42.365566+00:00",
@@ -4983,6 +5032,7 @@
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
     "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
+    "https://mistral.ai/news/mistral-discovery": "2026-12-22T17:21:27.963644+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-M2": "2026-12-15T14:40:42.365566+00:00",
@@ -5021,7 +5071,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-22T09:49:42.037608+00:00",
+    "https://news.ycombinator.com/item": "2026-12-22T17:21:27.963644+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5047,6 +5097,7 @@
     "https://openai.com/index/meet-skydive": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/next-generation-game-development": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/index/norad-tracks-santa-2026": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/opening-an-openai-office-in-canada": "2026-12-22T17:21:27.963644+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/voyager": "2026-12-21T21:39:06.183111+00:00",
