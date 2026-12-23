@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-22T22:16:24.952632+00:00",
+  "last_run_at": "2026-12-23T02:36:28.277581+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -921,6 +921,16 @@
       "source_type": "github_release",
       "title": "openai/codex 发布 0.179.0",
       "ts": "2026-12-17T23:51:54.526178+00:00"
+    },
+    "gh:rel:openai/codex@rust-v0.180.0": {
+      "entities": [
+        "codex",
+        "codex-0.180.0"
+      ],
+      "source_name": "Release · openai/codex",
+      "source_type": "github_release",
+      "title": "openai/codex 发布 0.180.0",
+      "ts": "2026-12-23T02:36:28.277581+00:00"
     },
     "gh:rel:vllm-project/vllm@v0.32.0": {
       "entities": [
@@ -2922,6 +2932,16 @@
       "title": "Google got Gemini back to the frontier",
       "ts": "2026-12-22T22:16:24.952632+00:00"
     },
+    "hn:51014479": {
+      "entities": [
+        "mistral-launching",
+        "mistral.ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "ts": "2026-12-23T02:36:28.277581+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4060,6 +4080,15 @@
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "ts": "2026-12-18T20:36:22.748184+00:00"
     },
+    "rss:https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": {
+      "entities": [
+        "google developers blog (ai)"
+      ],
+      "source_name": "Google Developers Blog (AI)",
+      "source_type": "official_rss",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "ts": "2026-12-23T02:36:28.277581+00:00"
+    },
     "rss:https://developers.googleblog.com/publish-more-apps-google-ai-studio": {
       "entities": [
         "google developers blog (ai)"
@@ -4801,6 +4830,7 @@
     "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform": "2026-12-16T22:48:11.467213+00:00",
     "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity": "2026-12-18T20:36:22.748184+00:00",
+    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp": "2026-12-23T02:36:28.277581+00:00",
     "https://developers.googleblog.com/publish-more-apps-google-ai-studio": "2026-12-16T04:45:26.772473+00:00",
     "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax": "2026-12-15T14:40:42.365566+00:00",
     "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": "2026-12-17T20:33:24.806788+00:00",
@@ -4946,6 +4976,7 @@
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
+    "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-23T02:36:28.277581+00:00",
     "https://github.com/openai/jillclimb": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/mcpfs": "2026-12-15T14:40:42.365566+00:00",
@@ -5113,6 +5144,7 @@
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
     "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
     "https://mistral.ai/news/mistral-discovery": "2026-12-22T17:21:27.963644+00:00",
+    "https://mistral.ai/pricing": "2026-12-23T02:36:28.277581+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-H3-Image": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/MiniMax/MiniMax-M2": "2026-12-15T14:40:42.365566+00:00",
@@ -5151,7 +5183,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-22T22:16:24.952632+00:00",
+    "https://news.ycombinator.com/item": "2026-12-23T02:36:28.277581+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
