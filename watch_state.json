@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-23T02:36:28.277581+00:00",
+  "last_run_at": "2026-12-23T09:06:40.174519+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -667,6 +667,15 @@
       "source_type": "github_breakout",
       "title": "Valen-Team/open-skydive（72h 破 145 Star）",
       "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
+    "gh:breakout:valvo2999/claude-jailbreak": {
+      "entities": [
+        "claude-jailbreak"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "valvo2999/claude-jailbreak（72h 破 128 Star）",
+      "ts": "2026-12-23T09:06:40.174519+00:00"
     },
     "gh:breakout:vault8849/agents-animation-kit": {
       "entities": [
@@ -2942,6 +2951,13 @@
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "ts": "2026-12-23T02:36:28.277581+00:00"
     },
+    "hn:51019266": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "ts": "2026-12-23T09:06:40.174519+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4999,6 +5015,7 @@
     "https://github.com/the-shop/mitnc": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/tt-a1i/html-canvas": "2026-12-20T06:37:04.499404+00:00",
     "https://github.com/tu95/Skypro": "2026-12-19T09:58:45.740205+00:00",
+    "https://github.com/valvo2999/claude-jailbreak": "2026-12-23T09:06:40.174519+00:00",
     "https://github.com/vault8849/agents-animation-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
@@ -5142,6 +5159,7 @@
     "https://kevinnbass.github.io/anthropic-network-money-congress": "2026-12-22T09:49:42.037608+00:00",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
+    "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "2026-12-23T09:06:40.174519+00:00",
     "https://mistral.ai/news/mistral-5": "2026-12-17T20:33:24.806788+00:00",
     "https://mistral.ai/news/mistral-discovery": "2026-12-22T17:21:27.963644+00:00",
     "https://mistral.ai/pricing": "2026-12-23T02:36:28.277581+00:00",
@@ -5183,7 +5201,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-23T02:36:28.277581+00:00",
+    "https://news.ycombinator.com/item": "2026-12-23T09:06:40.174519+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
