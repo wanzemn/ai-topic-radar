@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-23T16:33:29.456611+00:00",
+  "last_run_at": "2026-12-23T21:32:26.166597+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -210,6 +210,15 @@
       "source_type": "github_breakout",
       "title": "dockerfileworker484/agent-browser-skills-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:erfanzar/inferrax": {
+      "entities": [
+        "inferrax"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "erfanzar/inferrax（48h 破 290 Star）",
+      "ts": "2026-12-23T21:32:26.166597+00:00"
     },
     "gh:breakout:erkamyaman/rustify": {
       "entities": [
@@ -465,6 +474,15 @@
       "source_type": "github_breakout",
       "title": "Motionsites-AI/walk-in-skill（72h 破 136 Star）",
       "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
+    "gh:breakout:myzhao0114-del/automatic-word": {
+      "entities": [
+        "automatic-word"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "myzhao0114-del/automatic-word（72h 破 102 Star）",
+      "ts": "2026-12-23T21:32:26.166597+00:00"
     },
     "gh:breakout:ndragun92/gamedev-craft": {
       "entities": [
@@ -2996,6 +3014,13 @@
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "ts": "2026-12-23T16:33:29.456611+00:00"
     },
+    "hn:51027369": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "ts": "2026-12-23T21:32:26.166597+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4554,6 +4579,15 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "ts": "2026-12-18T23:54:38.401470+00:00"
     },
+    "rss:https://openai.com/index/animating-worlds": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "Animating worlds",
+      "ts": "2026-12-23T21:32:26.166597+00:00"
+    },
     "rss:https://openai.com/index/chatgpt-financial-services-updates": {
       "entities": [
         "gpt-6.3",
@@ -5003,6 +5037,7 @@
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/dockerfileworker484/agent-browser-skills-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/erfanzar/inferrax": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/erfanzar/inferrex": "2026-12-23T16:33:29.456611+00:00",
     "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
@@ -5041,6 +5076,7 @@
     "https://github.com/modelcontextprotocol/php-sdk-client": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-schema": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-server": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/myzhao0114-del/automatic-word": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/v2": "2026-12-15T14:49:48.938824+00:00",
@@ -5265,7 +5301,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-23T16:33:29.456611+00:00",
+    "https://news.ycombinator.com/item": "2026-12-23T21:32:26.166597+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5277,6 +5313,7 @@
     "https://openai.com/business/customer-stories/ollive-ai-decisions-api": "2026-12-15T14:40:42.365566+00:00",
     "https://openai.com/business/customer-stories/perfectted": "2026-12-17T09:39:09.272284+00:00",
     "https://openai.com/business/customer-stories/qodo": "2026-12-18T23:54:38.401470+00:00",
+    "https://openai.com/index/animating-worlds": "2026-12-23T21:32:26.166597+00:00",
     "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-22T22:16:24.952632+00:00",
     "https://openai.com/index/dynamic-weird-machine-programming": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/enterprise-ai-in-2027": "2026-12-15T14:40:42.365566+00:00",
@@ -5345,7 +5382,8 @@
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
-    "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00"
+    "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00",
+    "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T21:32:26.166597+00:00"
   },
   "version": 1
 }
