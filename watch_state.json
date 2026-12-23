@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-23T09:06:40.174519+00:00",
+  "last_run_at": "2026-12-23T16:33:29.456611+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -510,6 +510,15 @@
       "source_type": "github_breakout",
       "title": "oil-oil/xhs-check（72h 破 113 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:onlyterp/terppilot": {
+      "entities": [
+        "terppilot"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "OnlyTerp/TerpPilot（72h 破 151 Star）",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
     },
     "gh:breakout:orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": {
       "entities": [
@@ -2523,6 +2532,16 @@
       "title": "官模首发：zai-org/GLM-5.3-Flash",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "hf:orgmodel:zai-org/glm-5.4": {
+      "entities": [
+        "glm-5.4",
+        "zai-org"
+      ],
+      "source_name": "HuggingFace · zai-org",
+      "source_type": "hf_model",
+      "title": "官模首发：zai-org/GLM-5.4",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
+    },
     "hn:50902382": {
       "entities": [
         "math"
@@ -2958,6 +2977,25 @@
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
       "ts": "2026-12-23T09:06:40.174519+00:00"
     },
+    "hn:51022703": {
+      "entities": [
+        "claude-5",
+        "claude-5.6"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
+    },
+    "hn:51022963": {
+      "entities": [
+        "inferrex"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -3262,6 +3300,16 @@
       "title": "国内官模上线：ZhipuAI/GLM-5.3-Flash",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "ms:orgmodel:zhipuai/glm-5.4": {
+      "entities": [
+        "glm-5.4",
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/GLM-5.4",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
+    },
     "ms:orgmodel:zhipuai/glm-ocr": {
       "entities": [
         "glm-ocr",
@@ -3271,6 +3319,15 @@
       "source_type": "modelscope_model",
       "title": "国内官模上线：ZhipuAI/GLM-OCR",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "ms:orgmodel:zhipuai/scail-2": {
+      "entities": [
+        "zhipuai"
+      ],
+      "source_name": "魔搭 · ZhipuAI",
+      "source_type": "modelscope_model",
+      "title": "国内官模上线：ZhipuAI/SCAIL-2",
+      "ts": "2026-12-23T16:33:29.456611+00:00"
     },
     "page:https://ai.google.dev/gemini-api/docs/changelog#11-19-2026": {
       "entities": [
@@ -4896,6 +4953,7 @@
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Motionsites-AI/walk-in-skill": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/NoizAI/AuraWorld": "2026-12-19T19:14:58.702774+00:00",
+    "https://github.com/OnlyTerp/TerpPilot": "2026-12-23T16:33:29.456611+00:00",
     "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/PycKamil/skyfall": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
@@ -4945,6 +5003,7 @@
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/dockerfileworker484/agent-browser-skills-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/erfanzar/inferrex": "2026-12-23T16:33:29.456611+00:00",
     "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
@@ -5155,6 +5214,8 @@
     "https://huggingface.co/zai-org/GLM-5.3-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/zai-org/GLM-5.4": "2026-12-23T16:33:29.456611+00:00",
+    "https://huggingface.co/zai-org/GLM-5.4-BF16": "2026-12-23T16:33:29.456611+00:00",
     "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
     "https://kevinnbass.github.io/anthropic-network-money-congress": "2026-12-22T09:49:42.037608+00:00",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
@@ -5186,7 +5247,10 @@
     "https://modelscope.cn/models/ZhipuAI/GLM-5.3-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/ZhipuAI/GLM-5.3-Flash-BF16": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.4": "2026-12-23T16:33:29.456611+00:00",
+    "https://modelscope.cn/models/ZhipuAI/GLM-5.4-BF16": "2026-12-23T16:33:29.456611+00:00",
     "https://modelscope.cn/models/ZhipuAI/GLM-OCR": "2026-12-15T14:40:42.365566+00:00",
+    "https://modelscope.cn/models/ZhipuAI/SCAIL-2": "2026-12-23T16:33:29.456611+00:00",
     "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-0731": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp": "2026-12-15T14:40:42.365566+00:00",
     "https://modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813": "2026-12-15T14:40:42.365566+00:00",
@@ -5201,7 +5265,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-23T09:06:40.174519+00:00",
+    "https://news.ycombinator.com/item": "2026-12-23T16:33:29.456611+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5278,6 +5342,7 @@
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.garygitton.com/notes/rattle-lineage-audit": "2026-12-22T22:16:24.952632+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
+    "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
     "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00"
