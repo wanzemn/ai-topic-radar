@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-24T01:50:26.121026+00:00",
+  "last_run_at": "2026-12-24T08:10:32.779477+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -55,6 +55,15 @@
       "source_type": "github_breakout",
       "title": "AryaBandhu/jiwa（72h 破 158 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:atharvamhaske/viral-hook-launch": {
+      "entities": [
+        "viral-hook-launch"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "atharvamhaske/viral-hook-launch（72h 破 119 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:breakout:bizbox-asia/box-adb": {
       "entities": [
@@ -166,6 +175,15 @@
       "title": "crispens/fanqiecli（72h 破 271 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:crngo/mcp-cli": {
+      "entities": [
+        "mcp-cli"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "crngo/mcp-cli（72h 破 118 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
     "gh:breakout:current/matter": {
       "entities": [
         "matter"
@@ -257,6 +275,16 @@
       "title": "flowith-ai/awesome-gpt-6.3-astra（72h 破 346 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:forgwe958/claude-code-cli": {
+      "entities": [
+        "claude-code",
+        "claude-code-cli"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "forgwe958/claude-code-cli（72h 破 120 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
     "gh:breakout:ftooling/fcode": {
       "entities": [
         "fcode"
@@ -274,6 +302,15 @@
       "source_type": "github_breakout",
       "title": "gasket4305/remotion-media-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:gloriagroup/prometheus-prompts": {
+      "entities": [
+        "prometheus-prompts"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Gloriagroup/prometheus-prompts（72h 破 126 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:breakout:gmidave/ai-motion-studio": {
       "entities": [
@@ -383,6 +420,15 @@
       "title": "icodehq/opensky（72h 破 192 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:ilhamyildiz62/make-mcp": {
+      "entities": [
+        "make-mcp"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Ilhamyildiz62/make-mcp（72h 破 118 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
     "gh:breakout:jarvis2142/ai-image-generation-ai-avatar-video-kit": {
       "entities": [
         "ai-image-generation-ai-avatar-video-kit"
@@ -437,6 +483,16 @@
       "title": "kenveroworks/benson（72h 破 138 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
     },
+    "gh:breakout:kevincarter5229/claude-code-hooks": {
+      "entities": [
+        "claude-code",
+        "claude-code-hooks"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "kevincarter5229/claude-code-hooks（72h 破 120 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
     "gh:breakout:kevintngo/handcraft": {
       "entities": [
         "handcraft"
@@ -445,6 +501,15 @@
       "source_type": "github_breakout",
       "title": "kevintngo/handcraft（72h 破 160 Star）",
       "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
+    "gh:breakout:labsdigital95/cherry-audio-voltage-modular-ignite": {
+      "entities": [
+        "cherry-audio-voltage-modular-ignite"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "labsdigital95/cherry-audio-voltage-modular-ignite（72h 破 124 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:breakout:lestercarter59/deepseek-docker-compose-kit": {
       "entities": [
@@ -474,6 +539,15 @@
       "source_type": "github_breakout",
       "title": "lymvista/DeskDive（72h 破 508 Star）",
       "ts": "2026-12-16T15:41:23.663705+00:00"
+    },
+    "gh:breakout:manurueda/dardo": {
+      "entities": [
+        "dardo"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "manurueda/dardo（72h 破 133 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:breakout:motionsites-ai/walk-in-skill": {
       "entities": [
@@ -776,6 +850,15 @@
       "source_type": "github_breakout",
       "title": "xzx34/PaperDraw（72h 破 328 Star）",
       "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "gh:breakout:zeeekh35k/deepseek-pojia": {
+      "entities": [
+        "deepseek-pojia"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "zeeekh35k/deepseek-pojia（48h 破 549 Star）",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:breakout:zhbozkurt/toon-boom-harmony-24-advanced": {
       "entities": [
@@ -1605,6 +1688,17 @@
       "source_type": "github_repo",
       "title": "新公开仓库：Tencent-Hunyuan/Hy-Embodied-Apexio-1.0",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:tencent-hunyuan/hy4.1-flash": {
+      "entities": [
+        "hunyuan",
+        "hy4.1-flash",
+        "tencent-hunyuan"
+      ],
+      "source_name": "GitHub · Tencent-Hunyuan",
+      "source_type": "github_repo",
+      "title": "新公开仓库：Tencent-Hunyuan/Hy4.1-flash",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "gh:repo:tencent-hunyuan/hybiobench": {
       "entities": [
@@ -2450,6 +2544,15 @@
       "source_type": "hf_model",
       "title": "官模首发：stepfun-ai/Step-5-Preview-NVFP4",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "hf:orgmodel:tencent/hy4.1-flash": {
+      "entities": [
+        "tencent"
+      ],
+      "source_name": "HuggingFace · tencent",
+      "source_type": "hf_model",
+      "title": "官模首发：tencent/Hy4.1-flash",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
     },
     "hf:orgmodel:tencent/livoice-simul-4b": {
       "entities": [
@@ -4780,6 +4883,15 @@
       "title": "Preserving human understanding in the age of superintelligence",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "rss:https://openai.com/index/surprising-agent-behavior-in-eim1": {
+      "entities": [
+        "openai news"
+      ],
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "title": "A Sonnet for Another Machine",
+      "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
     "rss:https://openai.com/index/the-judgement-bubble": {
       "entities": [
         "openai news"
@@ -4991,11 +5103,13 @@
     "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/Gloriagroup/prometheus-prompts": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/Hajimi0721owo/HachiMic": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
+    "https://github.com/Ilhamyildiz62/make-mcp": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/JLSteenwyk/iris": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/LEXUGE/robotic": "2026-12-20T17:35:35.916315+00:00",
@@ -5023,6 +5137,7 @@
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/InfraDev": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/RiRoPE": "2026-12-15T14:40:42.365566+00:00",
@@ -5045,6 +5160,7 @@
     "https://github.com/anthropics/rattle": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
+    "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/casoukmilert/claude-code-jailbreak": "2026-12-22T22:16:24.952632+00:00",
@@ -5057,6 +5173,7 @@
     "https://github.com/coverageruntime9286/video-generation-figma-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/crane921/skill-creator-remotion-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/crngo/mcp-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/deepseek-ai/3fs": "2026-12-20T20:43:59.045837+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
@@ -5070,6 +5187,7 @@
     "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/gasket4305/remotion-media-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/gmidave/ai-motion-studio": "2026-12-19T22:18:42.844522+00:00",
@@ -5088,7 +5206,9 @@
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/journald85/agent-browser-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/kevincarter5229/claude-code-hooks": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/kevintngo/handcraft": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.18.0": "2026-12-15T14:49:48.938824+00:00",
@@ -5098,6 +5218,7 @@
     "https://github.com/lestercarter59/deepseek-docker-compose-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
+    "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
@@ -5159,6 +5280,7 @@
     "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/zeeekh35k/deepseek-pojia": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/zhu-j-faceonlive/Chotu-TTS": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/zhu-j-faceonlive/Vidu-S3": "2026-12-22T22:16:24.952632+00:00",
@@ -5270,6 +5392,7 @@
     "https://huggingface.co/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/stepfun-ai/Step-5-Preview-BF16": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
+    "https://huggingface.co/tencent/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
     "https://huggingface.co/tencent/LIVoice-Simul-4B": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit": "2026-12-15T14:40:42.365566+00:00",
@@ -5361,6 +5484,7 @@
     "https://openai.com/index/openai-safety-cases-update": "2026-12-22T22:16:24.952632+00:00",
     "https://openai.com/index/opening-an-openai-office-in-canada": "2026-12-22T17:21:27.963644+00:00",
     "https://openai.com/index/preserving-human-understanding": "2026-12-15T14:40:42.365566+00:00",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24T08:10:32.779477+00:00",
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/voyager": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21T05:09:47.372032+00:00",
