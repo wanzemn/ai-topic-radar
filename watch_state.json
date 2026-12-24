@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-24T15:44:27.491458+00:00",
+  "last_run_at": "2026-12-24T20:54:25.458564+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -46,6 +46,15 @@
       "source_type": "github_breakout",
       "title": "ABurakk/paywall-expert（72h 破 634 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:adaptyteam/paywall-expert": {
+      "entities": [
+        "paywall-expert"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "adaptyteam/paywall-expert（72h 破 1042 Star）",
+      "ts": "2026-12-24T20:54:25.458564+00:00"
     },
     "gh:breakout:alekseevgrigory/mcp-inspector": {
       "entities": [
@@ -100,6 +109,16 @@
       "source_type": "github_breakout",
       "title": "atharvamhaske/viral-hook-launch（72h 破 119 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
+    "gh:breakout:barbar4-wang1992/swe-agent": {
+      "entities": [
+        "swe-agent",
+        "wang1992"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "barbar4-wang1992/swe-agent（72h 破 191 Star）",
+      "ts": "2026-12-24T20:54:25.458564+00:00"
     },
     "gh:breakout:bizbox-asia/box-adb": {
       "entities": [
@@ -237,6 +256,15 @@
       "source_type": "github_breakout",
       "title": "current/matter（72h 破 214 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:danielwh2/native-kit": {
+      "entities": [
+        "native-kit"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "danielwh2/native-kit（72h 破 201 Star）",
+      "ts": "2026-12-24T20:54:25.458564+00:00"
     },
     "gh:breakout:danteboiz420/immersive-section-skill": {
       "entities": [
@@ -666,6 +694,15 @@
       "title": "nowakandres/pieces-for-developers（72h 破 163 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
     },
+    "gh:breakout:nugroho-jose/mcp-hub": {
+      "entities": [
+        "mcp-hub"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "nugroho-jose/mcp-hub（72h 破 192 Star）",
+      "ts": "2026-12-24T20:54:25.458564+00:00"
+    },
     "gh:breakout:oil-oil/xhs-check": {
       "entities": [
         "xhs-check"
@@ -720,6 +757,15 @@
       "source_type": "github_breakout",
       "title": "Prithvi-Web/cinematic-city-blender（72h 破 189 Star）",
       "ts": "2026-12-17T16:06:47.315068+00:00"
+    },
+    "gh:breakout:putramartins6/opencode-ai": {
+      "entities": [
+        "opencode-ai"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "putramartins6/opencode-ai（72h 破 191 Star）",
+      "ts": "2026-12-24T20:54:25.458564+00:00"
     },
     "gh:breakout:pyckamil/skyfall": {
       "entities": [
@@ -5252,6 +5298,7 @@
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/abdelrahmanwesamgad/agentaudit": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/adaptyteam/paywall-expert": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/alekseevgrigory/mcp-inspector": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
@@ -5265,6 +5312,7 @@
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
     "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
+    "https://github.com/barbar4-wang1992/swe-agent": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/bumorales/text-generation-webui": "2026-12-24T15:44:27.491458+00:00",
@@ -5280,6 +5328,7 @@
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/crngo/mcp-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/danielwh2/native-kit": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/deepseek-ai/3fs": "2026-12-20T20:43:59.045837+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/chat-demo": "2026-12-15T14:40:42.365566+00:00",
@@ -5340,6 +5389,7 @@
     "https://github.com/nexu-io/opendesign-tv": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/nexu-io/opentv": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/nowakandres/pieces-for-developers": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/nugroho-jose/mcp-hub": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/oldfast1998/superagi": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
@@ -5353,6 +5403,7 @@
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/pillai35/valhalla-space-modulator": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/putramartins6/opencode-ai": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
