@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-24T08:10:32.779477+00:00",
+  "last_run_at": "2026-12-24T15:44:27.491458+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -29,6 +29,33 @@
       "title": "A7s-AI/a7s-builder（72h 破 128 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:abdelrahmanwesamgad/agentaudit": {
+      "entities": [
+        "agentaudit"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "abdelrahmanwesamgad/agentaudit（72h 破 244 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:aburakk/paywall-expert": {
+      "entities": [
+        "paywall-expert"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "ABurakk/paywall-expert（72h 破 634 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:alekseevgrigory/mcp-inspector": {
+      "entities": [
+        "mcp-inspector"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "alekseevgrigory/mcp-inspector（72h 破 164 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
     "gh:breakout:alesha-pro/weird-silicon": {
       "entities": [
         "weird-silicon"
@@ -37,6 +64,15 @@
       "source_type": "github_breakout",
       "title": "alesha-pro/weird-silicon（72h 破 158 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:alexeyjenkins/crewai": {
+      "entities": [
+        "crewai"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "alexeyjenkins/crewai（72h 破 165 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:andyhuo520/ink-in-motion": {
       "entities": [
@@ -73,6 +109,15 @@
       "source_type": "github_breakout",
       "title": "bizbox-asia/box-adb（72h 破 101 Star）",
       "ts": "2026-12-22T17:21:27.963644+00:00"
+    },
+    "gh:breakout:bumorales/text-generation-webui": {
+      "entities": [
+        "text-generation-webui"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "bumorales/text-generation-webui（72h 破 154 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:casoukmilert/claude-code-jailbreak": {
       "entities": [
@@ -219,6 +264,15 @@
       "source_type": "github_breakout",
       "title": "deonmenezes/hinge-skillAll（72h 破 166 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:diasartem381/pipedream-mcp": {
+      "entities": [
+        "pipedream-mcp"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "diasartem381/pipedream-mcp（72h 破 162 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:dockerfileworker484/agent-browser-skills-kit": {
       "entities": [
@@ -603,6 +657,15 @@
       "title": "NoizAI/AuraWorld（72h 破 178 Star）",
       "ts": "2026-12-19T19:14:58.702774+00:00"
     },
+    "gh:breakout:nowakandres/pieces-for-developers": {
+      "entities": [
+        "pieces-for-developers"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "nowakandres/pieces-for-developers（72h 破 163 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
     "gh:breakout:oil-oil/xhs-check": {
       "entities": [
         "xhs-check"
@@ -611,6 +674,15 @@
       "source_type": "github_breakout",
       "title": "oil-oil/xhs-check（72h 破 113 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:oldfast1998/superagi": {
+      "entities": [
+        "superagi"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "oldfast1998/superagi（72h 破 164 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:onlyterp/terppilot": {
       "entities": [
@@ -630,6 +702,15 @@
       "source_type": "github_breakout",
       "title": "orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:pillai35/valhalla-space-modulator": {
+      "entities": [
+        "valhalla-space-modulator"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "pillai35/valhalla-space-modulator（72h 破 160 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:prithvi-web/cinematic-city-blender": {
       "entities": [
@@ -832,6 +913,15 @@
       "source_type": "github_breakout",
       "title": "web-casa/divemakeup（72h 破 174 Star）",
       "ts": "2026-12-18T03:39:32.006168+00:00"
+    },
+    "gh:breakout:xingrui7878-crypto/lokospace-ai-desktop": {
+      "entities": [
+        "lokospace-ai-desktop"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop（72h 破 259 Star）",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
     },
     "gh:breakout:xuliang2024/lowb": {
       "entities": [
@@ -3150,6 +3240,16 @@
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "ts": "2026-12-24T01:50:26.121026+00:00"
     },
+    "hn:51036911": {
+      "entities": [
+        "codex",
+        "codex-https"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "OpenAI has banned composing music in Codex",
+      "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5089,6 +5189,7 @@
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/ABurakk/paywall-expert": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
@@ -5150,7 +5251,10 @@
     "https://github.com/Wan-Video/Wan-skills": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
+    "https://github.com/abdelrahmanwesamgad/agentaudit": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/alekseevgrigory/mcp-inspector": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/andyhuo520/ink-in-motion": "2026-12-20T12:52:39.064258+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
@@ -5163,6 +5267,7 @@
     "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/bumorales/text-generation-webui": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/casoukmilert/claude-code-jailbreak": "2026-12-22T22:16:24.952632+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/cayden970207/pixel-barista": "2026-12-19T04:04:12.831002+00:00",
@@ -5181,6 +5286,7 @@
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/diasartem381/pipedream-mcp": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/dockerfileworker484/agent-browser-skills-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/erfanzar/inferrax": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/erfanzar/inferrex": "2026-12-23T16:33:29.456611+00:00",
@@ -5233,7 +5339,9 @@
     "https://github.com/ndragun92/gamedev-craft": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/nexu-io/opendesign-tv": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/nexu-io/opentv": "2026-12-17T09:39:09.272284+00:00",
+    "https://github.com/nowakandres/pieces-for-developers": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/oldfast1998/superagi": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
@@ -5244,6 +5352,7 @@
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/pillai35/valhalla-space-modulator": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
@@ -5274,6 +5383,7 @@
     "https://github.com/xai-org/customer-education-workshops": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/xai-sdk-ts": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/xuliang2024/lowb": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/xzx34/PaperDraw": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
@@ -5453,7 +5563,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-24T01:50:26.121026+00:00",
+    "https://news.ycombinator.com/item": "2026-12-24T15:44:27.491458+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5534,6 +5644,7 @@
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
+    "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:44:27.491458+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
     "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00",
     "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T21:32:26.166597+00:00"
