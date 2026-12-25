@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-25T01:06:40.712942+00:00",
+  "last_run_at": "2026-12-25T07:39:14.047256+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -403,6 +403,15 @@
       "title": "gasket4305/remotion-media-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:gilangpereira07/cherry-audio-mg-1-plus": {
+      "entities": [
+        "cherry-audio-mg-1-plus"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "gilangpereira07/cherry-audio-mg-1-plus（72h 破 256 Star）",
+      "ts": "2026-12-25T07:39:14.047256+00:00"
+    },
     "gh:breakout:gloriagroup/prometheus-prompts": {
       "entities": [
         "prometheus-prompts"
@@ -658,6 +667,15 @@
       "title": "lymvista/DeskDive（72h 破 508 Star）",
       "ts": "2026-12-16T15:41:23.663705+00:00"
     },
+    "gh:breakout:malhotradarya/chatdev": {
+      "entities": [
+        "chatdev"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "malhotradarya/chatdev（72h 破 262 Star）",
+      "ts": "2026-12-25T07:39:14.047256+00:00"
+    },
     "gh:breakout:manurueda/dardo": {
       "entities": [
         "dardo"
@@ -803,6 +821,15 @@
       "source_type": "github_breakout",
       "title": "polat-yasir/vercel-ai-sdk（72h 破 220 Star）",
       "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
+    "gh:breakout:prasetyomedia/cherry-audio-voltage-modular-studio": {
+      "entities": [
+        "cherry-audio-voltage-modular-studio"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Prasetyomedia/cherry-audio-voltage-modular-studio（72h 破 256 Star）",
+      "ts": "2026-12-25T07:39:14.047256+00:00"
     },
     "gh:breakout:prithvi-web/cinematic-city-blender": {
       "entities": [
@@ -5345,6 +5372,7 @@
     "https://github.com/Motionsites-AI/walk-in-skill": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/NoizAI/AuraWorld": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/OnlyTerp/TerpPilot": "2026-12-23T16:33:29.456611+00:00",
+    "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/PycKamil/skyfall": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
@@ -5414,6 +5442,7 @@
     "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/gasket4305/remotion-media-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/gilangpereira07/cherry-audio-mg-1-plus": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/gmidave/ai-motion-studio": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/google-gemini/gemini-4-demo-vanilla-3D": "2026-12-15T14:40:42.365566+00:00",
@@ -5442,6 +5471,7 @@
     "https://github.com/lestercarter59/deepseek-docker-compose-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
+    "https://github.com/malhotradarya/chatdev": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/margaretthompson1990/claude-code-skills": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
