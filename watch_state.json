@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-25T07:39:14.047256+00:00",
+  "last_run_at": "2026-12-25T15:15:03.465354+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -55,6 +55,15 @@
       "source_type": "github_breakout",
       "title": "adaptyteam/paywall-expert（72h 破 1042 Star）",
       "ts": "2026-12-24T20:54:25.458564+00:00"
+    },
+    "gh:breakout:aimrdy/dotta-experiments": {
+      "entities": [
+        "dotta-experiments"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "aimrdy/dotta-experiments（72h 破 279 Star）",
+      "ts": "2026-12-25T15:15:03.465354+00:00"
     },
     "gh:breakout:alekseevgrigory/mcp-inspector": {
       "entities": [
@@ -1331,6 +1340,17 @@
       "source_type": "github_release",
       "title": "vllm-project/vllm 发布 v0.35.0",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:rel:vllm-project/vllm@v0.36.0": {
+      "entities": [
+        "vllm",
+        "vllm-project",
+        "vllm-v0.36.0"
+      ],
+      "source_name": "Release · vllm-project/vllm",
+      "source_type": "github_release",
+      "title": "vllm-project/vllm 发布 v0.36.0",
+      "ts": "2026-12-25T15:15:03.465354+00:00"
     },
     "gh:repo:anthropics/anthropic-sdk-rust": {
       "entities": [
@@ -3917,6 +3937,16 @@
       "title": "DeepSeek-V4.1-Flash 发布",
       "ts": "2026-12-15T14:40:42.365566+00:00"
     },
+    "page:https://api-docs.deepseek.com/zh-cn/updates#search-api-支持图片搜索": {
+      "entities": [
+        "deepseek 官方更新日志",
+        "deepseek.com"
+      ],
+      "source_name": "DeepSeek 官方更新日志",
+      "source_type": "official_page",
+      "title": "Search API 支持图片搜索",
+      "ts": "2026-12-25T15:15:03.465354+00:00"
+    },
     "page:https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": {
       "entities": [
         "deepseek 官方更新日志",
@@ -5254,6 +5284,7 @@
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1017-更新": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-1214-更新": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v41-flash-发布": "2026-12-15T14:40:42.365566+00:00",
+    "https://api-docs.deepseek.com/zh-cn/updates#search-api-支持图片搜索": "2026-12-25T15:15:03.465354+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#发布全家桶应用-api": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#开放自研搜索-api": "2026-12-15T14:40:42.365566+00:00",
     "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf": "2026-12-21T21:39:06.183111+00:00",
@@ -5395,6 +5426,7 @@
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/abdelrahmanwesamgad/agentaudit": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/adaptyteam/paywall-expert": "2026-12-24T20:54:25.458564+00:00",
+    "https://github.com/aimrdy/dotta-experiments": "2026-12-25T15:15:03.465354+00:00",
     "https://github.com/alekseevgrigory/mcp-inspector": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
@@ -5528,6 +5560,7 @@
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.34.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.35.0": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/vllm-project/vllm/releases/tag/v0.36.0": "2026-12-25T15:15:03.465354+00:00",
     "https://github.com/walidboulanouar/freefall": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/wander171/video-ios-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/warblerfuse549/go-code-review-kit": "2026-12-21T13:05:41.285743+00:00",
