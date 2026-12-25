@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-24T20:54:25.458564+00:00",
+  "last_run_at": "2026-12-25T01:06:40.712942+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -138,6 +138,15 @@
       "title": "bumorales/text-generation-webui（72h 破 154 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
     },
+    "gh:breakout:cache-ide-quiet/steel-dev": {
+      "entities": [
+        "steel-dev"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "cache-ide-quiet/steel-dev（72h 破 216 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
     "gh:breakout:casoukmilert/claude-code-jailbreak": {
       "entities": [
         "claude-code",
@@ -183,6 +192,15 @@
       "source_type": "github_breakout",
       "title": "CharlieDreemur/Anyone3D（72h 破 129 Star）",
       "ts": "2026-12-16T04:45:26.772473+00:00"
+    },
+    "gh:breakout:cli-red/autogen": {
+      "entities": [
+        "autogen"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Cli-red/autogen（72h 破 215 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
     },
     "gh:breakout:cobaltendpoint/codex-openai-agents-kit": {
       "entities": [
@@ -529,6 +547,15 @@
       "title": "jd-opensource/AnyDive（72h 破 630 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
     },
+    "gh:breakout:jennifersoft1/toolhouse-ai": {
+      "entities": [
+        "toolhouse-ai"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Jennifersoft1/toolhouse-ai（72h 破 216 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
     "gh:breakout:jingran96/jr-agent": {
       "entities": [
         "jr-agent"
@@ -603,6 +630,15 @@
       "title": "lestercarter59/deepseek-docker-compose-kit（48h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:logic4ppred/smithery-ai": {
+      "entities": [
+        "smithery-ai"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Logic4ppRed/smithery-ai（72h 破 209 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
     "gh:breakout:lucene-lambda/design-system-claude-kit": {
       "entities": [
         "claude-kit",
@@ -630,6 +666,16 @@
       "source_type": "github_breakout",
       "title": "manurueda/dardo（72h 破 133 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
+    "gh:breakout:margaretthompson1990/claude-code-skills": {
+      "entities": [
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "margaretthompson1990/claude-code-skills（72h 破 210 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
     },
     "gh:breakout:motionsites-ai/walk-in-skill": {
       "entities": [
@@ -748,6 +794,15 @@
       "source_type": "github_breakout",
       "title": "pillai35/valhalla-space-modulator（72h 破 160 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:polat-yasir/vercel-ai-sdk": {
+      "entities": [
+        "vercel-ai-sdk"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "polat-yasir/vercel-ai-sdk（72h 破 220 Star）",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
     },
     "gh:breakout:prithvi-web/cinematic-city-blender": {
       "entities": [
@@ -3296,6 +3351,16 @@
       "title": "OpenAI has banned composing music in Codex",
       "ts": "2026-12-24T15:44:27.491458+00:00"
     },
+    "hn:51042083": {
+      "entities": [
+        "codex",
+        "codex-now"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5242,6 +5307,7 @@
     "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/SAE-interprets-MoE": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/CharlieDreemur/Anyone3D": "2026-12-16T04:45:26.772473+00:00",
+    "https://github.com/Cli-red/autogen": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0": "2026-12-15T14:40:42.365566+00:00",
@@ -5258,6 +5324,7 @@
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/Ilhamyildiz62/make-mcp": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/JLSteenwyk/iris": "2026-12-20T17:35:35.916315+00:00",
+    "https://github.com/Jennifersoft1/toolhouse-ai": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/LEXUGE/robotic": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
@@ -5265,6 +5332,7 @@
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Logic4ppRed/smithery-ai": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/MiniMax-AI/Chip-First-Exam": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/MiniMax-AI/Finance-Last-Exam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/MFlashKV": "2026-12-15T14:40:42.365566+00:00",
@@ -5316,6 +5384,7 @@
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/bumorales/text-generation-webui": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/cache-ide-quiet/steel-dev": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/casoukmilert/claude-code-jailbreak": "2026-12-22T22:16:24.952632+00:00",
     "https://github.com/cayden970207/nb3-pixel-character-craft": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/cayden970207/pixel-barista": "2026-12-19T04:04:12.831002+00:00",
@@ -5374,6 +5443,7 @@
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
+    "https://github.com/margaretthompson1990/claude-code-skills": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
@@ -5393,6 +5463,7 @@
     "https://github.com/oil-oil/xhs-check": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/oldfast1998/superagi": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/openai/codex/issues/70477": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-23T02:36:28.277581+00:00",
@@ -5403,6 +5474,7 @@
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/pillai35/valhalla-space-modulator": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/polat-yasir/vercel-ai-sdk": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/putramartins6/opencode-ai": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
@@ -5614,7 +5686,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-24T15:44:27.491458+00:00",
+    "https://news.ycombinator.com/item": "2026-12-25T01:06:40.712942+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
