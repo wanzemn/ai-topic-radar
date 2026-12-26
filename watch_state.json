@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-26T13:49:14.600987+00:00",
+  "last_run_at": "2026-12-26T18:36:25.180778+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -3544,6 +3544,22 @@
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "ts": "2026-12-26T00:40:04.255336+00:00"
     },
+    "hn:51062008": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "ts": "2026-12-26T18:36:25.180778+00:00"
+    },
+    "hn:51062162": {
+      "entities": [
+        "claude"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "ts": "2026-12-26T18:36:25.180778+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5491,6 +5507,7 @@
     "https://developers.googleblog.com/using-decision-models-with-a2ui": "2026-12-21T21:39:06.183111+00:00",
     "https://dumpclaude.com": "2026-12-19T22:18:42.844522+00:00",
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "2026-12-24T01:50:26.121026+00:00",
+    "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": "2026-12-26T18:36:25.180778+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
@@ -5899,7 +5916,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-26T00:40:04.255336+00:00",
+    "https://news.ycombinator.com/item": "2026-12-26T18:36:25.180778+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5981,6 +5998,7 @@
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
+    "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": "2026-12-26T18:36:25.180778+00:00",
     "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:44:27.491458+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
     "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00",
