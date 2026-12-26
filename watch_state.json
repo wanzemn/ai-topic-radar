@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-26T06:46:32.570110+00:00",
+  "last_run_at": "2026-12-26T13:49:14.600987+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -55,6 +55,15 @@
       "source_type": "github_breakout",
       "title": "adaptyteam/paywall-expert（72h 破 1042 Star）",
       "ts": "2026-12-24T20:54:25.458564+00:00"
+    },
+    "gh:breakout:afterlight-engineering/open-maker": {
+      "entities": [
+        "open-maker"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "afterlight-engineering/open-maker（72h 破 145 Star）",
+      "ts": "2026-12-26T13:49:14.600987+00:00"
     },
     "gh:breakout:agentlylabs/openfactory": {
       "entities": [
@@ -576,6 +585,15 @@
       "title": "HungEvans90/toon-boom-harmony-24-premium（72h 破 182 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
     },
+    "gh:breakout:hungphamwp/bo-anh-dien-anh-ai": {
+      "entities": [
+        "bo-anh-dien-anh-ai"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "hungphamwp/bo-anh-dien-anh-ai（72h 破 155 Star）",
+      "ts": "2026-12-26T13:49:14.600987+00:00"
+    },
     "gh:breakout:ia-pour-adultes/ai-best-video-tool": {
       "entities": [
         "ai-best-video-tool"
@@ -777,6 +795,15 @@
       "source_type": "github_breakout",
       "title": "mizunoreisuke/AI-Video-Workflow（72h 破 138 Star）",
       "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
+    "gh:breakout:motionsites-ai/cinematic-scroll": {
+      "entities": [
+        "cinematic-scroll"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Motionsites-AI/cinematic-scroll（72h 破 208 Star）",
+      "ts": "2026-12-26T13:49:14.600987+00:00"
     },
     "gh:breakout:motionsites-ai/walk-in-skill": {
       "entities": [
@@ -5513,6 +5540,7 @@
     "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/Motionsites-AI/walk-in-skill": "2026-12-22T09:49:42.037608+00:00",
     "https://github.com/NoizAI/AuraWorld": "2026-12-19T19:14:58.702774+00:00",
     "https://github.com/OnlyTerp/TerpPilot": "2026-12-23T16:33:29.456611+00:00",
@@ -5539,6 +5567,7 @@
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/abdelrahmanwesamgad/agentaudit": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/adaptyteam/paywall-expert": "2026-12-24T20:54:25.458564+00:00",
+    "https://github.com/afterlight-engineering/open-maker": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/aimrdy/dotta-experiments": "2026-12-25T15:15:03.465354+00:00",
     "https://github.com/alekseevgrigory/mcp-inspector": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
@@ -5601,6 +5630,7 @@
     "https://github.com/hejingzhouai/geminidock": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/hightech04/toon-boom-harmony-24-essentials": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/howtomakeaname/dsh-cua-turbo": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/hungphamwp/bo-anh-dien-anh-ai": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit": "2026-12-21T13:05:41.285743+00:00",
