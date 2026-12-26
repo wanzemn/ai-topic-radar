@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-25T20:39:16.693730+00:00",
+  "last_run_at": "2026-12-26T00:40:04.255336+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -55,6 +55,15 @@
       "source_type": "github_breakout",
       "title": "adaptyteam/paywall-expert（72h 破 1042 Star）",
       "ts": "2026-12-24T20:54:25.458564+00:00"
+    },
+    "gh:breakout:agentlylabs/openfactory": {
+      "entities": [
+        "openfactory"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "AgentlyLabs/OpenFactory（72h 破 165 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
     },
     "gh:breakout:aimrdy/dotta-experiments": {
       "entities": [
@@ -174,6 +183,15 @@
       "source_type": "github_breakout",
       "title": "cache-ide-quiet/steel-dev（72h 破 216 Star）",
       "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
+    "gh:breakout:caogongce02/insight-research-skills": {
+      "entities": [
+        "insight-research-skills"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "CaoGongce02/insight-research-skills（72h 破 134 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
     },
     "gh:breakout:casoukmilert/claude-code-jailbreak": {
       "entities": [
@@ -348,6 +366,15 @@
       "title": "diasartem381/pipedream-mcp（72h 破 162 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
     },
+    "gh:breakout:dilmithjone/ninjaone-mcp-katalan": {
+      "entities": [
+        "ninjaone-mcp-katalan"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "dilmithjone/ninjaone-mcp-katalan（72h 破 132 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
     "gh:breakout:dockerfileworker484/agent-browser-skills-kit": {
       "entities": [
         "agent-browser-skills-kit"
@@ -393,6 +420,15 @@
       "title": "falconer1340/vector-search-rag-kit（72h 破 261 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:fastestdevalive/qotion": {
+      "entities": [
+        "qotion"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "fastestdevalive/qotion（72h 破 146 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
     "gh:breakout:flowith-ai/awesome-gpt-6.3-astra": {
       "entities": [
         "awesome-gpt-6.3-astra",
@@ -402,6 +438,16 @@
       "source_type": "github_breakout",
       "title": "flowith-ai/awesome-gpt-6.3-astra（72h 破 346 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:fluxdeskk/fluxdesk": {
+      "entities": [
+        "fluxdesk",
+        "fluxdeskk"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Fluxdeskk/FluxDesk（72h 破 149 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
     },
     "gh:breakout:forgwe958/claude-code-cli": {
       "entities": [
@@ -723,6 +769,15 @@
       "title": "margaretthompson1990/claude-code-skills（72h 破 210 Star）",
       "ts": "2026-12-25T01:06:40.712942+00:00"
     },
+    "gh:breakout:mizunoreisuke/ai-video-workflow": {
+      "entities": [
+        "ai-video-workflow"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "mizunoreisuke/AI-Video-Workflow（72h 破 138 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
     "gh:breakout:motionsites-ai/walk-in-skill": {
       "entities": [
         "walk-in-skill"
@@ -731,6 +786,15 @@
       "source_type": "github_breakout",
       "title": "Motionsites-AI/walk-in-skill（72h 破 136 Star）",
       "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
+    "gh:breakout:moysesinsan23/clickup-full-bajaren": {
+      "entities": [
+        "clickup-full-bajaren"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "moysesinsan23/clickup-full-bajaren（72h 破 132 Star）",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
     },
     "gh:breakout:myzhao0114-del/automatic-word": {
       "entities": [
@@ -3437,6 +3501,13 @@
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "ts": "2026-12-25T01:06:40.712942+00:00"
     },
+    "hn:51053188": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5388,12 +5459,14 @@
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ABurakk/paywall-expert": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/AgentlyLabs/OpenFactory": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Ajian-Motion/ajian-motion": "2026-12-25T20:39:16.693730+00:00",
     "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/RLEC": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/SAE-interprets-MoE": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/CaoGongce02/insight-research-skills": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/CharlieDreemur/Anyone3D": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Cli-red/autogen": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0": "2026-12-15T14:40:42.365566+00:00",
@@ -5404,6 +5477,7 @@
     "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/Fluxdeskk/FluxDesk": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Gloriagroup/prometheus-prompts": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/Hajimi0721owo/HachiMic": "2026-12-21T21:39:06.183111+00:00",
@@ -5496,11 +5570,13 @@
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/diasartem381/pipedream-mcp": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/dilmithjone/ninjaone-mcp-katalan": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/dockerfileworker484/agent-browser-skills-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/erfanzar/inferrax": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/erfanzar/inferrex": "2026-12-23T16:33:29.456611+00:00",
     "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/fastestdevalive/qotion": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
@@ -5540,10 +5616,12 @@
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/synthetic-data-kit": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/mizunoreisuke/AI-Video-Workflow": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/modelcontextprotocol/core-primitives-wg": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-client": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-schema": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/modelcontextprotocol/php-sdk-server": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/moysesinsan23/clickup-full-bajaren": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/myzhao0114-del/automatic-word": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.109": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.12": "2026-12-15T14:49:48.938824+00:00",
@@ -5781,7 +5859,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-25T01:06:40.712942+00:00",
+    "https://news.ycombinator.com/item": "2026-12-26T00:40:04.255336+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -5831,6 +5909,7 @@
     "https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22T02:53:21.221100+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26T00:40:04.255336+00:00",
     "https://twitter.com/arthurmensch/status/2134902728568774739": "2026-12-21T13:05:41.285743+00:00",
     "https://twitter.com/hanoverr56/status/2134663585133412667": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/macintogdev/status/2134722652149358923": "2026-12-21T05:09:47.372032+00:00",
