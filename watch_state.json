@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-26T00:40:04.255336+00:00",
+  "last_run_at": "2026-12-26T06:46:32.570110+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -968,6 +968,15 @@
       "source_type": "github_breakout",
       "title": "qybaihe/skyphone（72h 破 343 Star）",
       "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "gh:breakout:rammcodes/rust-studio": {
+      "entities": [
+        "rust-studio"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "rammcodes/rust-studio（72h 破 171 Star）",
+      "ts": "2026-12-26T06:46:32.570110+00:00"
     },
     "gh:breakout:rolandglass79/threejs-shaders-kit": {
       "entities": [
@@ -5649,6 +5658,7 @@
     "https://github.com/putramartins6/opencode-ai": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
+    "https://github.com/rammcodes/rust-studio": "2026-12-26T06:46:32.570110+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/shard518/find-skills-ai-video-generation-kit": "2026-12-21T13:05:41.285743+00:00",
