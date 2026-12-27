@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-26T18:36:25.180778+00:00",
+  "last_run_at": "2026-12-27T01:48:26.462081+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -549,6 +549,15 @@
       "title": "hejingzhouai/geminidock（72h 破 795 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:heman10x-ngu/llama.blood": {
+      "entities": [
+        "llama.blood"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Heman10x-NGU/llama.blood（72h 破 143 Star）",
+      "ts": "2026-12-27T01:48:26.462081+00:00"
+    },
     "gh:breakout:high-old-link/clip-studio-tabmate": {
       "entities": [
         "clip-studio-tabmate"
@@ -684,6 +693,15 @@
       "title": "journald85/agent-browser-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:justianbuilds/openpersongs": {
+      "entities": [
+        "openpersongs"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "justianbuilds/OpenPersonGS（72h 破 133 Star）",
+      "ts": "2026-12-27T01:48:26.462081+00:00"
+    },
     "gh:breakout:kenveroworks/benson": {
       "entities": [
         "benson"
@@ -786,6 +804,15 @@
       "source_type": "github_breakout",
       "title": "margaretthompson1990/claude-code-skills（72h 破 210 Star）",
       "ts": "2026-12-25T01:06:40.712942+00:00"
+    },
+    "gh:breakout:matinsenpai/senpai-academy": {
+      "entities": [
+        "senpai-academy"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "MatinSenPai/senpai-academy（72h 破 172 Star）",
+      "ts": "2026-12-27T01:48:26.462081+00:00"
     },
     "gh:breakout:mizunoreisuke/ai-video-workflow": {
       "entities": [
@@ -1022,6 +1049,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：saadkamal/opensky（48h 破 468 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:serion89/gamedev": {
+      "entities": [
+        "gamedev"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "Serion89/gamedev（72h 破 145 Star）",
+      "ts": "2026-12-27T01:48:26.462081+00:00"
     },
     "gh:breakout:shard518/find-skills-ai-video-generation-kit": {
       "entities": [
@@ -5534,6 +5570,7 @@
     "https://github.com/Gloriagroup/prometheus-prompts": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/Hajimi0721owo/HachiMic": "2026-12-21T21:39:06.183111+00:00",
+    "https://github.com/Heman10x-NGU/llama.blood": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
     "https://github.com/HungEvans90/toon-boom-harmony-24-premium": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/IA-pour-adultes/ai-best-video-tool": "2026-12-16T22:48:11.467213+00:00",
@@ -5548,6 +5585,7 @@
     "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Logic4ppRed/smithery-ai": "2026-12-25T01:06:40.712942+00:00",
+    "https://github.com/MatinSenPai/senpai-academy": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/MiniMax-AI/Chip-First-Exam": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/MiniMax-AI/Finance-Last-Exam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MiniMax-AI/MFlashKV": "2026-12-15T14:40:42.365566+00:00",
@@ -5568,6 +5606,7 @@
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/Serion89/gamedev": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
@@ -5653,6 +5692,7 @@
     "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/journald85/agent-browser-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/justianbuilds/OpenPersonGS": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/kevincarter5229/claude-code-hooks": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/kevintngo/handcraft": "2026-12-20T01:15:35.127655+00:00",
