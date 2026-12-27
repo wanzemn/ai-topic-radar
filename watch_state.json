@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-27T15:16:28.636490+00:00",
+  "last_run_at": "2026-12-27T19:53:31.991662+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -118,6 +118,15 @@
       "source_type": "github_breakout",
       "title": "alexeyjenkins/crewai（72h 破 165 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:alisharjeell/buadive": {
+      "entities": [
+        "buadive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "AliSharjeell/BUADive（72h 破 263 Star）",
+      "ts": "2026-12-27T19:53:31.991662+00:00"
     },
     "gh:breakout:andyhuo520/ink-in-motion": {
       "entities": [
@@ -1077,6 +1086,15 @@
       "title": "shino369/live2d-from-image（72h 破 186 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:skydivelight/skydivelight": {
+      "entities": [
+        "skydivelight"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "skydivelight/SkydiveLight（72h 破 122 Star）",
+      "ts": "2026-12-27T19:53:31.991662+00:00"
+    },
     "gh:breakout:slate7814/codex-cloudflare-workers-kit": {
       "entities": [
         "codex-cloudflare",
@@ -1086,6 +1104,15 @@
       "source_type": "github_breakout",
       "title": "slate7814/codex-cloudflare-workers-kit（48h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:sss-sunshine/qwendive": {
+      "entities": [
+        "qwendive"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "SSS-Sunshine/QwenDive（48h 破 270 Star）",
+      "ts": "2026-12-27T19:53:31.991662+00:00"
     },
     "gh:breakout:stefaniaeth2/uncensored-ai-photo-video-generator": {
       "entities": [
@@ -5562,6 +5589,7 @@
     "https://github.com/ABurakk/paywall-expert": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/AgentlyLabs/OpenFactory": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Ajian-Motion/ajian-motion": "2026-12-25T20:39:16.693730+00:00",
+    "https://github.com/AliSharjeell/BUADive": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/AryaBandhu/jiwa": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/ByteDance-Seed/Cola2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ByteDance-Seed/GenFirst": "2026-12-15T14:40:42.365566+00:00",
@@ -5618,6 +5646,7 @@
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/SSS-Sunshine/QwenDive": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/Serion89/gamedev": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
@@ -5762,6 +5791,7 @@
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/shard518/find-skills-ai-video-generation-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/shino369/live2d-from-image": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/skydivelight/SkydiveLight": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/slate7814/codex-cloudflare-workers-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-18T20:36:22.748184+00:00",
     "https://github.com/stepfun-ai/Step-5-Preview": "2026-12-15T14:40:42.365566+00:00",
