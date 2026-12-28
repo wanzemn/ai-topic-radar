@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-28T11:52:48.563932+00:00",
+  "last_run_at": "2026-12-28T21:56:15.563391+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -28,6 +28,15 @@
       "source_type": "github_breakout",
       "title": "A7s-AI/a7s-builder（72h 破 128 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
+    },
+    "gh:breakout:aaryan6/ai-video-library": {
+      "entities": [
+        "ai-video-library"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Aaryan6/ai-video-library（72h 破 123 Star）",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "gh:breakout:abdelrahmanwesamgad/agentaudit": {
       "entities": [
@@ -100,6 +109,15 @@
       "source_type": "github_breakout",
       "title": "alekseevgrigory/mcp-inspector（72h 破 164 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:alesha-pro/tundra": {
+      "entities": [
+        "tundra"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "alesha-pro/Tundra（48h 破 297 Star）",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "gh:breakout:alesha-pro/weird-silicon": {
       "entities": [
@@ -419,6 +437,15 @@
       "source_type": "github_breakout",
       "title": "dockerfileworker484/agent-browser-skills-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:enderfga/pixrenderer": {
+      "entities": [
+        "pixrenderer"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "Enderfga/PixRenderer（72h 破 292 Star）",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "gh:breakout:erfanzar/inferrax": {
       "entities": [
@@ -1121,6 +1148,15 @@
       "source_type": "github_breakout",
       "title": "samyin999/busy-clawd（72h 破 605 Star）",
       "ts": "2026-12-28T11:52:48.563932+00:00"
+    },
+    "gh:breakout:sandai-org/magi-2": {
+      "entities": [
+        "magi-2"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "SandAI-org/MAGI-2（72h 破 156 Star）",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "gh:breakout:serion89/gamedev": {
       "entities": [
@@ -3714,6 +3750,43 @@
       "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
       "ts": "2026-12-28T03:15:11.141754+00:00"
     },
+    "hn:51090253": {
+      "entities": [
+        "wants"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Geoffrey Hinton wants open weights banned",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
+    },
+    "hn:51091536": {
+      "entities": [
+        "mistral-ai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
+    },
+    "hn:51093837": {
+      "entities": [
+        "claude.net"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Time to DeClaude",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
+    },
+    "hn:51093851": {
+      "entities": [
+        "claude",
+        "umber-finch-check"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Check if Claude's trojan ran on your device",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4173,6 +4246,16 @@
       "source_type": "official_page",
       "title": "December 18, 2026：Gemini Helium (gemini-helium) generally available (GA): Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI ",
       "ts": "2026-12-18T16:13:31.833821+00:00"
+    },
+    "page:https://ai.google.dev/gemini-api/docs/changelog#12-22-2026": {
+      "entities": [
+        "gemini api changelog",
+        "gemini-api"
+      ],
+      "source_name": "Gemini API Changelog",
+      "source_type": "official_page",
+      "title": "December 22, 2026：Agent templates, stateful managed agents, and baseenvironment deprecation (effective January 15, 2027): Released versioned Agent templates (",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "page:https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": {
       "entities": [
@@ -4647,6 +4730,15 @@
       "source_type": "official_rss",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "rss:https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "ts": "2026-12-28T21:56:15.563391+00:00"
     },
     "rss:https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": {
       "entities": [
@@ -5595,6 +5687,7 @@
     "https://ai.google.dev/gemini-api/docs/changelog#12-15-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-16-2026": "2026-12-16T22:48:11.467213+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-18-2026": "2026-12-18T16:13:31.833821+00:00",
+    "https://ai.google.dev/gemini-api/docs/changelog#12-22-2026": "2026-12-28T21:56:15.563391+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-vision-exp-发布": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-flash-更新": "2026-12-15T14:40:42.365566+00:00",
     "https://api-docs.deepseek.com/zh-cn/updates#deepseek-v4-pro-更新": "2026-12-15T14:40:42.365566+00:00",
@@ -5625,6 +5718,7 @@
     "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed": "2026-12-17T20:33:24.806788+00:00",
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": "2026-12-17T20:33:24.806788+00:00",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search": "2026-12-15T14:40:42.365566+00:00",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": "2026-12-28T21:56:15.563391+00:00",
     "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": "2026-12-15T14:40:42.365566+00:00",
     "https://blogs.nvidia.com/blog/neurips-open-models-research": "2026-12-15T14:40:42.365566+00:00",
@@ -5640,6 +5734,7 @@
     "https://cursor.com/changelog/multiplayer-slack": "2026-12-15T14:40:42.365566+00:00",
     "https://cursor.com/changelog/voice-chat": "2026-12-15T14:40:42.365566+00:00",
     "https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21T05:09:47.372032+00:00",
+    "https://de-claude.net": "2026-12-28T21:56:15.563391+00:00",
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-16T22:48:11.467213+00:00",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-15T14:40:42.365566+00:00",
@@ -5678,6 +5773,7 @@
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ABurakk/paywall-expert": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/Aaryan6/ai-video-library": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/AgentlyLabs/OpenFactory": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Ajian-Motion/ajian-motion": "2026-12-25T20:39:16.693730+00:00",
     "https://github.com/AliSharjeell/BUADive": "2026-12-27T19:53:31.991662+00:00",
@@ -5696,6 +5792,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0": "2026-12-24T01:50:26.121026+00:00",
     "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/Enderfga/PixRenderer": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/Fluxdeskk/FluxDesk": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Gloriagroup/prometheus-prompts": "2026-12-24T08:10:32.779477+00:00",
@@ -5710,6 +5807,7 @@
     "https://github.com/Jennifersoft1/toolhouse-ai": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
     "https://github.com/LEXUGE/robotic": "2026-12-20T17:35:35.916315+00:00",
+    "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/LTX-2": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
@@ -5739,6 +5837,7 @@
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/SSS-Sunshine/QwenDive": "2026-12-27T19:53:31.991662+00:00",
+    "https://github.com/SandAI-org/MAGI-2": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/Serion89/gamedev": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
@@ -5759,6 +5858,7 @@
     "https://github.com/afterlight-engineering/open-maker": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/aimrdy/dotta-experiments": "2026-12-25T15:15:03.465354+00:00",
     "https://github.com/alekseevgrigory/mcp-inspector": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/alesha-pro/Tundra": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/andyhuo520/ink-in-motion": "2026-12-20T12:52:39.064258+00:00",
@@ -6097,7 +6197,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-28T03:15:11.141754+00:00",
+    "https://news.ycombinator.com/item": "2026-12-28T21:56:15.563391+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6145,6 +6245,7 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://simmsreeve.com/blog/lucky": "2026-12-21T21:39:06.183111+00:00",
     "https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22T02:53:21.221100+00:00",
+    "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": "2026-12-28T21:56:15.563391+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26T00:40:04.255336+00:00",
@@ -6173,6 +6274,7 @@
     "https://www.anthropic.com/news/s1-sec": "2026-12-15T14:40:42.365566+00:00",
     "https://www.anthropic.com/news/safeguards": "2026-12-19T04:04:12.831002+00:00",
     "https://www.anthropic.com/news/updating-claudes-constitution": "2026-12-21T21:39:06.183111+00:00",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": "2026-12-28T21:56:15.563391+00:00",
     "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21T05:09:47.372032+00:00",
     "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": "2026-12-22T09:49:42.037608+00:00",
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
