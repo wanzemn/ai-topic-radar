@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-28T03:15:11.141754+00:00",
+  "last_run_at": "2026-12-28T11:52:48.563932+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -174,6 +174,15 @@
       "source_type": "github_breakout",
       "title": "bharinosha/deepseek-harness-pojia（48h 破 351 Star）",
       "ts": "2026-12-25T20:39:16.693730+00:00"
+    },
+    "gh:breakout:binkljinokef/anthropics-skills": {
+      "entities": [
+        "anthropics-skills"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "binkljinokef/anthropics-skills（72h 破 207 Star）",
+      "ts": "2026-12-28T11:52:48.563932+00:00"
     },
     "gh:breakout:bizbox-asia/box-adb": {
       "entities": [
@@ -1103,6 +1112,15 @@
       "source_type": "github_breakout",
       "title": "黑马飙升：saadkamal/opensky（48h 破 468 Star）",
       "ts": "2026-12-15T14:42:28.518912+00:00"
+    },
+    "gh:breakout:samyin999/busy-clawd": {
+      "entities": [
+        "busy-clawd"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "samyin999/busy-clawd（72h 破 605 Star）",
+      "ts": "2026-12-28T11:52:48.563932+00:00"
     },
     "gh:breakout:serion89/gamedev": {
       "entities": [
@@ -5755,6 +5773,7 @@
     "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/barbar4-wang1992/swe-agent": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/bharinosha/deepseek-harness-pojia": "2026-12-25T20:39:16.693730+00:00",
+    "https://github.com/binkljinokef/anthropics-skills": "2026-12-28T11:52:48.563932+00:00",
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/bumorales/text-generation-webui": "2026-12-24T15:44:27.491458+00:00",
@@ -5867,6 +5886,7 @@
     "https://github.com/rammcodes/rust-studio": "2026-12-26T06:46:32.570110+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
+    "https://github.com/samyin999/busy-clawd": "2026-12-28T11:52:48.563932+00:00",
     "https://github.com/shard518/find-skills-ai-video-generation-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/shino369/live2d-from-image": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/skydivelight/SkydiveLight": "2026-12-27T19:53:31.991662+00:00",
