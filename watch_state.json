@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-27T19:53:31.991662+00:00",
+  "last_run_at": "2026-12-28T03:15:11.141754+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -339,6 +339,15 @@
       "title": "current/matter（72h 破 214 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:danielwh2/improve": {
+      "entities": [
+        "improve"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "danielwh2/improve（72h 破 148 Star）",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
     "gh:breakout:danielwh2/native-kit": {
       "entities": [
         "native-kit"
@@ -648,6 +657,15 @@
       "title": "Ilhamyildiz62/make-mcp（72h 破 118 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
     },
+    "gh:breakout:isthisben/clot": {
+      "entities": [
+        "clot"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "isthisben/clot（72h 破 139 Star）",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
     "gh:breakout:jarvis2142/ai-image-generation-ai-avatar-video-kit": {
       "entities": [
         "ai-image-generation-ai-avatar-video-kit"
@@ -692,6 +710,15 @@
       "source_type": "github_breakout",
       "title": "JLSteenwyk/iris（72h 破 154 Star）",
       "ts": "2026-12-20T17:35:35.916315+00:00"
+    },
+    "gh:breakout:jotage0410/genealogia-brasil": {
+      "entities": [
+        "genealogia-brasil"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "jotage0410/genealogia-brasil（72h 破 153 Star）",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
     },
     "gh:breakout:journald85/agent-browser-kit": {
       "entities": [
@@ -959,6 +986,15 @@
       "title": "orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:paipiange2/ai-minigame-publisher": {
+      "entities": [
+        "ai-minigame-publisher"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "paipiange2/ai-minigame-publisher（72h 破 178 Star）",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
     "gh:breakout:pillai35/valhalla-space-modulator": {
       "entities": [
         "valhalla-space-modulator"
@@ -1012,6 +1048,15 @@
       "source_type": "github_breakout",
       "title": "PycKamil/skyfall（72h 破 171 Star）",
       "ts": "2026-12-22T09:49:42.037608+00:00"
+    },
+    "gh:breakout:qiuchenly/how-qiuchenly-works": {
+      "entities": [
+        "how-qiuchenly-works"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "QiuChenly/how-qiuchenly-works（72h 破 151 Star）",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
     },
     "gh:breakout:quorum99/claude-code-audio-kit": {
       "entities": [
@@ -3623,6 +3668,34 @@
       "title": "If using Opus 5.6, check your projects and skills with a different provider",
       "ts": "2026-12-26T18:36:25.180778+00:00"
     },
+    "hn:51079241": {
+      "entities": [
+        "claude-should"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
+    "hn:51079731": {
+      "entities": [
+        "claude-should"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
+    "hn:51080089": {
+      "entities": [
+        "claude",
+        "claude-should"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "ts": "2026-12-28T03:15:11.141754+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5642,6 +5715,7 @@
     "https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/Prithvi-Web/cinematic-city-blender": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/PycKamil/skyfall": "2026-12-22T09:49:42.037608+00:00",
+    "https://github.com/QiuChenly/how-qiuchenly-works": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/QwenLM/BabelArena": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
@@ -5697,6 +5771,7 @@
     "https://github.com/crispens/fanqiecli": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/crngo/mcp-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/current/matter": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/danielwh2/improve": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/danielwh2/native-kit": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/deepseek-ai/3fs": "2026-12-20T20:43:59.045837+00:00",
     "https://github.com/deepseek-ai/DeepInfer": "2026-12-15T14:40:42.365566+00:00",
@@ -5730,8 +5805,10 @@
     "https://github.com/hungphamwp/bo-anh-dien-anh-ai": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/isthisben/clot": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/jotage0410/genealogia-brasil": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/journald85/agent-browser-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/justianbuilds/OpenPersonGS": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
@@ -5781,6 +5858,7 @@
     "https://github.com/openai/textgrain": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/traces.gl": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/orbitgrebe/pika-labs-animation-comfyui-video-workflow-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/paipiange2/ai-minigame-publisher": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/pillai35/valhalla-space-modulator": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/polat-yasir/vercel-ai-sdk": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/putramartins6/opencode-ai": "2026-12-24T20:54:25.458564+00:00",
@@ -5951,6 +6029,7 @@
     "https://huggingface.co/zai-org/GLM-5.4-BF16": "2026-12-23T16:33:29.456611+00:00",
     "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
     "https://kevinnbass.github.io/anthropic-network-money-congress": "2026-12-22T09:49:42.037608+00:00",
+    "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": "2026-12-28T03:15:11.141754+00:00",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
     "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html": "2026-12-16T22:48:11.467213+00:00",
     "https://metr.org/blog/2026-12-22-anthropic-control-assessment": "2026-12-23T09:06:40.174519+00:00",
@@ -5998,7 +6077,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-26T18:36:25.180778+00:00",
+    "https://news.ycombinator.com/item": "2026-12-28T03:15:11.141754+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6053,6 +6132,7 @@
     "https://twitter.com/hanoverr56/status/2134663585133412667": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/macintogdev/status/2134722652149358923": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-19T15:27:28.837340+00:00",
+    "https://twitter.com/nicodalporto/status/2137242152950452287": "2026-12-28T03:15:11.141754+00:00",
     "https://verne.sh/goodbye-anthropic": "2026-12-21T05:09:47.372032+00:00",
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-21T21:39:06.183111+00:00",
     "https://www.anthropic.com/conjectures": "2026-12-17T20:33:24.806788+00:00",
@@ -6084,7 +6164,8 @@
     "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:44:27.491458+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
     "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21": "2026-12-21T05:09:47.372032+00:00",
-    "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T21:32:26.166597+00:00"
+    "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": "2026-12-23T21:32:26.166597+00:00",
+    "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": "2026-12-28T03:15:11.141754+00:00"
   },
   "version": 1
 }
