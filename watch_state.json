@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-29T04:10:09.414174+00:00",
+  "last_run_at": "2026-12-29T12:40:55.576179+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -145,6 +145,15 @@
       "source_type": "github_breakout",
       "title": "AliSharjeell/BUADive（72h 破 263 Star）",
       "ts": "2026-12-27T19:53:31.991662+00:00"
+    },
+    "gh:breakout:andrew-babo/gflow4ai": {
+      "entities": [
+        "gflow4ai"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "andrew-babo/gflow4ai（72h 破 1284 Star）",
+      "ts": "2026-12-29T12:40:55.576179+00:00"
     },
     "gh:breakout:andyhuo520/ink-in-motion": {
       "entities": [
@@ -5909,6 +5918,7 @@
     "https://github.com/alesha-pro/Tundra": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/alesha-pro/weird-silicon": "2026-12-18T10:05:37.720911+00:00",
     "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/andrew-babo/gflow4ai": "2026-12-29T12:40:55.576179+00:00",
     "https://github.com/andyhuo520/ink-in-motion": "2026-12-20T12:52:39.064258+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
