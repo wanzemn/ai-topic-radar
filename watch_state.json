@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-29T12:40:55.576179+00:00",
+  "last_run_at": "2026-12-29T20:30:05.121630+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -630,6 +630,15 @@
       "title": "Heman10x-NGU/llama.blood（72h 破 143 Star）",
       "ts": "2026-12-27T01:48:26.462081+00:00"
     },
+    "gh:breakout:hhakobian/claudus": {
+      "entities": [
+        "claudus"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "HHAKOBIAN/claudus（72h 破 308 Star）",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
     "gh:breakout:high-old-link/clip-studio-tabmate": {
       "entities": [
         "clip-studio-tabmate"
@@ -876,6 +885,15 @@
       "source_type": "github_breakout",
       "title": "lucene-lambda/design-system-claude-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:lusor-ai/blood-phone": {
+      "entities": [
+        "blood-phone"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "lusor-ai/blood-phone（72h 破 152 Star）",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
     },
     "gh:breakout:lymvista/deskdive": {
       "entities": [
@@ -1150,6 +1168,15 @@
       "title": "qybaihe/skyphone（72h 破 343 Star）",
       "ts": "2026-12-21T21:39:06.183111+00:00"
     },
+    "gh:breakout:r44vc0rp/bleed": {
+      "entities": [
+        "bleed"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "R44VC0RP/bleed（72h 破 167 Star）",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
     "gh:breakout:rammcodes/rust-studio": {
       "entities": [
         "rust-studio"
@@ -1158,6 +1185,15 @@
       "source_type": "github_breakout",
       "title": "rammcodes/rust-studio（72h 破 171 Star）",
       "ts": "2026-12-26T06:46:32.570110+00:00"
+    },
+    "gh:breakout:rileycx/better-microcopy": {
+      "entities": [
+        "better-microcopy"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "rileycx/better-microcopy（72h 破 212 Star）",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
     },
     "gh:breakout:rolandglass79/threejs-shaders-kit": {
       "entities": [
@@ -3842,6 +3878,42 @@
       "title": "Removing a fraud prevention test from Claude",
       "ts": "2026-12-29T04:10:09.414174+00:00"
     },
+    "hn:51104148": {
+      "entities": [
+        "claude-https"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "hn:51104907": {
+      "entities": [
+        "claude-https",
+        "claudeai"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "hn:51105330": {
+      "entities": [
+        "marlin",
+        "mistral-24b"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "hn:51107845": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -4731,6 +4803,24 @@
       "source_type": "official_rss",
       "title": "70 of our most helpful tips and prompts of 2026",
       "ts": "2026-12-21T21:39:06.183111+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "The latest AI news we announced in December 2026",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "rss:https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": {
+      "entities": [
+        "google ai blog"
+      ],
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "title": "60 of our biggest announcements in 2026",
+      "ts": "2026-12-29T20:30:05.121630+00:00"
     },
     "rss:https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": {
       "entities": [
@@ -5767,6 +5857,8 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026": "2026-12-16T04:45:26.772473+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2026-12-21T21:39:06.183111+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026": "2026-12-29T20:30:05.121630+00:00",
+    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026": "2026-12-29T20:30:05.121630+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/ai/playground-expansion": "2026-12-15T14:40:42.365566+00:00",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-15T14:40:42.365566+00:00",
@@ -5853,6 +5945,7 @@
     "https://github.com/Fluxdeskk/FluxDesk": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/Gloriagroup/prometheus-prompts": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18T03:39:32.006168+00:00",
+    "https://github.com/HHAKOBIAN/claudus": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/Hajimi0721owo/HachiMic": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/Heman10x-NGU/llama.blood": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/High-old-link/clip-studio-tabmate": "2026-12-18T03:39:32.006168+00:00",
@@ -5893,6 +5986,7 @@
     "https://github.com/QwenLM/BlenderWorld": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-Live-Delivery-Plugin": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/QwenLM/Qwen-SVG": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/R44VC0RP/bleed": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/SSS-Sunshine/QwenDive": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/SandAI-org/MAGI-2": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/Serion89/gamedev": "2026-12-27T01:48:26.462081+00:00",
@@ -6002,6 +6096,7 @@
     "https://github.com/langgenius/dify/releases/tag/1.21.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/lestercarter59/deepseek-docker-compose-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/lusor-ai/blood-phone": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/malhotradarya/chatdev": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
@@ -6044,11 +6139,13 @@
     "https://github.com/quorum99/claude-code-audio-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/qybaihe/skyphone": "2026-12-21T21:39:06.183111+00:00",
     "https://github.com/rammcodes/rust-studio": "2026-12-26T06:46:32.570110+00:00",
+    "https://github.com/rileycx/better-microcopy": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/rolandglass79/threejs-shaders-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/saadkamal/opensky": "2026-12-15T14:42:28.518912+00:00",
     "https://github.com/samyin999/busy-clawd": "2026-12-28T11:52:48.563932+00:00",
     "https://github.com/shard518/find-skills-ai-video-generation-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/shino369/live2d-from-image": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/simeronAI/marlin": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/skydivelight/SkydiveLight": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/slate7814/codex-cloudflare-workers-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-18T20:36:22.748184+00:00",
@@ -6257,7 +6354,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-29T04:10:09.414174+00:00",
+    "https://news.ycombinator.com/item": "2026-12-29T20:30:05.121630+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6292,6 +6389,7 @@
     "https://openai.com/index/the-judgement-bubble": "2026-12-16T04:45:26.772473+00:00",
     "https://openai.com/index/voyager": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21T05:09:47.372032+00:00",
+    "https://osano.ai/words/anthropic-is-evil": "2026-12-29T20:30:05.121630+00:00",
     "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-20T23:57:02.462032+00:00",
     "https://platform.claude.com/docs/en/release-notes/overview": "2026-12-15T14:40:42.365566+00:00",
     "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior": "2026-12-17T09:39:09.272284+00:00",
@@ -6311,6 +6409,7 @@
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26T00:40:04.255336+00:00",
     "https://twitter.com/arthurmensch/status/2134902728568774739": "2026-12-21T13:05:41.285743+00:00",
+    "https://twitter.com/dennisivy11/status/2137618379943084101": "2026-12-29T20:30:05.121630+00:00",
     "https://twitter.com/hanoverr56/status/2134663585133412667": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/macintogdev/status/2134722652149358923": "2026-12-21T05:09:47.372032+00:00",
     "https://twitter.com/mark_k/status/2134189805395120497": "2026-12-19T15:27:28.837340+00:00",
@@ -6343,6 +6442,7 @@
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
+    "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening": "2026-12-29T20:30:05.121630+00:00",
     "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": "2026-12-26T18:36:25.180778+00:00",
     "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:44:27.491458+00:00",
     "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark": "2026-12-16T22:48:11.467213+00:00",
