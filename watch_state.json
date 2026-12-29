@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-28T21:56:15.563391+00:00",
+  "last_run_at": "2026-12-29T04:10:09.414174+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -192,6 +192,15 @@
       "source_type": "github_breakout",
       "title": "bharinosha/deepseek-harness-pojia（48h 破 351 Star）",
       "ts": "2026-12-25T20:39:16.693730+00:00"
+    },
+    "gh:breakout:bikinmotion/bloodmotion": {
+      "entities": [
+        "bloodmotion"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "bikinmotion/bloodmotion（72h 破 199 Star）",
+      "ts": "2026-12-29T04:10:09.414174+00:00"
     },
     "gh:breakout:binkljinokef/anthropics-skills": {
       "entities": [
@@ -693,6 +702,15 @@
       "title": "Ilhamyildiz62/make-mcp（72h 破 118 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
     },
+    "gh:breakout:iprotsiuk/garage": {
+      "entities": [
+        "garage"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "iprotsiuk/garage（72h 破 113 Star）",
+      "ts": "2026-12-29T04:10:09.414174+00:00"
+    },
     "gh:breakout:isthisben/clot": {
       "entities": [
         "clot"
@@ -820,6 +838,16 @@
       "source_type": "github_breakout",
       "title": "lestercarter59/deepseek-docker-compose-kit（48h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:liteloadercc/claude-risk-control-report": {
+      "entities": [
+        "claude-risk",
+        "claude-risk-control-report"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "LiteLoaderCC/claude-risk-control-report（72h 破 202 Star）",
+      "ts": "2026-12-29T04:10:09.414174+00:00"
     },
     "gh:breakout:logic4ppred/smithery-ai": {
       "entities": [
@@ -3787,6 +3815,24 @@
       "title": "Check if Claude's trojan ran on your device",
       "ts": "2026-12-28T21:56:15.563391+00:00"
     },
+    "hn:51093899": {
+      "entities": [],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "ts": "2026-12-29T04:10:09.414174+00:00"
+    },
+    "hn:51097445": {
+      "entities": [
+        "claude",
+        "claude-https",
+        "claude.com"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Removing a fraud prevention test from Claude",
+      "ts": "2026-12-29T04:10:09.414174+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -5768,6 +5814,7 @@
     "https://developers.googleblog.com/using-decision-models-with-a2ui": "2026-12-21T21:39:06.183111+00:00",
     "https://dumpclaude.com": "2026-12-19T22:18:42.844522+00:00",
     "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes": "2026-12-24T01:50:26.121026+00:00",
+    "https://edison-land.github.io/fraude": "2026-12-29T04:10:09.414174+00:00",
     "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": "2026-12-26T18:36:25.180778+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
@@ -5813,6 +5860,7 @@
     "https://github.com/Lightricks/LTX-Desktop": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Lightricks/c2pa-swift": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/Lightricks/ltx-cursor-plugin": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/LiteLoaderCC/claude-risk-control-report": "2026-12-29T04:10:09.414174+00:00",
     "https://github.com/Logic4ppRed/smithery-ai": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/MatinSenPai/senpai-academy": "2026-12-27T01:48:26.462081+00:00",
     "https://github.com/MiniMax-AI/Chip-First-Exam": "2026-12-21T21:39:06.183111+00:00",
@@ -5873,6 +5921,7 @@
     "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/barbar4-wang1992/swe-agent": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/bharinosha/deepseek-harness-pojia": "2026-12-25T20:39:16.693730+00:00",
+    "https://github.com/bikinmotion/bloodmotion": "2026-12-29T04:10:09.414174+00:00",
     "https://github.com/binkljinokef/anthropics-skills": "2026-12-28T11:52:48.563932+00:00",
     "https://github.com/bizbox-asia/box-adb": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/black-forest-labs/flux-3-image-klein": "2026-12-15T14:40:42.365566+00:00",
@@ -5924,6 +5973,7 @@
     "https://github.com/hungphamwp/bo-anh-dien-anh-ai": "2026-12-26T13:49:14.600987+00:00",
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/iprotsiuk/garage": "2026-12-29T04:10:09.414174+00:00",
     "https://github.com/isthisben/clot": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
@@ -6197,7 +6247,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-28T21:56:15.563391+00:00",
+    "https://news.ycombinator.com/item": "2026-12-29T04:10:09.414174+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6245,6 +6295,7 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://simmsreeve.com/blog/lucky": "2026-12-21T21:39:06.183111+00:00",
     "https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22T02:53:21.221100+00:00",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29T04:10:09.414174+00:00",
     "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": "2026-12-28T21:56:15.563391+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
