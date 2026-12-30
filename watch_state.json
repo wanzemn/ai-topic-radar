@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-30T08:36:50.865754+00:00",
+  "last_run_at": "2026-12-30T16:30:59.500962+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -163,6 +163,15 @@
       "source_type": "github_breakout",
       "title": "andyhuo520/ink-in-motion（72h 破 100 Star）",
       "ts": "2026-12-20T12:52:39.064258+00:00"
+    },
+    "gh:breakout:anomalyco/bleed": {
+      "entities": [
+        "bleed"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "anomalyco/bleed（72h 破 350 Star）",
+      "ts": "2026-12-30T16:30:59.500962+00:00"
     },
     "gh:breakout:aryabandhu/jiwa": {
       "entities": [
@@ -755,6 +764,15 @@
       "source_type": "github_breakout",
       "title": "iprotsiuk/garage（72h 破 113 Star）",
       "ts": "2026-12-29T04:10:09.414174+00:00"
+    },
+    "gh:breakout:isabellacastro8525/internet-download-manager-lifetime": {
+      "entities": [
+        "internet-download-manager-lifetime"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "isabellacastro8525/internet-download-manager-lifetime（72h 破 123 Star）",
+      "ts": "2026-12-30T16:30:59.500962+00:00"
     },
     "gh:breakout:isthisben/clot": {
       "entities": [
@@ -1413,6 +1431,15 @@
       "source_type": "github_breakout",
       "title": "vault8849/agents-animation-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:vishal-guzman/iexplorer-pro-4": {
+      "entities": [
+        "iexplorer-pro-4"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "vishal-guzman/iexplorer-pro-4（72h 破 120 Star）",
+      "ts": "2026-12-30T16:30:59.500962+00:00"
     },
     "gh:breakout:walidboulanouar/freefall": {
       "entities": [
@@ -2174,6 +2201,16 @@
       "source_type": "github_repo",
       "title": "新公开仓库：MoonshotAI/MoonEP",
       "ts": "2026-12-15T14:40:42.365566+00:00"
+    },
+    "gh:repo:moonshotai/moonep-ppu": {
+      "entities": [
+        "moonep-ppu",
+        "moonshotai"
+      ],
+      "source_name": "GitHub · MoonshotAI",
+      "source_type": "github_repo",
+      "title": "新公开仓库：MoonshotAI/MoonEP-PPU",
+      "ts": "2026-12-30T16:30:59.500962+00:00"
     },
     "gh:repo:moonshotai/tcsexam": {
       "entities": [
@@ -6036,6 +6073,7 @@
     "https://github.com/MiniMax-AI/Research": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/Kimi-K3": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/MoonEP": "2026-12-15T14:40:42.365566+00:00",
+    "https://github.com/MoonshotAI/MoonEP-PPU": "2026-12-30T16:30:59.500962+00:00",
     "https://github.com/MoonshotAI/TCSExam": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/MoonshotAI/kha": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-26T13:49:14.600987+00:00",
@@ -6078,6 +6116,7 @@
     "https://github.com/alexeyjenkins/crewai": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/andrew-babo/gflow4ai": "2026-12-29T12:40:55.576179+00:00",
     "https://github.com/andyhuo520/ink-in-motion": "2026-12-20T12:52:39.064258+00:00",
+    "https://github.com/anomalyco/bleed": "2026-12-30T16:30:59.500962+00:00",
     "https://github.com/anthropics/FlashProve": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/anthropic-sdk-rust": "2026-12-16T22:48:11.467213+00:00",
     "https://github.com/anthropics/art-paper-data": "2026-12-15T14:40:42.365566+00:00",
@@ -6145,6 +6184,7 @@
     "https://github.com/icodehq/icode-dive": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/icodehq/opensky": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/iprotsiuk/garage": "2026-12-29T04:10:09.414174+00:00",
+    "https://github.com/isabellacastro8525/internet-download-manager-lifetime": "2026-12-30T16:30:59.500962+00:00",
     "https://github.com/isthisben/clot": "2026-12-28T03:15:11.141754+00:00",
     "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/jd-opensource/AnyDive": "2026-12-18T10:05:37.720911+00:00",
@@ -6228,6 +6268,7 @@
     "https://github.com/tu95/Skypro": "2026-12-19T09:58:45.740205+00:00",
     "https://github.com/valvo2999/claude-jailbreak": "2026-12-23T09:06:40.174519+00:00",
     "https://github.com/vault8849/agents-animation-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/vishal-guzman/iexplorer-pro-4": "2026-12-30T16:30:59.500962+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.32.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/vllm-project/vllm/releases/tag/v0.34.0": "2026-12-15T14:40:42.365566+00:00",
