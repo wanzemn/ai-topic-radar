@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-30T16:30:59.500962+00:00",
+  "last_run_at": "2026-12-30T22:26:36.835824+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -172,6 +172,15 @@
       "source_type": "github_breakout",
       "title": "anomalyco/bleed（72h 破 350 Star）",
       "ts": "2026-12-30T16:30:59.500962+00:00"
+    },
+    "gh:breakout:arkadyduong49/anytrans-9": {
+      "entities": [
+        "anytrans-9"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "arkadyduong49/anytrans-9（72h 破 142 Star）",
+      "ts": "2026-12-30T22:26:36.835824+00:00"
     },
     "gh:breakout:aryabandhu/jiwa": {
       "entities": [
@@ -428,6 +437,15 @@
       "source_type": "github_breakout",
       "title": "DeadInternetStudios/dead-internet-skills（72h 破 149 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:deadinternetstudios/wet-pixels": {
+      "entities": [
+        "wet-pixels"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "DeadInternetStudios/wet-pixels（72h 破 1620 Star）",
+      "ts": "2026-12-30T22:26:36.835824+00:00"
     },
     "gh:breakout:deonmenezes/hinge-skillall": {
       "entities": [
@@ -1486,6 +1504,15 @@
       "source_type": "github_breakout",
       "title": "xingrui7878-crypto/LokoSpace-AI-Desktop（72h 破 259 Star）",
       "ts": "2026-12-24T15:44:27.491458+00:00"
+    },
+    "gh:breakout:xraymemory/shrooms.md": {
+      "entities": [
+        "shrooms.md"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "xraymemory/shrooms.md（72h 破 333 Star）",
+      "ts": "2026-12-30T22:26:36.835824+00:00"
     },
     "gh:breakout:xuliang2024/lowb": {
       "entities": [
@@ -4015,6 +4042,24 @@
       "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
       "ts": "2026-12-30T08:36:50.865754+00:00"
     },
+    "hn:51121955": {
+      "entities": [
+        "grok-https"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "ts": "2026-12-30T22:26:36.835824+00:00"
+    },
+    "hn:51122825": {
+      "entities": [
+        "claude-5.6"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "ts": "2026-12-30T22:26:36.835824+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6041,6 +6086,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0": "2026-12-24T01:50:26.121026+00:00",
     "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/DeadInternetStudios/wet-pixels": "2026-12-30T22:26:36.835824+00:00",
     "https://github.com/Enderfga/PixRenderer": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/EschatiaLabs/localdive": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/Fluxdeskk/FluxDesk": "2026-12-26T00:40:04.255336+00:00",
@@ -6125,6 +6171,7 @@
     "https://github.com/anthropics/rattle": "2026-12-18T16:13:31.833821+00:00",
     "https://github.com/anthropics/terraform-provider-anthropic": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/anthropics/via-align": "2026-12-17T20:33:24.806788+00:00",
+    "https://github.com/arkadyduong49/anytrans-9": "2026-12-30T22:26:36.835824+00:00",
     "https://github.com/atharvamhaske/viral-hook-launch": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/barbar4-wang1992/swe-agent": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/bharinosha/deepseek-harness-pojia": "2026-12-25T20:39:16.693730+00:00",
@@ -6283,6 +6330,7 @@
     "https://github.com/xai-org/grok-build": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xai-org/xai-sdk-ts": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop": "2026-12-24T15:44:27.491458+00:00",
+    "https://github.com/xraymemory/shrooms.md": "2026-12-30T22:26:36.835824+00:00",
     "https://github.com/xuliang2024/lowb": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/xzx34/PaperDraw": "2026-12-17T09:39:09.272284+00:00",
     "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
@@ -6416,6 +6464,7 @@
     "https://huggingface.co/zai-org/GLM-5.4": "2026-12-23T16:33:29.456611+00:00",
     "https://huggingface.co/zai-org/GLM-5.4-BF16": "2026-12-23T16:33:29.456611+00:00",
     "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-17T20:33:24.806788+00:00",
+    "https://imgur.com/a/3YQon9a": "2026-12-30T22:26:36.835824+00:00",
     "https://kevinnbass.github.io/anthropic-network-money-congress": "2026-12-22T09:49:42.037608+00:00",
     "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934": "2026-12-28T03:15:11.141754+00:00",
     "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20T01:15:35.127655+00:00",
@@ -6465,7 +6514,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-30T08:36:50.865754+00:00",
+    "https://news.ycombinator.com/item": "2026-12-30T22:26:36.835824+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6554,6 +6603,7 @@
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
+    "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html": "2026-12-30T22:26:36.835824+00:00",
     "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening": "2026-12-29T20:30:05.121630+00:00",
     "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your": "2026-12-26T18:36:25.180778+00:00",
     "https://www.reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-24T15:44:27.491458+00:00",
