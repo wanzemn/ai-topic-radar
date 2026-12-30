@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-29T20:30:05.121630+00:00",
+  "last_run_at": "2026-12-30T01:33:39.459296+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -492,6 +492,15 @@
       "title": "EschatiaLabs/localdive（72h 破 137 Star）",
       "ts": "2026-12-15T14:49:48.938824+00:00"
     },
+    "gh:breakout:f/face-3d-skill": {
+      "entities": [
+        "face-3d-skill"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "f/face-3d-skill（72h 破 141 Star）",
+      "ts": "2026-12-30T01:33:39.459296+00:00"
+    },
     "gh:breakout:falconer1340/vector-search-rag-kit": {
       "entities": [
         "vector-search-rag-kit"
@@ -539,6 +548,15 @@
       "source_type": "github_breakout",
       "title": "forgwe958/claude-code-cli（72h 破 120 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
+    "gh:breakout:frankchu91/elemental-agent-skills": {
+      "entities": [
+        "elemental-agent-skills"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "frankchu91/elemental-agent-skills（72h 破 113 Star）",
+      "ts": "2026-12-30T01:33:39.459296+00:00"
     },
     "gh:breakout:ftooling/fcode": {
       "entities": [
@@ -837,6 +855,16 @@
       "source_type": "github_breakout",
       "title": "kevintngo/handcraft（72h 破 160 Star）",
       "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
+    "gh:breakout:kromminga15-prog/claude-live-status": {
+      "entities": [
+        "claude-live",
+        "claude-live-status"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "kromminga15-prog/Claude-Live-Status（72h 破 126 Star）",
+      "ts": "2026-12-30T01:33:39.459296+00:00"
     },
     "gh:breakout:labsdigital95/cherry-audio-voltage-modular-ignite": {
       "entities": [
@@ -6057,10 +6085,12 @@
     "https://github.com/erfanzar/inferrax": "2026-12-23T21:32:26.166597+00:00",
     "https://github.com/erfanzar/inferrex": "2026-12-23T16:33:29.456611+00:00",
     "https://github.com/erkamyaman/rustify": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/f/face-3d-skill": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/fastestdevalive/qotion": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
+    "https://github.com/frankchu91/elemental-agent-skills": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/gasket4305/remotion-media-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/gilangpereira07/cherry-audio-mg-1-plus": "2026-12-25T07:39:14.047256+00:00",
@@ -6087,6 +6117,7 @@
     "https://github.com/kenveroworks/benson": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/kevincarter5229/claude-code-hooks": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/kevintngo/handcraft": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/kromminga15-prog/Claude-Live-Status": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/labsdigital95/cherry-audio-voltage-modular-ignite": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0": "2026-12-18T16:13:31.833821+00:00",
