@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-30T01:33:39.459296+00:00",
+  "last_run_at": "2026-12-30T08:36:50.865754+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -576,6 +576,15 @@
       "title": "gasket4305/remotion-media-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
     },
+    "gh:breakout:ghostayame/data-broker-opt-out-skill": {
+      "entities": [
+        "data-broker-opt-out-skill"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "ghostayame/data-broker-opt-out-skill（72h 破 134 Star）",
+      "ts": "2026-12-30T08:36:50.865754+00:00"
+    },
     "gh:breakout:gilangpereira07/cherry-audio-mg-1-plus": {
       "entities": [
         "cherry-audio-mg-1-plus"
@@ -913,6 +922,15 @@
       "source_type": "github_breakout",
       "title": "lucene-lambda/design-system-claude-kit（72h 破 260 Star）",
       "ts": "2026-12-21T13:05:41.285743+00:00"
+    },
+    "gh:breakout:luismdev/game-mechanics-skill": {
+      "entities": [
+        "game-mechanics-skill"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "luisMDev/game-mechanics-skill（72h 破 109 Star）",
+      "ts": "2026-12-30T08:36:50.865754+00:00"
     },
     "gh:breakout:lusor-ai/blood-phone": {
       "entities": [
@@ -3184,6 +3202,15 @@
       "title": "官模首发：tencent/Hy4.1-flash",
       "ts": "2026-12-24T08:10:32.779477+00:00"
     },
+    "hf:orgmodel:tencent/joi-c1-avatar": {
+      "entities": [
+        "tencent"
+      ],
+      "source_name": "HuggingFace · tencent",
+      "source_type": "hf_model",
+      "title": "官模首发：tencent/Joi-C1-Avatar",
+      "ts": "2026-12-30T08:36:50.865754+00:00"
+    },
     "hf:orgmodel:tencent/livoice-simul-4b": {
       "entities": [
         "tencent"
@@ -3941,6 +3968,15 @@
       "source_type": "hn_breakout",
       "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
       "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "hn:51114459": {
+      "entities": [
+        "claude-opus"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "ts": "2026-12-30T08:36:50.865754+00:00"
     },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
@@ -6093,6 +6129,7 @@
     "https://github.com/frankchu91/elemental-agent-skills": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/gasket4305/remotion-media-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/ghostayame/data-broker-opt-out-skill": "2026-12-30T08:36:50.865754+00:00",
     "https://github.com/gilangpereira07/cherry-audio-mg-1-plus": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/gmidave/ai-motion-studio": "2026-12-19T22:18:42.844522+00:00",
     "https://github.com/google-gemini/demolab": "2026-12-15T14:40:42.365566+00:00",
@@ -6127,6 +6164,7 @@
     "https://github.com/langgenius/dify/releases/tag/1.21.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/lestercarter59/deepseek-docker-compose-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/luisMDev/game-mechanics-skill": "2026-12-30T08:36:50.865754+00:00",
     "https://github.com/lusor-ai/blood-phone": "2026-12-29T20:30:05.121630+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/malhotradarya/chatdev": "2026-12-25T07:39:14.047256+00:00",
@@ -6324,6 +6362,7 @@
     "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8": "2026-12-25T20:39:16.693730+00:00",
     "https://huggingface.co/tencent/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
+    "https://huggingface.co/tencent/Joi-C1-Avatar": "2026-12-30T08:36:50.865754+00:00",
     "https://huggingface.co/tencent/LIVoice-Simul-4B": "2026-12-15T14:40:42.365566+00:00",
     "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8": "2026-12-18T10:05:37.720911+00:00",
     "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit": "2026-12-15T14:40:42.365566+00:00",
@@ -6385,7 +6424,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-29T20:30:05.121630+00:00",
+    "https://news.ycombinator.com/item": "2026-12-30T08:36:50.865754+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6437,6 +6476,7 @@
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29T04:10:09.414174+00:00",
     "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": "2026-12-28T21:56:15.563391+00:00",
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": "2026-12-30T08:36:50.865754+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26T00:40:04.255336+00:00",
     "https://twitter.com/arthurmensch/status/2134902728568774739": "2026-12-21T13:05:41.285743+00:00",
