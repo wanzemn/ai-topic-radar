@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-30T22:26:36.835824+00:00",
+  "last_run_at": "2026-12-31T10:38:10.364820+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -1004,6 +1004,15 @@
       "title": "manurueda/dardo（72h 破 133 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
     },
+    "gh:breakout:marcohildebrandmh-ops/booca-all-sports": {
+      "entities": [
+        "booca-all-sports"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "marcohildebrandmh-ops/booca-all-sports（72h 破 183 Star）",
+      "ts": "2026-12-31T10:38:10.364820+00:00"
+    },
     "gh:breakout:margaretthompson1990/claude-code-skills": {
       "entities": [
         "claude-code",
@@ -1549,6 +1558,15 @@
       "source_type": "github_breakout",
       "title": "zhbozkurt/toon-boom-harmony-24-advanced（72h 破 181 Star）",
       "ts": "2026-12-18T10:05:37.720911+00:00"
+    },
+    "gh:breakout:zhengxinlan1995-code/atelier-canvas": {
+      "entities": [
+        "atelier-canvas"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "zhengxinlan1995-code/Atelier-Canvas（72h 破 160 Star）",
+      "ts": "2026-12-31T10:38:10.364820+00:00"
     },
     "gh:breakout:zhu-j-faceonlive/chotu-tts": {
       "entities": [
@@ -4060,6 +4078,34 @@
       "title": "Claude 5.6 now bans genealogical research?",
       "ts": "2026-12-30T22:26:36.835824+00:00"
     },
+    "hn:51128612": {
+      "entities": [
+        "claude-data"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Request Your Claude Data",
+      "ts": "2026-12-31T10:38:10.364820+00:00"
+    },
+    "hn:51129158": {
+      "entities": [
+        "claude-desktop"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "ts": "2026-12-31T10:38:10.364820+00:00"
+    },
+    "hn:51130170": {
+      "entities": [
+        "claude-sift",
+        "claude-sift-beacon-evidence"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Claude Sift Beacon Evidence",
+      "ts": "2026-12-31T10:38:10.364820+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6028,6 +6074,7 @@
     "https://cursor.com/changelog/voice-chat": "2026-12-15T14:40:42.365566+00:00",
     "https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21T05:09:47.372032+00:00",
     "https://de-claude.net": "2026-12-28T21:56:15.563391+00:00",
+    "https://declauding.org": "2026-12-31T10:38:10.364820+00:00",
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": "2026-12-15T14:40:42.365566+00:00",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": "2026-12-16T22:48:11.467213+00:00",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": "2026-12-15T14:40:42.365566+00:00",
@@ -6085,6 +6132,7 @@
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0": "2026-12-24T01:50:26.121026+00:00",
     "https://github.com/DanteboIz420/immersive-section-skill": "2026-12-19T15:27:28.837340+00:00",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence": "2026-12-31T10:38:10.364820+00:00",
     "https://github.com/DeadInternetStudios/dead-internet-skills": "2026-12-19T04:04:12.831002+00:00",
     "https://github.com/DeadInternetStudios/wet-pixels": "2026-12-30T22:26:36.835824+00:00",
     "https://github.com/Enderfga/PixRenderer": "2026-12-28T21:56:15.563391+00:00",
@@ -6256,6 +6304,7 @@
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/malhotradarya/chatdev": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
+    "https://github.com/marcohildebrandmh-ops/booca-all-sports": "2026-12-31T10:38:10.364820+00:00",
     "https://github.com/margaretthompson1990/claude-code-skills": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/meta-llama/llama-api-python": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/meta-llama/llama-api-typescript": "2026-12-15T14:40:42.365566+00:00",
@@ -6339,6 +6388,7 @@
     "https://github.com/zai-org/zcode-plugins": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zeeekh35k/deepseek-pojia": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/zhbozkurt/toon-boom-harmony-24-advanced": "2026-12-18T10:05:37.720911+00:00",
+    "https://github.com/zhengxinlan1995-code/Atelier-Canvas": "2026-12-31T10:38:10.364820+00:00",
     "https://github.com/zhu-j-faceonlive/Chotu-TTS": "2026-12-22T17:21:27.963644+00:00",
     "https://github.com/zhu-j-faceonlive/Vidu-S3": "2026-12-22T22:16:24.952632+00:00",
     "https://github.com/zhu-j-faceonlive/diffusers.js": "2026-12-22T09:49:42.037608+00:00",
@@ -6514,7 +6564,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-30T22:26:36.835824+00:00",
+    "https://news.ycombinator.com/item": "2026-12-31T10:38:10.364820+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6600,6 +6650,7 @@
     "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": "2026-12-22T09:49:42.037608+00:00",
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.garygitton.com/notes/rattle-lineage-audit": "2026-12-22T22:16:24.952632+00:00",
+    "https://www.hallattorneys.com/dockets/anthropic": "2026-12-31T10:38:10.364820+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
