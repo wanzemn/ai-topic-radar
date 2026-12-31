@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-31T10:38:10.364820+00:00",
+  "last_run_at": "2026-12-31T18:15:28.239892+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -594,6 +594,15 @@
       "title": "ftooling/fcode（72h 破 176 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
     },
+    "gh:breakout:gabrielbuzziv/social-farm": {
+      "entities": [
+        "social-farm"
+      ],
+      "source_name": "AI 大模型 / 开源工具黑马",
+      "source_type": "github_breakout",
+      "title": "gabrielbuzziv/social-farm（48h 破 300 Star）",
+      "ts": "2026-12-31T18:15:28.239892+00:00"
+    },
     "gh:breakout:gasket4305/remotion-media-kit": {
       "entities": [
         "remotion-media-kit"
@@ -900,6 +909,15 @@
       "source_type": "github_breakout",
       "title": "kevintngo/handcraft（72h 破 160 Star）",
       "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
+    "gh:breakout:kingao294/voicedive": {
+      "entities": [
+        "voicedive"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "KinGao294/voicedive（72h 破 214 Star）",
+      "ts": "2026-12-31T18:15:28.239892+00:00"
     },
     "gh:breakout:kromminga15-prog/claude-live-status": {
       "entities": [
@@ -1377,6 +1395,15 @@
       "title": "SSS-Sunshine/QwenDive（48h 破 270 Star）",
       "ts": "2026-12-27T19:53:31.991662+00:00"
     },
+    "gh:breakout:sstobo/bloodlathe": {
+      "entities": [
+        "bloodlathe"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Sstobo/bloodlathe（72h 破 156 Star）",
+      "ts": "2026-12-31T18:15:28.239892+00:00"
+    },
     "gh:breakout:stefaniaeth2/uncensored-ai-photo-video-generator": {
       "entities": [
         "uncensored-ai-photo-video-generator"
@@ -1540,6 +1567,15 @@
       "source_type": "github_breakout",
       "title": "xzx34/PaperDraw（72h 破 328 Star）",
       "ts": "2026-12-17T09:39:09.272284+00:00"
+    },
+    "gh:breakout:yasirnoori/unslop-dashboard": {
+      "entities": [
+        "unslop-dashboard"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "yasirnoori/unslop-dashboard（72h 破 242 Star）",
+      "ts": "2026-12-31T18:15:28.239892+00:00"
     },
     "gh:breakout:zeeekh35k/deepseek-pojia": {
       "entities": [
@@ -4106,6 +4142,15 @@
       "title": "Claude Sift Beacon Evidence",
       "ts": "2026-12-31T10:38:10.364820+00:00"
     },
+    "hn:51133791": {
+      "entities": [
+        "wants"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "ts": "2026-12-31T18:15:28.239892+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6013,6 +6058,7 @@
     }
   },
   "seen_urls": {
+    "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public": "2026-12-31T18:15:28.239892+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#11-19-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-01-2026": "2026-12-15T14:40:42.365566+00:00",
     "https://ai.google.dev/gemini-api/docs/changelog#12-02-2026": "2026-12-15T14:40:42.365566+00:00",
@@ -6150,6 +6196,7 @@
     "https://github.com/JLSteenwyk/iris": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/Jennifersoft1/toolhouse-ai": "2026-12-25T01:06:40.712942+00:00",
     "https://github.com/Jingran96/jr-agent": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/KinGao294/voicedive": "2026-12-31T18:15:28.239892+00:00",
     "https://github.com/LEXUGE/robotic": "2026-12-20T17:35:35.916315+00:00",
     "https://github.com/LayoutXML/Umber-Finch-check": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/Lightricks/.github": "2026-12-15T14:40:42.365566+00:00",
@@ -6186,6 +6233,7 @@
     "https://github.com/SSS-Sunshine/QwenDive": "2026-12-27T19:53:31.991662+00:00",
     "https://github.com/SandAI-org/MAGI-2": "2026-12-28T21:56:15.563391+00:00",
     "https://github.com/Serion89/gamedev": "2026-12-27T01:48:26.462081+00:00",
+    "https://github.com/Sstobo/bloodlathe": "2026-12-31T18:15:28.239892+00:00",
     "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Tencent-Hunyuan/Hy4.1-flash": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/Tencent-Hunyuan/HyBioBench": "2026-12-15T14:40:42.365566+00:00",
@@ -6262,6 +6310,7 @@
     "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/frankchu91/elemental-agent-skills": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/gabrielbuzziv/social-farm": "2026-12-31T18:15:28.239892+00:00",
     "https://github.com/gasket4305/remotion-media-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/ghostayame/data-broker-opt-out-skill": "2026-12-30T08:36:50.865754+00:00",
     "https://github.com/gilangpereira07/cherry-audio-mg-1-plus": "2026-12-25T07:39:14.047256+00:00",
@@ -6382,6 +6431,7 @@
     "https://github.com/xraymemory/shrooms.md": "2026-12-30T22:26:36.835824+00:00",
     "https://github.com/xuliang2024/lowb": "2026-12-17T16:06:47.315068+00:00",
     "https://github.com/xzx34/PaperDraw": "2026-12-17T09:39:09.272284+00:00",
+    "https://github.com/yasirnoori/unslop-dashboard": "2026-12-31T18:15:28.239892+00:00",
     "https://github.com/zai-org/AISE-Bench": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/SurveyReview": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/zai-org/ZCode": "2026-12-15T14:40:42.365566+00:00",
@@ -6564,7 +6614,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-31T10:38:10.364820+00:00",
+    "https://news.ycombinator.com/item": "2026-12-31T18:15:28.239892+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
