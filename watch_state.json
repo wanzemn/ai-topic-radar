@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2027-01-01T12:43:26.135479+00:00",
+  "last_run_at": "2027-01-01T20:33:37.220944+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -1023,6 +1023,15 @@
       "source_type": "github_breakout",
       "title": "lusor-ai/blood-phone（72h 破 152 Star）",
       "ts": "2026-12-29T20:30:05.121630+00:00"
+    },
+    "gh:breakout:lutfur-rahman-build/ai-talking-head-reel-editor": {
+      "entities": [
+        "ai-talking-head-reel-editor"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "lutfur-rahman-build/ai-talking-head-reel-editor（72h 破 165 Star）",
+      "ts": "2027-01-01T20:33:37.220944+00:00"
     },
     "gh:breakout:lymvista/deskdive": {
       "entities": [
@@ -4233,6 +4242,24 @@
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "ts": "2027-01-01T12:43:26.135479+00:00"
     },
+    "hn:51148557": {
+      "entities": [
+        "claude-seems"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "ts": "2027-01-01T20:33:37.220944+00:00"
+    },
+    "hn:51149357": {
+      "entities": [
+        "grok-https"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "ts": "2027-01-01T20:33:37.220944+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6445,6 +6472,7 @@
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/luisMDev/game-mechanics-skill": "2026-12-30T08:36:50.865754+00:00",
     "https://github.com/lusor-ai/blood-phone": "2026-12-29T20:30:05.121630+00:00",
+    "https://github.com/lutfur-rahman-build/ai-talking-head-reel-editor": "2027-01-01T20:33:37.220944+00:00",
     "https://github.com/lymvista/DeskDive": "2026-12-16T15:41:23.663705+00:00",
     "https://github.com/malhotradarya/chatdev": "2026-12-25T07:39:14.047256+00:00",
     "https://github.com/manurueda/dardo": "2026-12-24T08:10:32.779477+00:00",
@@ -6712,7 +6740,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2027-01-01T12:43:26.135479+00:00",
+    "https://news.ycombinator.com/item": "2027-01-01T20:33:37.220944+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6768,6 +6796,7 @@
     "https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16T15:41:23.663705+00:00",
     "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": "2026-12-30T08:36:50.865754+00:00",
     "https://twitter.com/MistralAI/status/2133584867233268201": "2026-12-17T20:33:24.806788+00:00",
+    "https://twitter.com/Senerman/status/2138786177440219534": "2027-01-01T20:33:37.220944+00:00",
     "https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26T00:40:04.255336+00:00",
     "https://twitter.com/arthurmensch/status/2134902728568774739": "2026-12-21T13:05:41.285743+00:00",
     "https://twitter.com/dennisivy11/status/2137618379943084101": "2026-12-29T20:30:05.121630+00:00",
@@ -6802,6 +6831,7 @@
     "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned": "2026-12-21T05:09:47.372032+00:00",
     "https://www.garygitton.com/notes/rattle-lineage-audit": "2026-12-22T22:16:24.952632+00:00",
     "https://www.hallattorneys.com/dockets/anthropic": "2026-12-31T10:38:10.364820+00:00",
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "2027-01-01T20:33:37.220944+00:00",
     "https://www.minimaxi.com/news/minimax-speech-28": "2026-12-15T14:40:42.365566+00:00",
     "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-23T16:33:29.456611+00:00",
     "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": "2026-12-19T19:14:58.702774+00:00",
