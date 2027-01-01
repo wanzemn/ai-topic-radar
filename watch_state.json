@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2026-12-31T23:44:03.614276+00:00",
+  "last_run_at": "2027-01-01T04:06:14.248855+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -464,6 +464,16 @@
       "source_type": "github_breakout",
       "title": "deonmenezes/hinge-skillAll（72h 破 166 Star）",
       "ts": "2026-12-19T04:04:12.831002+00:00"
+    },
+    "gh:breakout:destacalestari56/wan-motion-review": {
+      "entities": [
+        "wan-motion",
+        "wan-motion-review"
+      ],
+      "source_name": "AI 视频 / 创作工具黑马",
+      "source_type": "github_breakout",
+      "title": "destacalestari56/wan-motion-review（72h 破 995 Star）",
+      "ts": "2027-01-01T04:06:14.248855+00:00"
     },
     "gh:breakout:diasartem381/pipedream-mcp": {
       "entities": [
@@ -4204,6 +4214,15 @@
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "ts": "2026-12-31T23:44:03.614276+00:00"
     },
+    "hn:51140320": {
+      "entities": [
+        "grok-5"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Grok 5 and River-1-Base",
+      "ts": "2027-01-01T04:06:14.248855+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6360,6 +6379,7 @@
     "https://github.com/deepseek-ai/dsh-libreoffice-kit": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deepseek-ai/dsh-superagent-prototype": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/deonmenezes/hinge-skillAll": "2026-12-19T04:04:12.831002+00:00",
+    "https://github.com/destacalestari56/wan-motion-review": "2027-01-01T04:06:14.248855+00:00",
     "https://github.com/diasartem381/pipedream-mcp": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/dilmithjone/ninjaone-mcp-katalan": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/dockerfileworker484/agent-browser-skills-kit": "2026-12-21T13:05:41.285743+00:00",
@@ -6681,7 +6701,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2026-12-31T23:44:03.614276+00:00",
+    "https://news.ycombinator.com/item": "2027-01-01T04:06:14.248855+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
@@ -6730,6 +6750,7 @@
     "https://qwenlm.github.io/blog/qwen3guard": "2026-12-15T14:40:42.365566+00:00",
     "https://simmsreeve.com/blog/lucky": "2026-12-21T21:39:06.183111+00:00",
     "https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22T02:53:21.221100+00:00",
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01T04:06:14.248855+00:00",
     "https://spacexsi.com/news/grok-5": "2026-12-31T23:44:03.614276+00:00",
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29T04:10:09.414174+00:00",
     "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": "2026-12-28T21:56:15.563391+00:00",
