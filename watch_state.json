@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2027-01-01T04:06:14.248855+00:00",
+  "last_run_at": "2027-01-01T12:43:26.135479+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -4223,6 +4223,16 @@
       "title": "Grok 5 and River-1-Base",
       "ts": "2027-01-01T04:06:14.248855+00:00"
     },
+    "hn:51143884": {
+      "entities": [
+        "codex",
+        "codex-desktop"
+      ],
+      "source_name": "Hacker News",
+      "source_type": "hn_breakout",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "ts": "2027-01-01T12:43:26.135479+00:00"
+    },
     "ms:orgmodel:deepseek-ai/deepseek-v4-flash-0731": {
       "entities": [
         "deepseek-ai",
@@ -6462,6 +6472,7 @@
     "https://github.com/oldfast1998/superagi": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/openai/auth-javascript": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/openai/codex/issues/70477": "2026-12-25T01:06:40.712942+00:00",
+    "https://github.com/openai/codex/issues/71902": "2027-01-01T12:43:26.135479+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.178.0": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.179.0": "2026-12-17T23:51:54.526178+00:00",
     "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-23T02:36:28.277581+00:00",
@@ -6701,7 +6712,7 @@
     "https://modulovalue.com/blog/bugs-in-a-verified-parser": "2026-12-19T04:04:12.831002+00:00",
     "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy": "2026-12-16T22:48:11.467213+00:00",
     "https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22T09:49:42.037608+00:00",
-    "https://news.ycombinator.com/item": "2027-01-01T04:06:14.248855+00:00",
+    "https://news.ycombinator.com/item": "2027-01-01T12:43:26.135479+00:00",
     "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235": "2026-12-21T21:39:06.183111+00:00",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors": "2026-12-19T04:04:12.831002+00:00",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews": "2026-12-16T22:48:11.467213+00:00",
