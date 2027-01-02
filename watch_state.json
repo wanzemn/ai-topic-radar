@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2027-01-02T01:37:06.125427+00:00",
+  "last_run_at": "2027-01-02T08:30:06.071410+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -1014,6 +1014,15 @@
       "title": "Logic4ppRed/smithery-ai（72h 破 209 Star）",
       "ts": "2026-12-25T01:06:40.712942+00:00"
     },
+    "gh:breakout:lokospace-ai/lokospace-ai-desktop": {
+      "entities": [
+        "lokospace-ai-desktop"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "lokospace-ai/LokoSpace-AI-Desktop（72h 破 155 Star）",
+      "ts": "2027-01-02T08:30:06.071410+00:00"
+    },
     "gh:breakout:lucene-lambda/design-system-claude-kit": {
       "entities": [
         "claude-kit",
@@ -1650,6 +1659,15 @@
       "source_type": "github_breakout",
       "title": "zeeekh35k/deepseek-pojia（48h 破 549 Star）",
       "ts": "2026-12-24T08:10:32.779477+00:00"
+    },
+    "gh:breakout:zenshi-dev/zenshi": {
+      "entities": [
+        "zenshi"
+      ],
+      "source_name": "AI 工作流 / 自动化黑马",
+      "source_type": "github_breakout",
+      "title": "Zenshi-dev/zenshi（72h 破 123 Star）",
+      "ts": "2027-01-02T08:30:06.071410+00:00"
     },
     "gh:breakout:zhbozkurt/toon-boom-harmony-24-advanced": {
       "entities": [
@@ -6386,6 +6404,7 @@
     "https://github.com/Wan-Video/Wan-skills": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/Wan-Video/Wan2.2": "2026-12-15T14:40:42.365566+00:00",
     "https://github.com/ZSeven-W/craft-flow": "2026-12-16T15:41:23.663705+00:00",
+    "https://github.com/Zenshi-dev/zenshi": "2027-01-02T08:30:06.071410+00:00",
     "https://github.com/abdelrahmanwesamgad/agentaudit": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/adaptyteam/paywall-expert": "2026-12-24T20:54:25.458564+00:00",
     "https://github.com/afterlight-engineering/open-maker": "2026-12-26T13:49:14.600987+00:00",
@@ -6489,6 +6508,7 @@
     "https://github.com/langgenius/dify/releases/tag/1.20.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/langgenius/dify/releases/tag/1.21.0": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/lestercarter59/deepseek-docker-compose-kit": "2026-12-21T13:05:41.285743+00:00",
+    "https://github.com/lokospace-ai/LokoSpace-AI-Desktop": "2027-01-02T08:30:06.071410+00:00",
     "https://github.com/lucene-lambda/design-system-claude-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/luisMDev/game-mechanics-skill": "2026-12-30T08:36:50.865754+00:00",
     "https://github.com/lusor-ai/blood-phone": "2026-12-29T20:30:05.121630+00:00",
