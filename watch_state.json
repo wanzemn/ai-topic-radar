@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_run_at": "2027-01-01T20:33:37.220944+00:00",
+  "last_run_at": "2027-01-02T01:37:06.125427+00:00",
   "seen": {
     "gh:breakout:0xsero/obliterate-model": {
       "entities": [
@@ -19,6 +19,15 @@
       "source_type": "github_breakout",
       "title": "51bodila/multi-model-cheat-codes（72h 破 108 Star）",
       "ts": "2026-12-20T01:15:35.127655+00:00"
+    },
+    "gh:breakout:7shdcd77cb-ship-it/awesome-free-ai-apis": {
+      "entities": [
+        "awesome-free-ai-apis"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "7shdcd77cb-ship-it/awesome-free-ai-apis（72h 破 376 Star）",
+      "ts": "2027-01-02T01:37:06.125427+00:00"
     },
     "gh:breakout:a7s-ai/a7s-builder": {
       "entities": [
@@ -584,6 +593,15 @@
       "source_type": "github_breakout",
       "title": "Fluxdeskk/FluxDesk（72h 破 149 Star）",
       "ts": "2026-12-26T00:40:04.255336+00:00"
+    },
+    "gh:breakout:forgoneops/blood-craft-anything": {
+      "entities": [
+        "blood-craft-anything"
+      ],
+      "source_name": "Skill / Agent 提效神器",
+      "source_type": "github_breakout",
+      "title": "forgoneops/blood-craft-anything（72h 破 219 Star）",
+      "ts": "2027-01-02T01:37:06.125427+00:00"
     },
     "gh:breakout:forgwe958/claude-code-cli": {
       "entities": [
@@ -6276,6 +6294,7 @@
     "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": "2026-12-26T18:36:25.180778+00:00",
     "https://github.com/0xSero/obliterate-model": "2026-12-16T04:45:26.772473+00:00",
     "https://github.com/51bodila/multi-model-cheat-codes": "2026-12-20T01:15:35.127655+00:00",
+    "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis": "2027-01-02T01:37:06.125427+00:00",
     "https://github.com/A7s-AI/a7s-builder": "2026-12-15T14:49:48.938824+00:00",
     "https://github.com/ABurakk/paywall-expert": "2026-12-24T15:44:27.491458+00:00",
     "https://github.com/Aaryan6/ai-video-library": "2026-12-28T21:56:15.563391+00:00",
@@ -6427,6 +6446,7 @@
     "https://github.com/falconer1340/vector-search-rag-kit": "2026-12-21T13:05:41.285743+00:00",
     "https://github.com/fastestdevalive/qotion": "2026-12-26T00:40:04.255336+00:00",
     "https://github.com/flowith-ai/awesome-gpt-6.3-astra": "2026-12-15T14:49:48.938824+00:00",
+    "https://github.com/forgoneops/blood-craft-anything": "2027-01-02T01:37:06.125427+00:00",
     "https://github.com/forgwe958/claude-code-cli": "2026-12-24T08:10:32.779477+00:00",
     "https://github.com/frankchu91/elemental-agent-skills": "2026-12-30T01:33:39.459296+00:00",
     "https://github.com/ftooling/fcode": "2026-12-19T04:04:12.831002+00:00",
